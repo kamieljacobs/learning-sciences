@@ -94,6 +94,7 @@ details.tekst p{color:var(--text2);margin:10px 0 0}
       </div>
     </div>
     <ol class="hfd" id="hfd"></ol>
+    <p id="infolink" hidden style="margin:10px 0"><a class="knop stil" id="infoa" href="#">Infographic bij deze aflevering</a></p>
     <details class="tekst" id="tekstblok"><summary>Lees mee</summary><div id="tekst"></div></details>
     <p id="filmlink"></p>
   </section>
@@ -148,6 +149,7 @@ function open(id,c,t,start){
   $('overzicht').hidden=true;$('aflevering').hidden=false;
   $('afltitel').textContent=afl.titel;$('beeld').src=ROOT+afl.beeld;
   $('tekst').innerHTML=afl.hoofdstukken.some(function(h){return h.tekst})?afl.hoofdstukken.map(function(h){return h.tekst?'<p><b>'+h.titel+'</b><br>'+h.tekst+'</p>':''}).join(''):'<p>'+(afl.tekst||'')+'</p>';
+  if(afl.infographic){$('infoa').href=ROOT+afl.infographic;$('infolink').hidden=false}else{$('infolink').hidden=true}
   $('tekstblok').hidden=!afl.tekst&&!afl.hoofdstukken.some(function(h){return h.tekst});
   $('filmlink').innerHTML='Gebaseerd op mijn <a href="https://claude.ai/artifact/VFBrPvjxSvbojdtV3mp3kj">literatuuronderzoek</a>. Bronnen per aflevering: <a href="../bronnen.html">bronnenpagina</a>.';var _x=afl.film?'Wil je het zien gebeuren? <a href="'+ROOT+afl.film+'">Bekijk de film '+afl.titel+'</a>.':'';
     history.replaceState(history.state,'','#'+id);

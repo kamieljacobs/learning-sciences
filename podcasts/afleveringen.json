@@ -41,7 +41,8 @@
      "duur": 50,
      "tekst": "Terug naar de zelfrijdende auto. Volgens Molenaar is volledige automatisering in het onderwijs wellicht niet het beste doel. Ze pleit voor hybride systemen, waarin mens en AI elkaar versterken.</p><p>Drie dingen om te onthouden. Eén: de zes niveaus laten zien hoe controle schuift tussen leraar en techniek, en de praktijk zit op niveau één tot drie. Twee: detecteren, diagnosticeren, handelen, en handelen is het moeilijkst. Drie: onderzoek het leraar-AI-systeem, met vervanging, aanvulling en versterking als vormen van samenwerking.</p><p>Leg nu in één zin hardop uit waarom de vraag \"werkt deze AI?\" volgens Molenaar te smal is.</p><p>In de volgende aflevering gaan we naar het werk van Martine Baars. Hoe weet een leerling eigenlijk of hij iets geleerd heeft? En waarom is inspanning daarbij zo'n verraderlijke graadmeter?"
     }
-   ]
+   ],
+   "infographic": "infographics/afl1.html"
   },
   {
    "id": "leren-over-je-eigen-leren",
@@ -75,8 +76,8 @@
     {
      "titel": "Zelfsturing aanleren",
      "src": "podcasts/hybride-ai/2-leren-over-je-eigen-leren/audio/3-3.mp3",
-     "duur": 142,
-     "tekst": "Deel drie. Zelfsturing aanleren.</p><p>Als ons gevoel ons zo misleidt, kun je zelfsturing dan trainen? Een van de manieren die Raaijmakers, Baars en collega's onderzochten, is leren door te kijken naar een voorbeeld.</p><p>Leerlingen zagen een video waarin een model hardop een probleem oploste. Daarna beoordeelde het model zijn eigen prestatie. En daarna koos het de volgende opgave: moeilijker of makkelijker, met meer of minder hulp. Zo'n video heet een voorbeeld met een model, of in het Engels een video modeling example. Anders gezegd: je ziet niet alleen hoe iemand een som maakt, maar ook hoe iemand over zijn eigen leren nadenkt.</p><p>Het model gebruikte een vaste regel: combineer hoeveel moeite het kostte met hoe goed het ging, en kies daarop de volgende taak. In een studie uit het jaar 2018 vergeleken ze die precieze regel met een algemene vuistregel. Allebei verbeterden ze de toetsprestatie na het zelfstandig leren, en de transfer van taakkeuze: leerlingen kozen beter een taak in een ander vak, voor een verzonnen klasgenoot. De vuistregel was niet beter. Of ze dat ook doen als ze zelf nieuwe taken uitvoeren, moet nog onderzocht worden.</p><p>Kan een computer die ondersteuning ook geven, op het juiste moment? Een groep onderzoekers, met Molenaar als een van de auteurs, testte gepersonaliseerde hulp op basis van wat leerlingen live deden. Drie groepen: gepersonaliseerde hulp, algemene hulp, en geen hulp. Met gepersonaliseerde hulp deden leerlingen meer zelfsturende activiteiten. Maar ze leerden niet meer.</p><p>Hoe kan dat: meer zelfsturen, maar niet meer leren?</p><p>De onderzoekers zagen dat de volgorde van leeractiviteiten in alle groepen erg op elkaar leek. Dat kan verklaren waarom er geen verschil in leren was. Ze noemen het een eerste stap.</p><p>Nu een interpretatie van mij, geen bevinding uit deze bronnen. Die video's met een model lijken sterk op jouw idee: een leraar die hardop laat zien hoe hij nadenkt over zijn AI-gebruik. Het sluit aan bij Bandura's leren door observatie. Dit werk laat zien dat je zelfsturing kunt modelleren. Of dat ook werkt voor de keuze hoe je AI inzet, is nog niet onderzocht.</p><p>Kort gezegd: in deze studies bleek zelfsturing deels aan te leren, door voorbeelden te laten zien van iemand die over zijn eigen leren nadenkt. Gepersonaliseerde hulp lokte in één studie meer zelfsturing uit, maar niet meer leren."
+     "duur": 140,
+     "tekst": "Deel drie. Zelfsturing aanleren.</p><p>Als ons gevoel ons zo misleidt, kun je zelfsturing dan trainen? Een van de manieren die Raaijmakers, Baars en collega's onderzochten, is leren door te kijken naar een voorbeeld.</p><p>Leerlingen zagen een video waarin een model hardop een probleem oploste. Daarna beoordeelde het model zijn eigen prestatie. En daarna koos het de volgende opgave: moeilijker of makkelijker, met meer of minder hulp. Zo'n video heet een voorbeeld met een model, of in het Engels een video modeling example. Anders gezegd: je ziet niet alleen hoe iemand een som maakt, maar ook hoe iemand over zijn eigen leren nadenkt.</p><p>Het model gebruikte een vaste regel: combineer hoeveel moeite het kostte met hoe goed het ging, en kies daarop de volgende taak. In een studie uit het jaar 2017 vergeleken ze die precieze regel met een algemene vuistregel. Allebei verbeterden ze de toetsprestatie na het zelfstandig leren, en de transfer van taakkeuze: leerlingen kozen beter een taak in een ander vak, voor een verzonnen klasgenoot. De vuistregel was niet beter. Of ze dat ook doen als ze zelf nieuwe taken uitvoeren, moet nog onderzocht worden.</p><p>Kan een computer die ondersteuning ook geven, op het juiste moment? Een groep onderzoekers, met Molenaar als een van de auteurs, testte gepersonaliseerde hulp op basis van wat leerlingen live deden. Drie groepen: gepersonaliseerde hulp, algemene hulp, en geen hulp. Met gepersonaliseerde hulp deden leerlingen meer zelfsturende activiteiten. Maar ze leerden niet meer.</p><p>Hoe kan dat: meer zelfsturen, maar niet meer leren?</p><p>De onderzoekers zagen dat de volgorde van leeractiviteiten in alle groepen erg op elkaar leek. Dat kan verklaren waarom er geen verschil in leren was. Ze noemen het een eerste stap.</p><p>Nu een interpretatie van mij, geen bevinding uit deze bronnen. Die video's met een model lijken sterk op jouw idee: een leraar die hardop laat zien hoe hij nadenkt over zijn AI-gebruik. Het sluit aan bij Bandura's leren door observatie. Dit werk laat zien dat je zelfsturing kunt modelleren. Of dat ook werkt voor de keuze hoe je AI inzet, is nog niet onderzocht.</p><p>Kort gezegd: in deze studies bleek zelfsturing deels aan te leren, door voorbeelden te laten zien van iemand die over zijn eigen leren nadenkt. Gepersonaliseerde hulp lokte in één studie meer zelfsturing uit, maar niet meer leren."
     },
     {
      "titel": "Afsluiting",
@@ -84,7 +85,8 @@
      "duur": 51,
      "tekst": "Terug naar de twee leerlingen. De ene herleest en voelt zich zeker. De andere overhoort zichzelf en twijfelt. De tweede onthoudt op termijn vaak meer, maar voelt het niet.</p><p>Drie dingen om te onthouden. Eén: leren heeft twee verdiepingen, de taak en het meekijken, en ze delen dezelfde beperkte ruimte. Twee: moeite is een verraderlijke cue, en dat verband wordt zwakker als leerlingen doel-gestuurd werken. Drie: zelfsturing lijkt te modelleren, en gepersonaliseerde hulp lokte in één studie meer zelfsturing uit, maar niet meer leren.</p><p>Leg nu in één zin hardop uit waarom een leerling die zichzelf overhoort, kan denken dat hij minder leert dan hij werkelijk doet.</p><p>In de volgende aflevering gaan we naar de leraar. Wat doet een leraar met een dashboard vol live gegevens? En hoe draag je de sturing stap voor stap over aan de leerling?"
     }
-   ]
+   ],
+   "infographic": "infographics/afl2.html"
   },
   {
    "id": "de-leraar-in-de-lus",
@@ -127,7 +129,8 @@
      "duur": 49,
      "tekst": "Terug naar de leraar met de tablet. Het scherm maakt haar niet overbodig. Zij leest het met haar kennis van wie er achter elk vakje zit.</p><p>Drie dingen om te onthouden. Eén: leraren lezen dashboards met hun eigen kennis van de leerling, en gaan geleidelijk anders lesgeven. Twee: na een dashboardcheck zijn taak- en procesfeedback gelijkmatiger verdeeld over leerlingen van verschillend niveau. Drie: hybride regulatie wil sturing geleidelijk overdragen van AI naar leerling, maar betere zelfsturing leverde nog niet vanzelf meer leren op.</p><p>Leg nu in één zin hardop uit wat het verschil is tussen een systeem dat regulatie overneemt en een systeem dat regulatie aanleert.</p><p>In de laatste aflevering gaan we naar het werk van Tamara van Woezik, over zelfsturing en vrijheid. En we leggen alles samen tot één theoretisch kader voor jouw onderzoek."
     }
-   ]
+   ],
+   "infographic": "infographics/afl3.html"
   },
   {
    "id": "vrijheid-structuur-verbinding",
@@ -170,7 +173,8 @@
      "duur": 46,
      "tekst": "Terug naar de studenten die ineens zelf hun onderwerp mochten kiezen. Ze voelden zich vrij en gemotiveerd, maar ook even onzeker. Wat hielp, waren de relatie met docenten en met elkaar, en een positieve sfeer.</p><p>Drie dingen om te onthouden. Eén: in dit onderzoek motiveerde vrijheid, maar gaf ze ook onzekerheid, en verbondenheid hielp om die onzekerheid te gebruiken als startpunt voor kritisch denken. Twee: volgens het werk over agency is de juiste hoeveelheid keuze niet vast. Een systeem bepaalt die steeds opnieuw, in balans tussen vrij kiezen en passende inhoud toewijzen. Drie: het kader heeft vier lagen, en jouw onderzoeksidee kan ze verbinden.</p><p>Leg nu in één zin hardop uit welke van de vier lagen jij als eerste zou willen onderzoeken, en waarom."
     }
-   ]
+   ],
+   "infographic": "infographics/afl4.html"
   }
  ]
 }

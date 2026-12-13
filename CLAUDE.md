@@ -26,3 +26,6 @@ Zelfde aanpak als de biologiesite en studie-kamiel: stem Remko (`vjeU1L5RIGPyrwu
 2. Inspreken (ruwe takes buiten de repo als `<segment-id>.mp3`) → `python3 scripts/bouw.py <map> <takes>`
 3. Aflevering in `podcasts/afleveringen.json` en een kaart op `index.html`.
 Uitspraak: nieuwe risicowoorden op `podcasts/<reeks>/uitspraak.md` (batch-test later); vaste regels in `scripts/uitspraak.json` + EXTRA in `maak_segmenten.py`. Zoek IPA op voordat je stem-invoer schrijft.
+
+## Infographics
+Per aflevering één A4-infographic: `infographics/aflN.html` (stijl in `infographics/stijl.css`, lettertypen lokaal in `infographics/fonts/`, OFL) plus pdf in `infographics/pdf/`. Alleen beweringen die ook in het gecontroleerde script staan; per kaart bron + leesniveau-badge; interpretaties en gespreksvragen in de gestippelde oranje kaders; schematische grafieken expliciet "schematisch" noemen. Pdf maken: `python3 scripts/render_infographic.py <abs pad html> <png> <pdf>` (moet precies 1 pagina zijn). Ook infographics gaan langs een aparte controle-agent vóór publicatie. Link in `podcasts/afleveringen.json` (veld `infographic`).
