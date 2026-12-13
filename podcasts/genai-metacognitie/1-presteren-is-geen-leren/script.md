@@ -16,7 +16,7 @@ Stel je twee studenten voor die allebei een betoog moeten schrijven. De eerste l
 
 Een paar weken later krijgen ze allebei een nieuw betoog, zonder AI. Wie doet het dan beter?
 
-Een groep onderzoekers, met onder anderen Yizhou Fan, Inge Molenaar, Samuel Greiff en Dragan Gašević, schreef hier in het jaar 2026 een theoretisch artikel over in het tijdschrift Communications Psychology. Hun kernstelling: met generatieve AI kunnen presteren en leren uit elkaar gaan lopen. En het mechanisme daarachter is niet zozeer dat we ons denken uitbesteden, maar dat we ons denken óver ons denken uitbesteden.
+Een groep onderzoekers, met onder anderen Yizhou Fan, Inge Molenaar, Samuel Greiff en Dragan Gašević, schreef hier in het jaar 2026 een theoretisch artikel over in het tijdschrift Communications Psychology. Hun kernstelling: met generatieve AI kunnen presteren en leren uit elkaar gaan lopen. En het mechanisme daarachter is dat we niet alleen ons denken uitbesteden, maar ook ons denken óver ons denken.
 
 In deze aflevering bouwen we de eerste helft van hun kader op. Eén: het verschil tussen cognitieve en metacognitieve offloading. Twee: vijf scenario's waarin dat misgaat. Drie: het tegengif, dat zij metacognitieve onloading noemen. In de volgende aflevering komt het model zelf, met vier kwadranten en vier valkuilen.
 
@@ -26,7 +26,7 @@ Deel één. Uitbesteden is niet het probleem.
 
 Laten we beginnen bij het werkgeheugen. De auteurs gebruiken de klassieke driedeling uit de cognitieve-belastingstheorie. Intrinsieke belasting komt van de taak zelf. Extrinsieke belasting komt van slecht ontworpen materiaal of instructie. En de derde, germane belasting, is de inspanning die je stopt in ordenen, verbinden en reflecteren. Dat laatste is de belasting die leren oplevert. Een onderzoeker, Valcke, voegde daar een perspectief aan toe: metacognitieve belasting, de moeite die je doet om dat bouwen van kennis te monitoren en bij te sturen.
 
-Generatieve AI kan de eerste twee soorten belasting verlagen. Een samenvatting van een moeilijk artikel, een theorema in andere woorden, een eerste opzet voor het debuggen van code. In principe komt er dan ruimte vrij voor het echte werk: claims vergelijken, aannames controleren, randgevallen testen. Dat principe heet cognitive offloading, cognitief uitbesteden. Anders gezegd: je laat opslaan, zoeken of rekenen over aan iets buiten je hoofd, zodat je eigen capaciteit vrijkomt voor iets anders.
+Generatieve AI kan verschillende vormen van belasting verlagen. Een samenvatting van een moeilijk artikel, een theorema in andere woorden, een eerste opzet voor het debuggen van code. In principe komt er dan ruimte vrij voor het echte werk: claims vergelijken, aannames controleren, randgevallen testen. Dat principe heet cognitive offloading, cognitief uitbesteden. Anders gezegd: je laat opslaan, zoeken of rekenen over aan iets buiten je hoofd, zodat je eigen capaciteit vrijkomt voor iets anders.
 
 Maar, schrijven de auteurs, minder inspanning is niet hetzelfde als beter leren. AI verhoogt vaak het directe taaksucces, terwijl de diepte van verwerking afneemt die nodig is voor onthouden en transfer.
 
@@ -40,7 +40,7 @@ Wat zegt dat over de prijs van uitbesteden?
 
 [STILTE 4]
 
-Je wordt betrouwbaarder in de taak, maar je slaat minder op. De auteurs noemen dat het vervangen van individueel geheugen door transactief geheugen: weten waar of hoe je het antwoord vindt, in plaats van het antwoord zelf weten.
+Volgens de auteurs voer je taken door uitbesteden vaak betrouwbaarder uit, maar sla je mogelijk minder op. Ze noemen dat het vervangen van individueel geheugen door transactief geheugen: weten waar of hoe je het antwoord vindt, in plaats van het antwoord zelf weten.
 
 En dan het gevaarlijke deel. Als de vloeiendheid van de ondersteunde prestatie wordt toegeschreven aan je eigen kennis, kan je zelfvertrouwen omhoog kruipen. Dat versterkt het volgende uitbesteden. Zo ontstaat een zichzelf in stand houdende lus.
 
@@ -54,9 +54,9 @@ Deel twee. Wanneer je je denken over denken uitbesteedt.
 
 Nu het nieuwe begrip van de auteurs: metacognitive offloading, metacognitief uitbesteden. Ze definiëren het als het bewust of onbewust delegeren van metacognitieve processen aan externe hulpmiddelen, zoals generatieve AI. Anders gezegd: je laat niet alleen het werk over, maar ook het plannen, het monitoren, het evalueren en het kalibreren van je eigen oordeel.
 
-Hun voorbeeld: een student vraagt een taalmodel om een plan voor het essay, om bewijs, en om het concept zelf te beoordelen. Ze is sneller klaar en scoort hoger, maar laat geen vooruitgang zien in conceptuele kennis of transfer. En ze oriënteert zich minder op de rubric, controleert claims minder, en reviseert minder strategisch.
+Hun voorbeeld: een student vraagt een taalmodel om een plan voor het essay, om bewijs, en om het concept zelf te beoordelen. Ze is misschien sneller klaar en scoort hoger, maar laat mogelijk geen vooruitgang zien in conceptuele kennis of transfer. En ze oriënteert zich minder op de rubric, controleert claims minder, en reviseert minder strategisch.
 
-De auteurs maken hier een subtiele theoretische koppeling met de theorie van cognitieve controle van Egner. Daarin worden twee dingen onderscheiden: focus houden op een taak, stabiliteit, en klaar zijn om te wisselen, flexibiliteit. Beide worden afgesteld met eenvoudige leerprincipes: wat er recent van je gevraagd werd, en of de huidige situatie lijkt op een eerdere. Vanuit dat perspectief is cognitief uitbesteden een extern hulpmiddel om die controle-instellingen goed te zetten. Metacognitief uitbesteden is iets anders: dan besteed je het afstellen zelf uit. Je leert niet meer wanneer je stabiel moet blijven en wanneer je moet wisselen, maar laat dat aan het systeem.
+De auteurs maken hier een subtiele theoretische koppeling met de theorie van cognitieve controle van Egner. Daarin worden twee dingen onderscheiden: focus houden op een taak, stabiliteit, en klaar zijn om te wisselen, flexibiliteit. Daar zitten verschillende mechanismen achter, maar ze worden afgesteld met gedeelde leerprincipes: wat er recent van je gevraagd werd, en of de huidige situatie lijkt op een eerdere. Vanuit dat perspectief is cognitief uitbesteden een extern hulpmiddel om die controle-instellingen goed te zetten. Metacognitief uitbesteden is iets anders: dan besteed je het afstellen zelf uit. Je leert niet meer wanneer je stabiel moet blijven en wanneer je moet wisselen, maar laat dat aan het systeem.
 
 De auteurs beschrijven vijf scenario's. Ik noem ze één voor één.
 
@@ -64,19 +64,19 @@ Eén. De taak lijkt te moeilijk of te weinig waard. Dan investeer je weinig meta
 
 Twee. Een nieuwe taak met weinig aanwijzingen. Dan ontbreken de domeinkennis en de overdraagbare metacognitieve kennis om je leren te sturen, en wordt je metacognitie niet eens geactiveerd. Bijvoorbeeld: bij je eerste kwalitatieve codeeropdracht de stappen en het codeerschema aan het model vragen, in plaats van zelf te bepalen wat als bewijs telt.
 
-Drie. Je mist het oordeel of de AI-geletterdheid om te zien welke strategie werkt. Dan besteed je de evaluatie van je strategie uit. Bijvoorbeeld: het model laten beoordelen of je essay goed is, terwijl die feedback vaak op generieke rubrics leunt die niet passen bij jouw zone van naaste ontwikkeling.
+Drie. Je mist het oordeel of de AI-geletterdheid om te zien welke strategie werkt. Dan besteed je de evaluatie van je strategie uit. Bijvoorbeeld: het model laten beoordelen of je essay goed is, terwijl die feedback vaak op generieke rubrics leunt die mogelijk niet passen bij jouw zone van naaste ontwikkeling.
 
-Vier. Feedback die er goed uitziet maar oppervlakkig is. Die versterkt de lus. Je stopt met schematiseren, met jezelf vragen stellen, met bronnen naast elkaar leggen.
+Vier. Feedback die er goed uitziet maar oppervlakkig is. Die kan de lus versterken. Je stopt met schematiseren, met jezelf vragen stellen, met bronnen naast elkaar leggen.
 
-Vijf. Vloeiende, succesvolle, efficiënte interacties blazen je zelfvertrouwen en je gevoel van zelfeffectiviteit op. Na een paar rondes heb je een prachtige conclusie, en denk je dat je dat voortaan altijd zo kunt, terwijl je zonder AI de data misschien nog steeds niet zelfstandig kunt interpreteren.
+Vijf. Vloeiende, succesvolle, efficiënte interacties kunnen je zelfvertrouwen en je gevoel van zelfeffectiviteit opblazen. Na een paar rondes heb je een prachtige conclusie, en denk je dat je dat voortaan altijd zo kunt, terwijl je zonder AI de data misschien nog steeds niet zelfstandig kunt interpreteren.
 
 Welke van deze vijf scenario's zie jij het vaakst bij jouw leerlingen? En bij jezelf?
 
 [STILTE 4]
 
-De auteurs vatten de vijf samen in drie mechanismen. De monitoring wordt nooit geactiveerd. Of de evaluatie van strategie wordt uitbesteed. Of feedback en vloeiende prestaties vertekenen je oordeel en versterken het volgende uitbesteden. En ze trekken een scherpe conclusie: cognitief uitbesteden is soms nodig en nuttig, maar metacognitief uitbesteden is vaak schadelijk voor leren.
+De auteurs vatten de vijf samen in drie mechanismen. De monitoring wordt nooit geactiveerd. Of de evaluatie van strategie wordt uitbesteed. Of feedback en vloeiende prestaties vertekenen je oordeel en versterken het volgende uitbesteden. En ze trekken een scherpe conclusie: cognitief uitbesteden is soms nodig en nuttig, maar metacognitief uitbesteden kan vaak schadelijk zijn voor leren.
 
-Waarom gebeurt dit juist bij generatieve AI zo makkelijk? De auteurs noemen drie eigenschappen. De antwoorden zijn direct, vloeiend en makkelijk te gebruiken. De inhoud is willekeurig en kan een illusie zijn. En het redeneerproces is een zwarte doos die moeilijk te inspecteren is.
+Waarom gebeurt dit juist bij generatieve AI zo makkelijk? De auteurs noemen drie eigenschappen. De antwoorden zijn direct, vloeiend en makkelijk te gebruiken. De inhoud bevat een toevalselement en kan een schijn van juistheid wekken. En het redeneerproces is een zwarte doos die moeilijk te inspecteren is.
 
 Kort gezegd: het risico zit niet in het uitbesteden van werk, maar in het uitbesteden van de regie over dat werk.
 
@@ -92,7 +92,7 @@ En ze onderscheiden drie niveaus. Micro, binnen één prompt: hulpvragen, contro
 
 Wanneer zet je zo'n steun in? De auteurs noemen drie triggers: een nieuwe taak, hoge kosten van fouten, of een lerende die zichzelf slecht inschat. En de steun moet voorwaardelijk worden afgebouwd, en verdwijnen zodra lerenden zelf consequent plannen, voorspellen en controleren.
 
-Dan een diepere theoretische laag. De auteurs verbinden onloading met meta-leren, leren hoe je leert, via het raamwerk van Nussenbaum en Hartley. Daarin optimaliseert leren op twee tijdschalen: binnenste lussen, het leren binnen een taak, en buitenste lussen, het bijstellen van je strategie over veel taken heen. Hun voorbeeld: na een aantal schrijftaken waarin je eerst een plan formuleert, dan de output van het model naast de rubric legt, en daarna de opbouw zonder AI uitlegt, ga je van vragen wat je moet doen naar zelf strategieën kiezen en aanpassen, ook bij een ander soort taak.
+Dan een diepere theoretische laag. De auteurs verbinden onloading met meta-leren, leren hoe je leert, via het raamwerk van Nussenbaum en Hartley. Daarin optimaliseert leren op twee tijdschalen: binnenste lussen, het leren binnen een taak, en buitenste lussen, het bijstellen van je strategie over veel taken heen. Hun voorbeeld: na een aantal schrijftaken waarin je eerst een plan formuleert, dan de output van het model naast de rubric legt, en daarna de opbouw zonder AI uitlegt, kun je gaan van vragen wat je moet doen naar zelf strategieën kiezen en aanpassen, ook bij een ander soort taak.
 
 Is meer steun dan altijd beter?
 
@@ -118,7 +118,7 @@ Nu een interpretatie van mij, geen bevinding. Juist dat laatste is de ruimte voo
 
 Terug naar de twee studenten. De eerste presteerde beter, de tweede leerde misschien meer. Het artikel van Fan, Molenaar en collega's geeft taal voor dat verschil.
 
-Drie dingen om te onthouden. Eén: cognitief uitbesteden kan verstandig zijn, zolang je metacognitie de beslissing neemt. Twee: bij metacognitief uitbesteden geef je de regie zelf weg, en dat is volgens de auteurs vaak schadelijk voor leren. Drie: onloading betekent op micro-, meso- en macroniveau momenten ontwerpen waarop de lerende moet plannen, voorspellen en controleren, en die steun weer afbouwen.
+Drie dingen om te onthouden. Eén: cognitief uitbesteden kan verstandig zijn, zolang je metacognitie de beslissing neemt. Twee: bij metacognitief uitbesteden geef je de regie zelf weg, en dat kan volgens de auteurs vaak schadelijk zijn voor leren. Drie: onloading betekent op micro-, meso- en macroniveau momenten ontwerpen waarop de lerende moet plannen, voorspellen en controleren, en die steun weer afbouwen.
 
 Leg nu in één zin hardop uit wat het verschil is tussen cognitief en metacognitief uitbesteden.
 

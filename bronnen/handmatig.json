@@ -180,5 +180,128 @@
    "steekproef": "",
    "openalex": ""
   }
- ]
+ ],
+ "10.1038/s44271-026-00548-y": {
+  "leesniveau": "volledige tekst",
+  "gebruikt_in": "GenAI afl. 1 (h1-h4), afl. 2 (h1-h2)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "generatieve-ai",
+   "zelfregulatie",
+   "inspanning-monitoring"
+  ],
+  "samenvatting": "Perspective: SYNC-model. Metacognitief uitbesteden vs terugleggen (onloading); twee assen (leren, prestatie) en vier kwadranten (ploeteren, inspannend leren, automatische piloot, synergie); vier valkuilen (vloeiendheid, naar de mond praten, coherentie, transparantie) met tegenstrategieën. Conceptueel, niet empirisch getoetst."
+ },
+ "10.66802/yj6dpx47": {
+  "leesniveau": "volledige tekst",
+  "gebruikt_in": "GenAI afl. 3 (h1)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "zelfregulatie",
+   "dashboards",
+   "hybride-ai"
+  ],
+  "samenvatting": "Lighthouse: AI om te leren over leren; FLoRA labelt toetsenbord/muisgedrag als (meta)cognitieve processen (ruim de helft van hardop-denkstappen herkend); dashboard; 7 pilots, 433 studenten hbo/wo; kwalitatief, geen effectmeting."
+ },
+ "10.18608/jla.2025.8349": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "GenAI afl. 3 (h1)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "zelfregulatie",
+   "multimodale-data",
+   "adaptieve-technologie"
+  ],
+  "samenvatting": "FLoRA-engine: instrumentatie voor tracedata, trace parser met process mining, adaptieve gepersonaliseerde scaffolds."
+ },
+ "10.1016/j.compedu.2025.105527": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "GenAI afl. 3 (h1)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "generatieve-ai",
+   "hybride-ai",
+   "zelfregulatie"
+  ],
+  "samenvatting": "Uitgebreide FLoRA met GenAI (samen schrijven, multi-agent chatbots); hybrid human-AI regulated learning; geen details over studies in abstract (abstract via arXiv)."
+ },
+ "10.1016/j.compedu.2025.105448": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "GenAI afl. 3 (h2)",
+  "relevantie": "nuttig",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "generatieve-ai",
+   "zelfregulatie"
+  ],
+  "samenvatting": "GenAI-scaffolds vooraf controleren: multi-agent betrouwbaarheid (bijna perfecte overeenstemming met experts) en LLM-as-a-Judge voor kwaliteit; minder hallucinaties; bias van LLM-als-beoordelaar."
+ },
+ "10.1016/j.compedu.2026.105813": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "GenAI afl. 2 (h3)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "generatieve-ai",
+   "motivatie-emotie"
+  ],
+  "samenvatting": "N=905; AI-groepsgenoten met ondersteunende of tegendraadse persona, niet als AI herkenbaar (social blindspot); tegendraads: hogere analytische prestatie, lagere veiligheid bij creatieve taak; persona als verborgen curriculum."
+ },
+ "10.1016/j.yjoc.2025.100095": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "GenAI afl. 2 (h3)",
+  "relevantie": "nuttig",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "generatieve-ai"
+  ],
+  "samenvatting": "14 studenten in duo's met ChatGPT bij creatieve taken, 591 beurten: weinig interactiestrategieën; meeste ideeën door herhalen van ChatGPT's idee."
+ },
+ "10.1080/0144929x.2026.2740744": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "GenAI afl. 3 (h3)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "hybride-ai",
+   "leraar"
+  ],
+  "samenvatting": "Automation-augmentation paradox in vier cases: vervanging in afgebakende analytische deeltaken, aanvulling bij interpreteren/valideren/uitvoeren van AI-output, transformatie in plannen en reflecteren."
+ },
+ "10.5281/zenodo.18846361": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "GenAI afl. 3 (h3)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "hybride-ai",
+   "leraar"
+  ],
+  "samenvatting": "TAICo: complementariteit leraar-AI zichtbaar op niveau van acties binnen pedagogische taken, actor, informatiestroom, vaardigheden en kennis."
+ },
+ "10.1002/berj.4200": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "GenAI afl. 3 (h3)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "hybride-ai",
+   "leraar"
+  ],
+  "samenvatting": "Review 28 studies AIEd K-12 authentiek: helft zonder stevige pedagogische basis; weinig aandacht voor leraren; aanbevelingen o.a. teacher agency."
+ },
+ "10.1007/s43681-026-01035-0": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "GenAI afl. 3 (h3)",
+  "relevantie": "nuttig",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "hybride-ai"
+  ],
+  "samenvatting": "Procedures verantwoorde AI-experimenten getoetst bij 21 Nederlandse IRB-leden: opschalen, bijwerkingen, stopregels, belanghebbenden; consensus."
+ }
 }

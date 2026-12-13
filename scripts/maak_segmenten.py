@@ -42,6 +42,7 @@ EXTRA = [
     (r'^cue([:.,?!]?)$', r'kjoe\1'),
     (r'^cues([:.,?!]?)$', r'kjoes\1'),
     (r'^VanLehn', 'Ven-Len'),
+    (r'^SYNC([:.,?!-]?)', r'Sink\1'),
 ]
 
 
