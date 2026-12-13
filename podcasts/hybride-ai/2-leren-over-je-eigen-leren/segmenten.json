@@ -1,0 +1,119 @@
+{
+ "stem": "Remko",
+ "voice_id": "vjeU1L5RIGPyrwuboFwz",
+ "model": "eleven_v4",
+ "hoofdstukken": [
+  {
+   "nr": "0",
+   "titel": "Opening",
+   "vwo": false,
+   "segmenten": [
+    "h0-1"
+   ],
+   "bestand": "podcasts/hybride-ai/2-leren-over-je-eigen-leren/audio/0-0.mp3",
+   "duur": 40
+  },
+  {
+   "nr": "1",
+   "titel": "Twee verdiepingen",
+   "vwo": false,
+   "segmenten": [
+    "h1-1",
+    "h1-2"
+   ],
+   "bestand": "podcasts/hybride-ai/2-leren-over-je-eigen-leren/audio/1-1.mp3",
+   "duur": 93
+  },
+  {
+   "nr": "2",
+   "titel": "Het bedrieglijke gevoel van moeite",
+   "vwo": false,
+   "segmenten": [
+    "h2-1",
+    "h2-2"
+   ],
+   "bestand": "podcasts/hybride-ai/2-leren-over-je-eigen-leren/audio/2-2.mp3",
+   "duur": 124
+  },
+  {
+   "nr": "3",
+   "titel": "Zelfsturing aanleren",
+   "vwo": false,
+   "segmenten": [
+    "h3-1",
+    "h3-2"
+   ],
+   "bestand": "podcasts/hybride-ai/2-leren-over-je-eigen-leren/audio/3-3.mp3",
+   "duur": 142
+  },
+  {
+   "nr": "4",
+   "titel": "Afsluiting",
+   "vwo": false,
+   "segmenten": [
+    "h4-1"
+   ],
+   "bestand": "podcasts/hybride-ai/2-leren-over-je-eigen-leren/audio/4-4.mp3",
+   "duur": 51
+  }
+ ],
+ "segmenten": [
+  {
+   "id": "h0-1",
+   "tekst": "Een leerling leest een tekst twee keer. Het gaat soepel. Hij denkt: dit zit erin. Een andere leerling toetst zichzelf. Dat voelt zwaar en hij maakt fouten. Hij denkt: dit lukt me niet.\n\nWie onthoudt het na een paar dagen beter? Vaak de tweede. En dat is precies het probleem. Ons gevoel over ons eigen leren is vaak een onbetrouwbare graadmeter.\n\nIn deze aflevering drie stappen, vooral uit het werk van Martine Baars en haar collega's. Eén: wat het betekent om je eigen leren te monitoren en te sturen. Twee: waarom inspanning een verraderlijk signaal is. Drie: hoe je zelfsturing kunt aanleren, met voorbeelden en met AI.",
+   "stem": "Een leerling leest een tekst twee keer. Het gaat soepel. Hij denkt: dit zit erin. Een andere leerling toetst zichzelf. Dat voelt zwaar en hij maakt fouten. Hij denkt: dit lukt me niet.\n\nWie onthoudt het na een paar dagen beter? Vaak de tweede. En dat is precies het probleem. Ons gevoel over ons eigen leren is vaak een onbetrouwbare graadmeter.\n\nIn deze aflevering drie stappen, vooral uit het werk van Martine Baars en haar collega's. Eén: wat het betekent om je eigen leren te monitoren en te sturen. Twee: waarom inspanning een verraderlijk signaal is. Drie: hoe je zelfsturing kunt aanleren, met voorbeelden en met AI.",
+   "stilte": 0,
+   "generation_id": "wKD1fTb4Buu1wOD5LRLl"
+  },
+  {
+   "id": "h1-1",
+   "tekst": "Deel één. Twee verdiepingen.\n\nStel je leren voor als een gebouw met twee verdiepingen. Beneden gebeurt de taak zelf: lezen, rekenen, oefenen. Dat heet het objectniveau. Boven zit iemand die meekijkt en bijstuurt. Dat heet het metaniveau. Dit model komt van Nelson en Narens, uit het jaar 1990.\n\nHet metaniveau doet twee dingen. Het houdt bij hoe het gaat. Dat heet monitoren. En het grijpt in, bijvoorbeeld door opnieuw te lezen of een andere opgave te kiezen. Dat heet sturen, of controleren. Anders gezegd: monitoren is de thermometer, sturen is de thermostaat.\n\nWelke van de twee komt eerst, en waarom maakt dat uit?",
+   "stem": "Deel één. Twee verdiepingen.\n\nStel je leren voor als een gebouw met twee verdiepingen. Beneden gebeurt de taak zelf: lezen, rekenen, oefenen. Dat heet het objectniveau. Boven zit iemand die meekijkt en bijstuurt. Dat heet het metaniveau. Dit model komt van Nelson en Narens, uit het jaar 1990.\n\nHet metaniveau doet twee dingen. Het houdt bij hoe het gaat. Dat heet monitoren. En het grijpt in, bijvoorbeeld door opnieuw te lezen of een andere opgave te kiezen. Dat heet sturen, of controleren. Anders gezegd: monitoren is de thermometer, sturen is de thermostaat.\n\nWelke van de twee komt eerst, en waarom maakt dat uit?",
+   "stilte": 3,
+   "generation_id": "eoEfNMRGIneeU80sCMuf"
+  },
+  {
+   "id": "h1-2",
+   "tekst": "Monitoren. Als je thermometer verkeerd meet, stuurt je thermostaat de verkeerde kant op. Mijn voorbeeld: een leerling die denkt dat hij het snapt, kan stoppen met oefenen.\n\nIn het jaar 2020 publiceerden de Bruin en collega's, onder wie Martine Baars, een theoretisch kader dat twee grote theorieën samenbrengt. De zelfregulatietheorie, over die twee verdiepingen. En de cognitieve-belastingstheorie, over de beperkte capaciteit van ons werkgeheugen. Hun punt: het werkgeheugen moet allebei de verdiepingen bedienen. Mijn uitleg daarvan: wie een moeilijke taak doet, heeft weinig ruimte over om ook nog mee te kijken. Ze schrijven er eerlijk bij dat dit onderzoek nog in de kinderschoenen staat.\n\nKort gezegd: leren heeft twee verdiepingen, de taak en het meekijken. En allebei vragen ze om dezelfde beperkte ruimte in je hoofd.",
+   "stem": "Monitoren. Als je thermometer verkeerd meet, stuurt je thermostaat de verkeerde kant op. Mijn voorbeeld: een leerling die denkt dat hij het snapt, kan stoppen met oefenen.\n\nIn het jaar 2020 publiceerden de Bruin en collega's, onder wie Martine Baars, een theoretisch kader dat twee grote theorieën samenbrengt. De zelfregulatietheorie, over die twee verdiepingen. En de cognitieve-belastingstheorie, over de beperkte capaciteit van ons werkgeheugen. Hun punt: het werkgeheugen moet allebei de verdiepingen bedienen. Mijn uitleg daarvan: wie een moeilijke taak doet, heeft weinig ruimte over om ook nog mee te kijken. Ze schrijven er eerlijk bij dat dit onderzoek nog in de kinderschoenen staat.\n\nKort gezegd: leren heeft twee verdiepingen, de taak en het meekijken. En allebei vragen ze om dezelfde beperkte ruimte in je hoofd.",
+   "stilte": 0,
+   "generation_id": "qd3nECi1HYedptTIrP2n"
+  },
+  {
+   "id": "h2-1",
+   "tekst": "Deel twee. Het bedrieglijke gevoel van moeite.\n\nHoe weet je of je iets geleerd hebt? Je gebruikt aanwijzingen. Hoe soepel het lezen ging. Hoe bekend het klinkt. Hoeveel moeite het kostte. Zo'n aanwijzing heet een cue. Anders gezegd: een cue is een signaal waaruit je afleidt hoe goed je iets beheerst.\n\nNiet elke cue is even betrouwbaar. Of je een tekst kunt uitleggen, voorspelt beter of je hem begrijpt dan hoe vloeiend je hem las. Toch vertrouwen leerlingen vaak op vloeiendheid.\n\nEn moeite? Martine Baars en collega's bundelden in een meta-analyse de studies over inspanning en het oordeel over je eigen leren. Ze vonden een negatief verband, een correlatie van min nul komma drie vijf vijf. Hoe meer moeite iets kost, hoe slechter leerlingen denken dat ze het beheersen.\n\nMaar de onderzoekers maken een belangrijk onderscheid. Soms laat je je inspanning leiden door de taak zelf: wat makkelijk gaat, vink je af. Dat heet data-gestuurd reguleren. Soms zet je inspanning bewust in, omdat iets belangrijk is. Dat heet doel-gestuurd reguleren. Anders gezegd: bij data-gestuurd volg je je gevoel, bij doel-gestuurd volg je je plan.\n\nWat denk je: als je leerlingen doel-gestuurd laat werken, wordt het negatieve verband dan sterker of zwakker?",
+   "stem": "Deel twee. Het bedrieglijke gevoel van moeite.\n\nHoe weet je of je iets geleerd hebt? Je gebruikt aanwijzingen. Hoe soepel het lezen ging. Hoe bekend het klinkt. Hoeveel moeite het kostte. Zo'n aanwijzing heet een kjoe. Anders gezegd: een kjoe is een signaal waaruit je afleidt hoe goed je iets beheerst.\n\nNiet elke kjoe is even betrouwbaar. Of je een tekst kunt uitleggen, voorspelt beter of je hem begrijpt dan hoe vloeiend je hem las. Toch vertrouwen leerlingen vaak op vloeiendheid.\n\nEn moeite? Martine Baars en collega's bundelden in een meta-analyse de studies over inspanning en het oordeel over je eigen leren. Ze vonden een negatief verband, een correlatie van min nul komma drie vijf vijf. Hoe meer moeite iets kost, hoe slechter leerlingen denken dat ze het beheersen.\n\nMaar de onderzoekers maken een belangrijk onderscheid. Soms laat je je inspanning leiden door de taak zelf: wat makkelijk gaat, vink je af. Dat heet data-gestuurd reguleren. Soms zet je inspanning bewust in, omdat iets belangrijk is. Dat heet doel-gestuurd reguleren. Anders gezegd: bij data-gestuurd volg je je gevoel, bij doel-gestuurd volg je je plan.\n\nWat denk je: als je leerlingen doel-gestuurd laat werken, wordt het negatieve verband dan sterker of zwakker?",
+   "stilte": 3,
+   "generation_id": "XPPJ4sRlG1nOPrhlCPg5"
+  },
+  {
+   "id": "h2-2",
+   "tekst": "Zwakker. Toen onderzoekers doel-gestuurd reguleren uitlokten, was het negatieve verband niet meer significant. Dezelfde moeite betekent dan iets anders.\n\nWaarom is dit zo belangrijk? Vanwege zogenoemde gewenste moeilijkheden. Jezelf overhoren levert direct minder op dan herlezen, maar na twee dagen onthoud je meer. Het kost moeite zonder dat je de winst meteen voelt. En leerlingen lezen die moeite vaak als bewijs dat ze weinig leren. Mijn interpretatie: dat kan ertoe leiden dat ze voor de makkelijke weg kiezen.\n\nIn hetzelfde themanummer maken Dunlosky en collega's een scherpe opmerking. Moeite veroorzaakt geen leren. Leerprocessen veroorzaken moeite.\n\nKort gezegd: moeite is een verraderlijke cue. Leerlingen lezen hoge inspanning als weinig leren, terwijl moeite niet hetzelfde is als weinig leren.",
+   "stem": "Zwakker. Toen onderzoekers doel-gestuurd reguleren uitlokten, was het negatieve verband niet meer significant. Dezelfde moeite betekent dan iets anders.\n\nWaarom is dit zo belangrijk? Vanwege zogenoemde gewenste moeilijkheden. Jezelf overhoren levert direct minder op dan herlezen, maar na twee dagen onthoud je meer. Het kost moeite zonder dat je de winst meteen voelt. En leerlingen lezen die moeite vaak als bewijs dat ze weinig leren. Mijn interpretatie: dat kan ertoe leiden dat ze voor de makkelijke weg kiezen.\n\nIn hetzelfde themanummer maken Dunlosky en collega's een scherpe opmerking. Moeite veroorzaakt geen leren. Leerprocessen veroorzaken moeite.\n\nKort gezegd: moeite is een verraderlijke kjoe. Leerlingen lezen hoge inspanning als weinig leren, terwijl moeite niet hetzelfde is als weinig leren.",
+   "stilte": 0,
+   "generation_id": "xiK57kYmgv67MdAAPthS"
+  },
+  {
+   "id": "h3-1",
+   "tekst": "Deel drie. Zelfsturing aanleren.\n\nAls ons gevoel ons zo misleidt, kun je zelfsturing dan trainen? Een van de manieren die Raaijmakers, Baars en collega's onderzochten, is leren door te kijken naar een voorbeeld.\n\nLeerlingen zagen een video waarin een model hardop een probleem oploste. Daarna beoordeelde het model zijn eigen prestatie. En daarna koos het de volgende opgave: moeilijker of makkelijker, met meer of minder hulp. Zo'n video heet een voorbeeld met een model, of in het Engels een video modeling example. Anders gezegd: je ziet niet alleen hoe iemand een som maakt, maar ook hoe iemand over zijn eigen leren nadenkt.\n\nHet model gebruikte een vaste regel: combineer hoeveel moeite het kostte met hoe goed het ging, en kies daarop de volgende taak. In een studie uit het jaar 2018 vergeleken ze die precieze regel met een algemene vuistregel. Allebei verbeterden ze de toetsprestatie na het zelfstandig leren, en de transfer van taakkeuze: leerlingen kozen beter een taak in een ander vak, voor een verzonnen klasgenoot. De vuistregel was niet beter. Of ze dat ook doen als ze zelf nieuwe taken uitvoeren, moet nog onderzocht worden.\n\nKan een computer die ondersteuning ook geven, op het juiste moment? Een groep onderzoekers, met Molenaar als een van de auteurs, testte gepersonaliseerde hulp op basis van wat leerlingen live deden. Drie groepen: gepersonaliseerde hulp, algemene hulp, en geen hulp. Met gepersonaliseerde hulp deden leerlingen meer zelfsturende activiteiten. Maar ze leerden niet meer.\n\nHoe kan dat: meer zelfsturen, maar niet meer leren?",
+   "stem": "Deel drie. Zelfsturing aanleren.\n\nAls ons gevoel ons zo misleidt, kun je zelfsturing dan trainen? Een van de manieren die Raaijmakers, Baars en collega's onderzochten, is leren door te kijken naar een voorbeeld.\n\nLeerlingen zagen een video waarin een model hardop een probleem oploste. Daarna beoordeelde het model zijn eigen prestatie. En daarna koos het de volgende opgave: moeilijker of makkelijker, met meer of minder hulp. Zo'n video heet een voorbeeld met een model, of in het Engels een video modeling example. Anders gezegd: je ziet niet alleen hoe iemand een som maakt, maar ook hoe iemand over zijn eigen leren nadenkt.\n\nHet model gebruikte een vaste regel: combineer hoeveel moeite het kostte met hoe goed het ging, en kies daarop de volgende taak. In een studie uit het jaar 2018 vergeleken ze die precieze regel met een algemene vuistregel. Allebei verbeterden ze de toetsprestatie na het zelfstandig leren, en de transfer van taakkeuze: leerlingen kozen beter een taak in een ander vak, voor een verzonnen klasgenoot. De vuistregel was niet beter. Of ze dat ook doen als ze zelf nieuwe taken uitvoeren, moet nog onderzocht worden.\n\nKan een computer die ondersteuning ook geven, op het juiste moment? Een groep onderzoekers, met Molenaar als een van de auteurs, testte gepersonaliseerde hulp op basis van wat leerlingen live deden. Drie groepen: gepersonaliseerde hulp, algemene hulp, en geen hulp. Met gepersonaliseerde hulp deden leerlingen meer zelfsturende activiteiten. Maar ze leerden niet meer.\n\nHoe kan dat: meer zelfsturen, maar niet meer leren?",
+   "stilte": 4,
+   "generation_id": "tneUpppArnwsNK1BVMek"
+  },
+  {
+   "id": "h3-2",
+   "tekst": "De onderzoekers zagen dat de volgorde van leeractiviteiten in alle groepen erg op elkaar leek. Dat kan verklaren waarom er geen verschil in leren was. Ze noemen het een eerste stap.\n\nNu een interpretatie van mij, geen bevinding uit deze bronnen. Die video's met een model lijken sterk op jouw idee: een leraar die hardop laat zien hoe hij nadenkt over zijn AI-gebruik. Het sluit aan bij Bandura's leren door observatie. Dit werk laat zien dat je zelfsturing kunt modelleren. Of dat ook werkt voor de keuze hoe je AI inzet, is nog niet onderzocht.\n\nKort gezegd: in deze studies bleek zelfsturing deels aan te leren, door voorbeelden te laten zien van iemand die over zijn eigen leren nadenkt. Gepersonaliseerde hulp lokte in één studie meer zelfsturing uit, maar niet meer leren.",
+   "stem": "De onderzoekers zagen dat de volgorde van leeractiviteiten in alle groepen erg op elkaar leek. Dat kan verklaren waarom er geen verschil in leren was. Ze noemen het een eerste stap.\n\nNu een interpretatie van mij, geen bevinding uit deze bronnen. Die video's met een model lijken sterk op jouw idee: een leraar die hardop laat zien hoe hij nadenkt over zijn AI-gebruik. Het sluit aan bij Bandura's leren door observatie. Dit werk laat zien dat je zelfsturing kunt modelleren. Of dat ook werkt voor de keuze hoe je AI inzet, is nog niet onderzocht.\n\nKort gezegd: in deze studies bleek zelfsturing deels aan te leren, door voorbeelden te laten zien van iemand die over zijn eigen leren nadenkt. Gepersonaliseerde hulp lokte in één studie meer zelfsturing uit, maar niet meer leren.",
+   "stilte": 0,
+   "generation_id": "a0CCtOP1Ozi0SU1ajbbr"
+  },
+  {
+   "id": "h4-1",
+   "tekst": "Terug naar de twee leerlingen. De ene herleest en voelt zich zeker. De andere overhoort zichzelf en twijfelt. De tweede onthoudt op termijn vaak meer, maar voelt het niet.\n\nDrie dingen om te onthouden. Eén: leren heeft twee verdiepingen, de taak en het meekijken, en ze delen dezelfde beperkte ruimte. Twee: moeite is een verraderlijke cue, en dat verband wordt zwakker als leerlingen doel-gestuurd werken. Drie: zelfsturing lijkt te modelleren, en gepersonaliseerde hulp lokte in één studie meer zelfsturing uit, maar niet meer leren.\n\nLeg nu in één zin hardop uit waarom een leerling die zichzelf overhoort, kan denken dat hij minder leert dan hij werkelijk doet.\n\nIn de volgende aflevering gaan we naar de leraar. Wat doet een leraar met een dashboard vol live gegevens? En hoe draag je de sturing stap voor stap over aan de leerling?",
+   "stem": "Terug naar de twee leerlingen. De ene herleest en voelt zich zeker. De andere overhoort zichzelf en twijfelt. De tweede onthoudt op termijn vaak meer, maar voelt het niet.\n\nDrie dingen om te onthouden. Eén: leren heeft twee verdiepingen, de taak en het meekijken, en ze delen dezelfde beperkte ruimte. Twee: moeite is een verraderlijke kjoe, en dat verband wordt zwakker als leerlingen doel-gestuurd werken. Drie: zelfsturing lijkt te modelleren, en gepersonaliseerde hulp lokte in één studie meer zelfsturing uit, maar niet meer leren.\n\nLeg nu in één zin hardop uit waarom een leerling die zichzelf overhoort, kan denken dat hij minder leert dan hij werkelijk doet.\n\nIn de volgende aflevering gaan we naar de leraar. Wat doet een leraar met een dashboard vol live gegevens? En hoe draag je de sturing stap voor stap over aan de leerling?",
+   "stilte": 0,
+   "generation_id": "HZbIhDMXqCAsRw4D1nMS"
+  }
+ ],
+ "flow": "https://elevenlabs.io/app/flows/6enRfUZPalcyyhoNX4yA"
+}

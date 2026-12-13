@@ -1,0 +1,119 @@
+{
+ "stem": "Remko",
+ "voice_id": "vjeU1L5RIGPyrwuboFwz",
+ "model": "eleven_v4",
+ "hoofdstukken": [
+  {
+   "nr": "0",
+   "titel": "Opening",
+   "vwo": false,
+   "segmenten": [
+    "h0-1"
+   ],
+   "bestand": "podcasts/hybride-ai/1-van-vervangen-naar-versterken/audio/0-0.mp3",
+   "duur": 45
+  },
+  {
+   "nr": "1",
+   "titel": "Zes niveaus van automatisering",
+   "vwo": false,
+   "segmenten": [
+    "h1-1",
+    "h1-2"
+   ],
+   "bestand": "podcasts/hybride-ai/1-van-vervangen-naar-versterken/audio/1-1.mp3",
+   "duur": 164
+  },
+  {
+   "nr": "2",
+   "titel": "Detecteren, diagnosticeren, handelen",
+   "vwo": false,
+   "segmenten": [
+    "h2-1",
+    "h2-2"
+   ],
+   "bestand": "podcasts/hybride-ai/1-van-vervangen-naar-versterken/audio/2-2.mp3",
+   "duur": 106
+  },
+  {
+   "nr": "3",
+   "titel": "Vervangen of versterken",
+   "vwo": false,
+   "segmenten": [
+    "h3-1",
+    "h3-2"
+   ],
+   "bestand": "podcasts/hybride-ai/1-van-vervangen-naar-versterken/audio/3-3.mp3",
+   "duur": 154
+  },
+  {
+   "nr": "4",
+   "titel": "Afsluiting",
+   "vwo": false,
+   "segmenten": [
+    "h4-1"
+   ],
+   "bestand": "podcasts/hybride-ai/1-van-vervangen-naar-versterken/audio/4-4.mp3",
+   "duur": 50
+  }
+ ],
+ "segmenten": [
+  {
+   "id": "h0-1",
+   "tekst": "Stel je een auto voor die helemaal zelf rijdt. Jij zit achterin, je leest een boek. Volgens Inge Molenaar is volledige automatisering ook in het onderwijs lang het sjabloon geweest, al sinds de leermachines van Skinner in de jaren vijftig: een systeem dat alles zelf doet.\n\nMaar Molenaar, hoogleraar onderwijs en kunstmatige intelligentie aan de Radboud Universiteit, stelt een andere vraag. Niet: kan AI de leraar vervangen? Maar: hoe worden leraar en AI samen beter dan elk apart?\n\nIn deze aflevering bouwen we haar denkkader op in drie stappen. Eén: de zes niveaus van automatisering. Twee: wat AI in het onderwijs eigenlijk doet, in drie werkwoorden. Drie: het verschil tussen vervangen en versterken.",
+   "stem": "Stel je een auto voor die helemaal zelf rijdt. Jij zit achterin, je leest een boek. Volgens Inge Molenaar is volledige automatisering ook in het onderwijs lang het sjabloon geweest, al sinds de leermachines van Skinner in de jaren vijftig: een systeem dat alles zelf doet.\n\nMaar Molenaar, hoogleraar onderwijs en kunstmatige intelligentie aan de Radboud Universiteit, stelt een andere vraag. Niet: kan AI de leraar vervangen? Maar: hoe worden leraar en AI samen beter dan elk apart?\n\nIn deze aflevering bouwen we haar denkkader op in drie stappen. Eén: de zes niveaus van automatisering. Twee: wat AI in het onderwijs eigenlijk doet, in drie werkwoorden. Drie: het verschil tussen vervangen en versterken.",
+   "stilte": 0,
+   "generation_id": "HyqsnMJmTqOWi3AmDSCM"
+  },
+  {
+   "id": "h1-1",
+   "tekst": "Deel één. Zes niveaus van automatisering.\n\nDe auto-industrie onderscheidt zes niveaus, van nul tot en met vijf. Op niveau nul rijdt de mens alles zelf. Op niveau vijf doet de auto alles. Daartussen schuift de controle stap voor stap van mens naar techniek. Molenaar past dat model toe op gepersonaliseerd leren. Volgens haar was dat in het onderwijs nog niet eerder gedaan.\n\nOp niveau nul organiseert geen enkele technologie het leren. De leraar doet alles.\n\nOp niveau één helpt de technologie de leraar, maar de leraar houdt de volledige controle. Denk aan een elektronische leeromgeving, of een dashboard dat laat zien hoe leerlingen vorderen.\n\nOp niveau twee neemt de technologie losse taken over, zoals het kiezen van de volgende opgave of het geven van feedback. De leraar houdt alles in de gaten. Het voorbeeld dat Molenaar noemt, is Snappet. Dat werd gebruikt in ongeveer tweeduizend achthonderd Nederlandse scholen, zo'n vijfenveertig procent van de basisscholen.\n\nOp niveau drie stuurt de technologie een breder pakket taken, en waarschuwt de leraar als die moet ingrijpen. Het voorbeeld is een tutorsysteem voor wiskunde in de Verenigde Staten, met ongeveer zeshonderdduizend leerlingen.\n\nOp niveau vier regelt de technologie binnen één vakgebied de organisatie helemaal zelf, en geeft alleen in bijzondere gevallen de controle terug. Zulke systemen zijn zeldzaam, en dekken maar een deel van het curriculum. Op niveau vijf neemt de technologie de rol van de leraar helemaal over, over vakken heen. Veel apps voor consumenten werken zo. Of dat op school wenselijk is, betwijfelt Molenaar.\n\nHier is het belangrijke punt. De meeste tools die scholen echt gebruiken, zitten op niveau één, twee of drie. Anders gezegd: in de praktijk houdt de leraar een belangrijke rol.\n\nWaarom zou volledige automatisering in het onderwijs moeilijker zijn dan bij een rekenmachine? Denk even na.",
+   "stem": "Deel één. Zes niveaus van automatisering.\n\nDe auto-industrie onderscheidt zes niveaus, van nul tot en met vijf. Op niveau nul rijdt de mens alles zelf. Op niveau vijf doet de auto alles. Daartussen schuift de controle stap voor stap van mens naar techniek. Molenaar past dat model toe op gepersonaliseerd leren. Volgens haar was dat in het onderwijs nog niet eerder gedaan.\n\nOp niveau nul organiseert geen enkele technologie het leren. De leraar doet alles.\n\nOp niveau één helpt de technologie de leraar, maar de leraar houdt de volledige controle. Denk aan een elektronische leeromgeving, of een dashboard dat laat zien hoe leerlingen vorderen.\n\nOp niveau twee neemt de technologie losse taken over, zoals het kiezen van de volgende opgave of het geven van feedback. De leraar houdt alles in de gaten. Het voorbeeld dat Molenaar noemt, is Snappet. Dat werd gebruikt in ongeveer tweeduizend achthonderd Nederlandse scholen, zo'n vijfenveertig procent van de basisscholen.\n\nOp niveau drie stuurt de technologie een breder pakket taken, en waarschuwt de leraar als die moet ingrijpen. Het voorbeeld is een tutorsysteem voor wiskunde in de Verenigde Staten, met ongeveer zeshonderdduizend leerlingen.\n\nOp niveau vier regelt de technologie binnen één vakgebied de organisatie helemaal zelf, en geeft alleen in bijzondere gevallen de controle terug. Zulke systemen zijn zeldzaam, en dekken maar een deel van het curriculum. Op niveau vijf neemt de technologie de rol van de leraar helemaal over, over vakken heen. Veel apps voor consumenten werken zo. Of dat op school wenselijk is, betwijfelt Molenaar.\n\nHier is het belangrijke punt. De meeste tools die scholen echt gebruiken, zitten op niveau één, twee of drie. Anders gezegd: in de praktijk houdt de leraar een belangrijke rol.\n\nWaarom zou volledige automatisering in het onderwijs moeilijker zijn dan bij een rekenmachine? Denk even na.",
+   "stilte": 4,
+   "generation_id": "jCNILRsFVq8R7bRNbXXR"
+  },
+  {
+   "id": "h1-2",
+   "tekst": "Molenaar vergelijkt het met zelfrijdende auto's en met de geneeskunde. Daar ligt de grens bij waarnemen, risico's inschatten en vooral de passende actie kiezen in gevoelige situaties. Volgens het hoofdstuk komt AI in de geneeskunde waarschijnlijk niet verder dan conditionele automatisering. En onderwijs gaat over meer dan vakkennis.\n\nZe bespreekt ook een beroemde bevinding van Bloom. Leerlingen met een persoonlijke tutor scoorden ongeveer twee standaarddeviaties hoger. Een latere heranalyse, door VanLehn, kwam uit op een kleiner effect, rond nul komma vijfenzeventig. Maar goed gebouwde tutorsystemen kunnen in smalle vakgebieden menselijke tutoren evenaren. Smalle vakgebieden, let op.\n\nKort gezegd: zes niveaus, van leraar alleen tot technologie alleen. De praktijk zit in het midden. Volgens Molenaar is volledige automatisering voor school wellicht niet optimaal, en pleit ze voor hybride systemen.",
+   "stem": "Molenaar vergelijkt het met zelfrijdende auto's en met de geneeskunde. Daar ligt de grens bij waarnemen, risico's inschatten en vooral de passende actie kiezen in gevoelige situaties. Volgens het hoofdstuk komt AI in de geneeskunde waarschijnlijk niet verder dan conditionele automatisering. En onderwijs gaat over meer dan vakkennis.\n\nZe bespreekt ook een beroemde bevinding van Bloom. Leerlingen met een persoonlijke tutor scoorden ongeveer twee standaarddeviaties hoger. Een latere heranalyse, door Ven-Len, kwam uit op een kleiner effect, rond nul komma vijfenzeventig. Maar goed gebouwde tutorsystemen kunnen in smalle vakgebieden menselijke tutoren evenaren. Smalle vakgebieden, let op.\n\nKort gezegd: zes niveaus, van leraar alleen tot technologie alleen. De praktijk zit in het midden. Volgens Molenaar is volledige automatisering voor school wellicht niet optimaal, en pleit ze voor hybride systemen.",
+   "stilte": 0,
+   "generation_id": "oy4JubMxIT17pOZZFURz"
+  },
+  {
+   "id": "h2-1",
+   "tekst": "Deel twee. Detecteren, diagnosticeren, handelen.\n\nOm over AI in het onderwijs te kunnen praten, wil Molenaar een gedeelde taal. Haar kern is een cyclus in drie werkwoorden.\n\nEén: detecteren. Het systeem verzamelt gegevens. Over gedrag, zoals logbestanden, muis en toetsenbord, en oogbewegingen. Over het lichaam, zoals hartslag en huidgeleiding. Over de context, via spraak en video. En via wat leerlingen zelf rapporteren.\n\nTwee: diagnosticeren. Uit die gegevens leidt het systeem af wat er in de leerling omgaat. Kennis, maar ook motivatie, emotie en de manier waarop iemand zijn eigen leren stuurt. Het meeste werk gaat tot nu toe over kennis, in gestructureerde vakken zoals wiskunde.\n\nDrie: handelen. Het systeem kiest wat het doet. Feedback binnen één opgave heet aanpassing op stapniveau. De volgende opgave kiezen heet aanpassing op taakniveau. De volgorde van onderwerpen aanpassen heet aanpassing op curriculumniveau.\n\nWelke van de drie stappen is volgens Molenaar het moeilijkst: detecteren, diagnosticeren of handelen?",
+   "stem": "Deel twee. Detecteren, diagnosticeren, handelen.\n\nOm over AI in het onderwijs te kunnen praten, wil Molenaar een gedeelde taal. Haar kern is een cyclus in drie werkwoorden.\n\nEén: detecteren. Het systeem verzamelt gegevens. Over gedrag, zoals logbestanden, muis en toetsenbord, en oogbewegingen. Over het lichaam, zoals hartslag en huidgeleiding. Over de context, via spraak en video. En via wat leerlingen zelf rapporteren.\n\nTwee: diagnosticeren. Uit die gegevens leidt het systeem af wat er in de leerling omgaat. Kennis, maar ook motivatie, emotie en de manier waarop iemand zijn eigen leren stuurt. Het meeste werk gaat tot nu toe over kennis, in gestructureerde vakken zoals wiskunde.\n\nDrie: handelen. Het systeem kiest wat het doet. Feedback binnen één opgave heet aanpassing op stapniveau. De volgende opgave kiezen heet aanpassing op taakniveau. De volgorde van onderwerpen aanpassen heet aanpassing op curriculumniveau.\n\nWelke van de drie stappen is volgens Molenaar het moeilijkst: detecteren, diagnosticeren of handelen?",
+   "stilte": 3,
+   "generation_id": "Y2YFK5LmiQGIyDzXz5Ep"
+  },
+  {
+   "id": "h2-2",
+   "tekst": "Handelen. Er zijn heel veel mogelijke reacties, en er is weinig bewijs over welke werkt. Ook meten blijft lastig, zeker bij zelfsturing. Anders gezegd, en dat is mijn interpretatie: weten wat je met een meting doet, vraagt pedagogisch oordeel. En daar komt de leraar weer in beeld.\n\nMolenaar noemt ook twee redenen waarom scholen zulke systemen langzaam omarmen. Leraren voelen zich buiten de lus gezet. En scholen organiseren leren in groepen, niet per individu.\n\nKort gezegd: detecteren, diagnosticeren, handelen. En handelen is volgens Molenaar de moeilijkste stap.",
+   "stem": "Handelen. Er zijn heel veel mogelijke reacties, en er is weinig bewijs over welke werkt. Ook meten blijft lastig, zeker bij zelfsturing. Anders gezegd, en dat is mijn interpretatie: weten wat je met een meting doet, vraagt pedagogisch oordeel. En daar komt de leraar weer in beeld.\n\nMolenaar noemt ook twee redenen waarom scholen zulke systemen langzaam omarmen. Leraren voelen zich buiten de lus gezet. En scholen organiseren leren in groepen, niet per individu.\n\nKort gezegd: detecteren, diagnosticeren, handelen. En handelen is volgens Molenaar de moeilijkste stap.",
+   "stilte": 0,
+   "generation_id": "8hDbSxwsObaQefV0GRhR"
+  },
+  {
+   "id": "h3-1",
+   "tekst": "Deel drie. Vervangen of versterken.\n\nIn een recent hoofdstuk voor de OESO gaat Molenaar een stap verder. Ze bekritiseert dat onderzoek en beleid vooral vragen: verbetert deze AI het leren? Die vraag gaat er volgens haar van uit dat de AI alleen het effect veroorzaakt. Daarmee behandel je de leraar stilzwijgend als vervangbaar.\n\nHaar alternatief: bestudeer het leraar-AI-systeem als geheel. Anders gezegd: niet de tool is de eenheid van onderzoek, maar het duo van leraar en tool.\n\nZe maakt dat concreet met vier vormen van samenwerking. Volledige vervanging: leerlingen oefenen met een tutorsysteem zonder leraar. Gedeeltelijke vervanging: de AI geeft bij rekenen direct goed of fout, en uitgebreide feedback over de fout blijft bij de leraar. Aanvulling, of complementatie: bijvoorbeeld spraakherkenning die het lezen continu volgt. En versterking, of augmentatie: mens en AI maken elkaar beter. Bijvoorbeeld een AI die voorspelt wat een klas nodig heeft, waarna de leraar die voorspelling bijstelt.\n\nIs augmentatie hetzelfde als de AI het werk laten doen en het daarna controleren? Ja, of nee?",
+   "stem": "Deel drie. Vervangen of versterken.\n\nIn een recent hoofdstuk voor de OESO gaat Molenaar een stap verder. Ze bekritiseert dat onderzoek en beleid vooral vragen: verbetert deze AI het leren? Die vraag gaat er volgens haar van uit dat de AI alleen het effect veroorzaakt. Daarmee behandel je de leraar stilzwijgend als vervangbaar.\n\nHaar alternatief: bestudeer het leraar-AI-systeem als geheel. Anders gezegd: niet de tool is de eenheid van onderzoek, maar het duo van leraar en tool.\n\nZe maakt dat concreet met vier vormen van samenwerking. Volledige vervanging: leerlingen oefenen met een tutorsysteem zonder leraar. Gedeeltelijke vervanging: de AI geeft bij rekenen direct goed of fout, en uitgebreide feedback over de fout blijft bij de leraar. Aanvulling, of complementatie: bijvoorbeeld spraakherkenning die het lezen continu volgt. En versterking, of augmentatie: mens en AI maken elkaar beter. Bijvoorbeeld een AI die voorspelt wat een klas nodig heeft, waarna de leraar die voorspelling bijstelt.\n\nIs augmentatie hetzelfde als de AI het werk laten doen en het daarna controleren? Ja, of nee?",
+   "stilte": 3,
+   "generation_id": "vD3u6Ivg0EvLLEGH7I2C"
+  },
+  {
+   "id": "h3-2",
+   "tekst": "Nee. In Molenaars voorbeeld bouwen ze op elkaar voort: de AI voorspelt, de leraar verfijnt. Mijn lezing: controleren achteraf lijkt eerder op gedeeltelijke vervanging.\n\nDan de kanttekening. Mensen schatten AI vaak verkeerd in. Ze vertrouwen er te veel op. Een meta-review vond dat combinaties van mens en AI vaak slechter presteerden dan de beste van de twee alleen, vooral bij beslissingen. Geen van die studies ging over onderwijs. Maar het waarschuwt: samenwerking gaat niet vanzelf goed.\n\nMolenaar haalt ook een schatting aan van Lassébie en Quintini. Ongeveer zes procent van de taken van een leraar is vervangbaar. Ongeveer tweeëntwintig procent vormt een knelpunt voor automatisering. Rond tweeënzeventig procent leent zich voor een verdeling van werk tussen leraar en AI. En die samenwerking groeit: leraren die dashboards gebruiken, gaan anders feedback geven, en vragen daarna om nieuwe functies.\n\nNu een interpretatie van mij, geen bevinding uit deze bronnen. Jouw onderzoeksidee, een leraar die laat zien hoe hij AI gebruikt, past precies in dit kader. Je bestudeert dan niet de AI-coach, maar het systeem van leraar, AI en leerling. En de vraag wordt: welke vorm van samenwerking doet de leraar voor? Vervanging, of versterking?\n\nKort gezegd: Molenaar noemt vervangen technologie-gericht, en aanvullen en versterken mens-gericht. De eenheid van onderzoek is het leraar-AI-systeem.",
+   "stem": "Nee. In Molenaars voorbeeld bouwen ze op elkaar voort: de AI voorspelt, de leraar verfijnt. Mijn lezing: controleren achteraf lijkt eerder op gedeeltelijke vervanging.\n\nDan de kanttekening. Mensen schatten AI vaak verkeerd in. Ze vertrouwen er te veel op. Een meta-review vond dat combinaties van mens en AI vaak slechter presteerden dan de beste van de twee alleen, vooral bij beslissingen. Geen van die studies ging over onderwijs. Maar het waarschuwt: samenwerking gaat niet vanzelf goed.\n\nMolenaar haalt ook een schatting aan van Lassébie en Quintini. Ongeveer zes procent van de taken van een leraar is vervangbaar. Ongeveer tweeëntwintig procent vormt een knelpunt voor automatisering. Rond tweeënzeventig procent leent zich voor een verdeling van werk tussen leraar en AI. En die samenwerking groeit: leraren die dashboards gebruiken, gaan anders feedback geven, en vragen daarna om nieuwe functies.\n\nNu een interpretatie van mij, geen bevinding uit deze bronnen. Jouw onderzoeksidee, een leraar die laat zien hoe hij AI gebruikt, past precies in dit kader. Je bestudeert dan niet de AI-coach, maar het systeem van leraar, AI en leerling. En de vraag wordt: welke vorm van samenwerking doet de leraar voor? Vervanging, of versterking?\n\nKort gezegd: Molenaar noemt vervangen technologie-gericht, en aanvullen en versterken mens-gericht. De eenheid van onderzoek is het leraar-AI-systeem.",
+   "stilte": 0,
+   "generation_id": "iVWemREjKWlFXoX9ei2b"
+  },
+  {
+   "id": "h4-1",
+   "tekst": "Terug naar de zelfrijdende auto. Volgens Molenaar is volledige automatisering in het onderwijs wellicht niet het beste doel. Ze pleit voor hybride systemen, waarin mens en AI elkaar versterken.\n\nDrie dingen om te onthouden. Eén: de zes niveaus laten zien hoe controle schuift tussen leraar en techniek, en de praktijk zit op niveau één tot drie. Twee: detecteren, diagnosticeren, handelen, en handelen is het moeilijkst. Drie: onderzoek het leraar-AI-systeem, met vervanging, aanvulling en versterking als vormen van samenwerking.\n\nLeg nu in één zin hardop uit waarom de vraag \"werkt deze AI?\" volgens Molenaar te smal is.\n\nIn de volgende aflevering gaan we naar het werk van Martine Baars. Hoe weet een leerling eigenlijk of hij iets geleerd heeft? En waarom is inspanning daarbij zo'n verraderlijke graadmeter?",
+   "stem": "Terug naar de zelfrijdende auto. Volgens Molenaar is volledige automatisering in het onderwijs wellicht niet het beste doel. Ze pleit voor hybride systemen, waarin mens en AI elkaar versterken.\n\nDrie dingen om te onthouden. Eén: de zes niveaus laten zien hoe controle schuift tussen leraar en techniek, en de praktijk zit op niveau één tot drie. Twee: detecteren, diagnosticeren, handelen, en handelen is het moeilijkst. Drie: onderzoek het leraar-AI-systeem, met vervanging, aanvulling en versterking als vormen van samenwerking.\n\nLeg nu in één zin hardop uit waarom de vraag \"werkt deze AI?\" volgens Molenaar te smal is.\n\nIn de volgende aflevering gaan we naar het werk van Martine Baars. Hoe weet een leerling eigenlijk of hij iets geleerd heeft? En waarom is inspanning daarbij zo'n verraderlijke graadmeter?",
+   "stilte": 0,
+   "generation_id": "zMj40Lz4O7IqyYKv3aJ9"
+  }
+ ],
+ "flow": "https://elevenlabs.io/app/flows/6enRfUZPalcyyhoNX4yA"
+}

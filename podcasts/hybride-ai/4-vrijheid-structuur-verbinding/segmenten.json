@@ -1,0 +1,119 @@
+{
+ "stem": "Remko",
+ "voice_id": "vjeU1L5RIGPyrwuboFwz",
+ "model": "eleven_v4",
+ "hoofdstukken": [
+  {
+   "nr": "0",
+   "titel": "Opening",
+   "vwo": false,
+   "segmenten": [
+    "h0-1"
+   ],
+   "bestand": "podcasts/hybride-ai/4-vrijheid-structuur-verbinding/audio/0-0.mp3",
+   "duur": 36
+  },
+  {
+   "nr": "1",
+   "titel": "Vrijheid en onzekerheid",
+   "vwo": false,
+   "segmenten": [
+    "h1-1",
+    "h1-2"
+   ],
+   "bestand": "podcasts/hybride-ai/4-vrijheid-structuur-verbinding/audio/1-1.mp3",
+   "duur": 133
+  },
+  {
+   "nr": "2",
+   "titel": "Hoeveel keuze?",
+   "vwo": false,
+   "segmenten": [
+    "h2-1",
+    "h2-2"
+   ],
+   "bestand": "podcasts/hybride-ai/4-vrijheid-structuur-verbinding/audio/2-2.mp3",
+   "duur": 85
+  },
+  {
+   "nr": "3",
+   "titel": "Het kader samengevoegd",
+   "vwo": false,
+   "segmenten": [
+    "h3-1",
+    "h3-2"
+   ],
+   "bestand": "podcasts/hybride-ai/4-vrijheid-structuur-verbinding/audio/3-3.mp3",
+   "duur": 119
+  },
+  {
+   "nr": "4",
+   "titel": "Afsluiting",
+   "vwo": false,
+   "segmenten": [
+    "h4-1"
+   ],
+   "bestand": "podcasts/hybride-ai/4-vrijheid-structuur-verbinding/audio/4-4.mp3",
+   "duur": 46
+  }
+ ],
+ "segmenten": [
+  {
+   "id": "h0-1",
+   "tekst": "Stel je een groep studenten voor die bijna twee jaar lang een vast rooster had, met elke dag verplichte groepsbijeenkomsten. En dan krijgen ze een vrijwillige bijeenkomst waarin ze zelf hun onderwerp kiezen en zelf groepjes vormen.\n\nWat gebeurt er dan? Bloeien ze op, of raken ze de weg kwijt?\n\nAllebei een beetje: ze voelen zich vrijer, maar eerst ook onzeker. In deze aflevering drie stappen. Eén: wat vrijheid met lerenden doet, uit het werk van Tamara van Woezik. Twee: hoeveel keuze je leerlingen eigenlijk moet geven. Drie: alles samen, tot één theoretisch kader voor jouw onderzoek.",
+   "stem": "Stel je een groep studenten voor die bijna twee jaar lang een vast rooster had, met elke dag verplichte groepsbijeenkomsten. En dan krijgen ze een vrijwillige bijeenkomst waarin ze zelf hun onderwerp kiezen en zelf groepjes vormen.\n\nWat gebeurt er dan? Bloeien ze op, of raken ze de weg kwijt?\n\nAllebei een beetje: ze voelen zich vrijer, maar eerst ook onzeker. In deze aflevering drie stappen. Eén: wat vrijheid met lerenden doet, uit het werk van Tamara van Woezik. Twee: hoeveel keuze je leerlingen eigenlijk moet geven. Drie: alles samen, tot één theoretisch kader voor jouw onderzoek.",
+   "stilte": 0,
+   "generation_id": "EJayFktxCyiwCsp4gK4j"
+  },
+  {
+   "id": "h1-1",
+   "tekst": "Deel één. Vrijheid en onzekerheid.\n\nTamara van Woezik en collega's onderzochten een werkvorm in een medische opleiding. Studenten kiezen zelf een onderwerp binnen het thema van de cursus, en verdelen zich daarover in kleine groepjes. Deelname is vrijwillig. Die werkvorm heet Open Space. Anders gezegd: de studenten bepalen zelf waarover ze praten.\n\nDe studenten waren bijna twee jaar gewend aan een vast rooster met dagelijkse verplichte groepsbijeenkomsten. De onderzoekers namen de groepsgesprekken op en spraken kort met docenten.\n\nMeer autonomie motiveerde de studenten, en gaf ze een gevoel van vrijheid. Maar zelf structuur aanbrengen maakte ze eerst onzeker.\n\nWat denk je dat hen hielp met die onzekerheid?",
+   "stem": "Deel één. Vrijheid en onzekerheid.\n\nTamara van Woezik en collega's onderzochten een werkvorm in een medische opleiding. Studenten kiezen zelf een onderwerp binnen het thema van de cursus, en verdelen zich daarover in kleine groepjes. Deelname is vrijwillig. Die werkvorm heet Open Space. Anders gezegd: de studenten bepalen zelf waarover ze praten.\n\nDe studenten waren bijna twee jaar gewend aan een vast rooster met dagelijkse verplichte groepsbijeenkomsten. De onderzoekers namen de groepsgesprekken op en spraken kort met docenten.\n\nMeer autonomie motiveerde de studenten, en gaf ze een gevoel van vrijheid. Maar zelf structuur aanbrengen maakte ze eerst onzeker.\n\nWat denk je dat hen hielp met die onzekerheid?",
+   "stilte": 3,
+   "generation_id": "cVnI7oVMd6exTMbp3NyQ"
+  },
+  {
+   "id": "h1-2",
+   "tekst": "Verbondenheid met de docenten. Een positieve sfeer. En contact met elkaar. En dan het mooie: de onzekerheid werd een startpunt voor kritisch denken.\n\nIn een tweede studie volgden zij en collega's vijftien studenten acht maanden lang, in teams van vier tot zes, die aan een innovatieproject werkten. Ze analyseerden negenendertig opnames van teamoverleg. De titel zegt het al: er zit meer dan een ik in zelfsturend leren.\n\nZe vonden drie mechanismen. Als iemand een emotie liet zien en de anderen nieuwsgierig reageerden, leidde dat tot zelfmonitoring of een gevoel van verantwoordelijkheid. Als de groep openstond voor creatieve ideeën, stimuleerde dat kritisch denken. En als er twistgesprekken ontstonden, frustreerde dat het leren, omdat het de band in de groep aantastte. Hun conclusie: emoties, openheid en verbondenheid drijven zelfsturend leren in teams.\n\nNu een interpretatie van mij. Dit lijkt sterk op het Agora-onderwijs, waar leerlingen veel vrijheid krijgen. En de bevindingen klinken als de zelfdeterminatietheorie: autonomie motiveert, maar zonder verbondenheid en houvast wordt vrijheid onzekerheid. Van Woezik gebruikt zelf het woord verbondenheid, maar dat ze haar resultaten zo aan die theorie koppelt, kan ik uit de samenvattingen niet afleiden.\n\nKort gezegd: bij deze studenten motiveerde vrijheid, maar gaf ze ook onzekerheid. Verbondenheid met docenten, een positieve sfeer en contact met elkaar hielpen hen daarmee om te gaan.",
+   "stem": "Verbondenheid met de docenten. Een positieve sfeer. En contact met elkaar. En dan het mooie: de onzekerheid werd een startpunt voor kritisch denken.\n\nIn een tweede studie volgden zij en collega's vijftien studenten acht maanden lang, in teams van vier tot zes, die aan een innovatieproject werkten. Ze analyseerden negenendertig opnames van teamoverleg. De titel zegt het al: er zit meer dan een ik in zelfsturend leren.\n\nZe vonden drie mechanismen. Als iemand een emotie liet zien en de anderen nieuwsgierig reageerden, leidde dat tot zelfmonitoring of een gevoel van verantwoordelijkheid. Als de groep openstond voor creatieve ideeën, stimuleerde dat kritisch denken. En als er twistgesprekken ontstonden, frustreerde dat het leren, omdat het de band in de groep aantastte. Hun conclusie: emoties, openheid en verbondenheid drijven zelfsturend leren in teams.\n\nNu een interpretatie van mij. Dit lijkt sterk op het Agora-onderwijs, waar leerlingen veel vrijheid krijgen. En de bevindingen klinken als de zelfdeterminatietheorie: autonomie motiveert, maar zonder verbondenheid en houvast wordt vrijheid onzekerheid. Van Woezik gebruikt zelf het woord verbondenheid, maar dat ze haar resultaten zo aan die theorie koppelt, kan ik uit de samenvattingen niet afleiden.\n\nKort gezegd: bij deze studenten motiveerde vrijheid, maar gaf ze ook onzekerheid. Verbondenheid met docenten, een positieve sfeer en contact met elkaar hielpen hen daarmee om te gaan.",
+   "stilte": 0,
+   "generation_id": "EmjWM4UUtAzbyNwaVs38"
+  },
+  {
+   "id": "h2-1",
+   "tekst": "Deel twee. Hoeveel keuze?\n\nIedereen die leerlingen vrijheid geeft, botst op dezelfde vraag. Hoeveel keuze is goed? Een groep onderzoekers, met Molenaar als een van de auteurs, stelde die vraag voor leertechnologie, en vooral voor jonge leerlingen.\n\nHet kernbegrip is agency. Een werkdefinitie van mij: agency is het vermogen en de ruimte om zelf richting te geven aan wat je doet en leert. De onderzoekers legden filosofie, onderwijskunde en psychologie naast elkaar. Hun conclusie: er bestaan verschillende soorten en niveaus van agency. En de vaardigheden die je nodig hebt om er goed mee om te gaan, ontwikkelen zich naarmate kinderen ouder worden.\n\nIs meer agency dus altijd beter? Ja, of nee?",
+   "stem": "Deel twee. Hoeveel keuze?\n\nIedereen die leerlingen vrijheid geeft, botst op dezelfde vraag. Hoeveel keuze is goed? Een groep onderzoekers, met Molenaar als een van de auteurs, stelde die vraag voor leertechnologie, en vooral voor jonge leerlingen.\n\nHet kernbegrip is agency. Een werkdefinitie van mij: agency is het vermogen en de ruimte om zelf richting te geven aan wat je doet en leert. De onderzoekers legden filosofie, onderwijskunde en psychologie naast elkaar. Hun conclusie: er bestaan verschillende soorten en niveaus van agency. En de vaardigheden die je nodig hebt om er goed mee om te gaan, ontwikkelen zich naarmate kinderen ouder worden.\n\nIs meer agency dus altijd beter? Ja, of nee?",
+   "stilte": 3,
+   "generation_id": "bVvrmCd3XKk9LWI71Ts9"
+  },
+  {
+   "id": "h2-2",
+   "tekst": "Nee. Hun voorstel is een lus die zich aanpast. Het systeem bepaalt steeds opnieuw hoeveel keuze een leerling krijgt. Het zoekt een balans tussen vrij laten kiezen en de best passende inhoud aanbieden.\n\nNu mijn interpretatie: zie je de lijn met de vorige aflevering? Leerlingen die het voorstel van het systeem volgden, ervoeren minder keuze, maar ook minder druk en meer competentie. En bij hybride regulatie is het idee dat de sturing geleidelijk naar de leerling schuift. Keuzevrijheid lijkt dan geen aan-uitknop, maar iets wat meegroeit.\n\nKort gezegd: de vraag is niet of leerlingen keuze krijgen, maar hoeveel, op welk moment, en wat ze nodig hebben om die keuze goed te maken.",
+   "stem": "Nee. Hun voorstel is een lus die zich aanpast. Het systeem bepaalt steeds opnieuw hoeveel keuze een leerling krijgt. Het zoekt een balans tussen vrij laten kiezen en de best passende inhoud aanbieden.\n\nNu mijn interpretatie: zie je de lijn met de vorige aflevering? Leerlingen die het voorstel van het systeem volgden, ervoeren minder keuze, maar ook minder druk en meer competentie. En bij hybride regulatie is het idee dat de sturing geleidelijk naar de leerling schuift. Keuzevrijheid lijkt dan geen aan-uitknop, maar iets wat meegroeit.\n\nKort gezegd: de vraag is niet of leerlingen keuze krijgen, maar hoeveel, op welk moment, en wat ze nodig hebben om die keuze goed te maken.",
+   "stilte": 0,
+   "generation_id": "ZzhjfaspLdBZH3BTBSp0"
+  },
+  {
+   "id": "h3-1",
+   "tekst": "Deel drie. Het kader samengevoegd.\n\nAlles in dit deel is mijn interpretatie: een synthese van de vier afleveringen, geen bevinding van de onderzoekers.\n\nLaag één: het leraar-AI-systeem als eenheid. Van Molenaar: bestudeer niet de tool, maar het samenspel. En onderscheid vervangen, aanvullen en versterken.\n\nLaag twee: twee verdiepingen van leren. Uit het werk van de Bruin, Baars en collega's: leren is de taak én het meekijken naar je eigen leren. En gevoelens zoals moeite zijn verraderlijke signalen.\n\nLaag drie: sturing overdragen. Van Molenaar en Knoop-van Campen: technologie kan regulatie overnemen, of is bedoeld om die aan te leren, met een geleidelijke overdracht als doel.\n\nLaag vier: keuze die meegroeit, gedragen door verbondenheid. Van Van Woezik en het werk over agency: vrijheid motiveert, maar vraagt houvast en relatie.\n\nEn dan jouw idee: een leraar die hardop laat zien hoe hij AI gebruikt. Hoe past dat in het kader?",
+   "stem": "Deel drie. Het kader samengevoegd.\n\nAlles in dit deel is mijn interpretatie: een synthese van de vier afleveringen, geen bevinding van de onderzoekers.\n\nLaag één: het leraar-AI-systeem als eenheid. Van Molenaar: bestudeer niet de tool, maar het samenspel. En onderscheid vervangen, aanvullen en versterken.\n\nLaag twee: twee verdiepingen van leren. Uit het werk van de Bruin, Baars en collega's: leren is de taak én het meekijken naar je eigen leren. En gevoelens zoals moeite zijn verraderlijke signalen.\n\nLaag drie: sturing overdragen. Van Molenaar en Knoop-van Campen: technologie kan regulatie overnemen, of is bedoeld om die aan te leren, met een geleidelijke overdracht als doel.\n\nLaag vier: keuze die meegroeit, gedragen door verbondenheid. Van Van Woezik en het werk over agency: vrijheid motiveert, maar vraagt houvast en relatie.\n\nEn dan jouw idee: een leraar die hardop laat zien hoe hij AI gebruikt. Hoe past dat in het kader?",
+   "stilte": 4,
+   "generation_id": "LeamPKew47gI9jHqJ1iB"
+  },
+  {
+   "id": "h3-2",
+   "tekst": "Zo zie ik het. De leraar modelleert zelfsturing op het metaniveau, net als in de video's met een model van Raaijmakers, Baars en collega's. Maar het onderwerp is nu: hoe kies ik vandaag hoe ik AI inzet? Wordt het vervangen, aanvullen of versterken? Daarmee maak je Molenaars vormen van samenwerking zichtbaar voor leerlingen. En je kunt de keuzevrijheid laten meegroeien, zoals in de agency-lus.\n\nDaaruit volgen drie mogelijke onderzoeksvragen. Eén: leren leerlingen die een leraar zien modelleren beter kiezen hoe ze AI inzetten dan leerlingen die één vaste manier zien? Twee: verandert dat hun monitoring, bijvoorbeeld hoe ze moeite interpreteren? Drie: hoe hangt het samen met autonomie, competentie en verbondenheid?\n\nKort gezegd: vier lagen. Het systeem, het meekijken, de overdracht, en de keuze die meegroeit. Jouw idee verbindt ze, maar het blijft een hypothese die je moet toetsen.",
+   "stem": "Zo zie ik het. De leraar modelleert zelfsturing op het metaniveau, net als in de video's met een model van Raaijmakers, Baars en collega's. Maar het onderwerp is nu: hoe kies ik vandaag hoe ik AI inzet? Wordt het vervangen, aanvullen of versterken? Daarmee maak je Molenaars vormen van samenwerking zichtbaar voor leerlingen. En je kunt de keuzevrijheid laten meegroeien, zoals in de agency-lus.\n\nDaaruit volgen drie mogelijke onderzoeksvragen. Eén: leren leerlingen die een leraar zien modelleren beter kiezen hoe ze AI inzetten dan leerlingen die één vaste manier zien? Twee: verandert dat hun monitoring, bijvoorbeeld hoe ze moeite interpreteren? Drie: hoe hangt het samen met autonomie, competentie en verbondenheid?\n\nKort gezegd: vier lagen. Het systeem, het meekijken, de overdracht, en de keuze die meegroeit. Jouw idee verbindt ze, maar het blijft een hypothese die je moet toetsen.",
+   "stilte": 0,
+   "generation_id": "qQmpBHWNSTOXfloiGd0R"
+  },
+  {
+   "id": "h4-1",
+   "tekst": "Terug naar de studenten die ineens zelf hun onderwerp mochten kiezen. Ze voelden zich vrij en gemotiveerd, maar ook even onzeker. Wat hielp, waren de relatie met docenten en met elkaar, en een positieve sfeer.\n\nDrie dingen om te onthouden. Eén: in dit onderzoek motiveerde vrijheid, maar gaf ze ook onzekerheid, en verbondenheid hielp om die onzekerheid te gebruiken als startpunt voor kritisch denken. Twee: volgens het werk over agency is de juiste hoeveelheid keuze niet vast. Een systeem bepaalt die steeds opnieuw, in balans tussen vrij kiezen en passende inhoud toewijzen. Drie: het kader heeft vier lagen, en jouw onderzoeksidee kan ze verbinden.\n\nLeg nu in één zin hardop uit welke van de vier lagen jij als eerste zou willen onderzoeken, en waarom.",
+   "stem": "Terug naar de studenten die ineens zelf hun onderwerp mochten kiezen. Ze voelden zich vrij en gemotiveerd, maar ook even onzeker. Wat hielp, waren de relatie met docenten en met elkaar, en een positieve sfeer.\n\nDrie dingen om te onthouden. Eén: in dit onderzoek motiveerde vrijheid, maar gaf ze ook onzekerheid, en verbondenheid hielp om die onzekerheid te gebruiken als startpunt voor kritisch denken. Twee: volgens het werk over agency is de juiste hoeveelheid keuze niet vast. Een systeem bepaalt die steeds opnieuw, in balans tussen vrij kiezen en passende inhoud toewijzen. Drie: het kader heeft vier lagen, en jouw onderzoeksidee kan ze verbinden.\n\nLeg nu in één zin hardop uit welke van de vier lagen jij als eerste zou willen onderzoeken, en waarom.",
+   "stilte": 0,
+   "generation_id": "6RTrlplQ26OQLppd1WQO"
+  }
+ ],
+ "flow": "https://elevenlabs.io/app/flows/6enRfUZPalcyyhoNX4yA"
+}

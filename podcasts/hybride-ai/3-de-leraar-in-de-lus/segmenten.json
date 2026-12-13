@@ -1,0 +1,119 @@
+{
+ "stem": "Remko",
+ "voice_id": "vjeU1L5RIGPyrwuboFwz",
+ "model": "eleven_v4",
+ "hoofdstukken": [
+  {
+   "nr": "0",
+   "titel": "Opening",
+   "vwo": false,
+   "segmenten": [
+    "h0-1"
+   ],
+   "bestand": "podcasts/hybride-ai/3-de-leraar-in-de-lus/audio/0-0.mp3",
+   "duur": 29
+  },
+  {
+   "nr": "1",
+   "titel": "Het dashboard in de klas",
+   "vwo": false,
+   "segmenten": [
+    "h1-1",
+    "h1-2"
+   ],
+   "bestand": "podcasts/hybride-ai/3-de-leraar-in-de-lus/audio/1-1.mp3",
+   "duur": 84
+  },
+  {
+   "nr": "2",
+   "titel": "Een gelijkmatiger verdeling",
+   "vwo": false,
+   "segmenten": [
+    "h2-1",
+    "h2-2"
+   ],
+   "bestand": "podcasts/hybride-ai/3-de-leraar-in-de-lus/audio/2-2.mp3",
+   "duur": 77
+  },
+  {
+   "nr": "3",
+   "titel": "Sturing overdragen",
+   "vwo": false,
+   "segmenten": [
+    "h3-1",
+    "h3-2"
+   ],
+   "bestand": "podcasts/hybride-ai/3-de-leraar-in-de-lus/audio/3-3.mp3",
+   "duur": 145
+  },
+  {
+   "nr": "4",
+   "titel": "Afsluiting",
+   "vwo": false,
+   "segmenten": [
+    "h4-1"
+   ],
+   "bestand": "podcasts/hybride-ai/3-de-leraar-in-de-lus/audio/4-4.mp3",
+   "duur": 49
+  }
+ ],
+ "segmenten": [
+  {
+   "id": "h0-1",
+   "tekst": "Een leraar loopt door de klas met een tablet in de hand. Op het scherm ziet ze live hoe dertig leerlingen hun sommen maken. Wie vastloopt, en wie vliegt.\n\nWat doet zo'n scherm met haar? Gaat ze anders lesgeven? En wat als de leerlingen zelf zo'n scherm krijgen?\n\nIn deze aflevering drie stappen. Eén: wat leraren met een dashboard doen. Twee: waarom een dashboard feedback gelijkmatiger kan verdelen. Drie: hoe je de sturing stap voor stap van de computer naar de leerling overdraagt.",
+   "stem": "Een leraar loopt door de klas met een tablet in de hand. Op het scherm ziet ze live hoe dertig leerlingen hun sommen maken. Wie vastloopt, en wie vliegt.\n\nWat doet zo'n scherm met haar? Gaat ze anders lesgeven? En wat als de leerlingen zelf zo'n scherm krijgen?\n\nIn deze aflevering drie stappen. Eén: wat leraren met een dashboard doen. Twee: waarom een dashboard feedback gelijkmatiger kan verdelen. Drie: hoe je de sturing stap voor stap van de computer naar de leerling overdraagt.",
+   "stilte": 0,
+   "generation_id": "kUzYoyuh8taxjnMHyzkI"
+  },
+  {
+   "id": "h1-1",
+   "tekst": "Deel één. Het dashboard in de klas.\n\nEen dashboard voor leraren toont live gegevens over hoe leerlingen vorderen en presteren. Anders gezegd: het is een venster op het leerproces, terwijl het gebeurt.\n\nInge Molenaar en Carolien Knoop-van Campen keken in achtendertig rekenlessen op de basisschool wat leraren ermee deden. Ze observeerden de lessen. Daarna vroegen ze de leraren in interviews hoe ze de informatie op het dashboard hadden gelezen en begrepen. Die methode heet stimulated recall.\n\nHoe vaak denk je dat een leraar gemiddeld per les op het dashboard keek?",
+   "stem": "Deel één. Het dashboard in de klas.\n\nEen dashboard voor leraren toont live gegevens over hoe leerlingen vorderen en presteren. Anders gezegd: het is een venster op het leerproces, terwijl het gebeurt.\n\nInge Molenaar en Carolien Knoop-van Campen keken in achtendertig rekenlessen op de basisschool wat leraren ermee deden. Ze observeerden de lessen. Daarna vroegen ze de leraren in interviews hoe ze de informatie op het dashboard hadden gelezen en begrepen. Die methode heet stimulated recall.\n\nHoe vaak denk je dat een leraar gemiddeld per les op het dashboard keek?",
+   "stilte": 3,
+   "generation_id": "JenrlSozloXrSv9L4klT"
+  },
+  {
+   "id": "h1-2",
+   "tekst": "Gemiddeld acht komma drie keer. En het belangrijke punt: leraren lazen de gegevens niet los. Ze combineerden ze met wat ze al wisten over de leerling en de klas. Stel je voor, als voorbeeld van mij: een rood vakje betekent iets anders bij een leerling die net ziek was dan bij een leerling die zit te dromen.\n\nNa het kijken gaven leraren vooral feedback, op de taak en op het proces. En leraren die vaker keken, haalden meer en meer verschillende kennis naar boven, en gaven meer en meer gevarieerde feedback. De onderzoekers zien dit als eerste bewijs dat dashboards het lesgeven geleidelijk veranderen.\n\nKort gezegd: een dashboard is geen automatische piloot. Leraren lezen het met hun eigen kennis van de leerling. Mijn interpretatie: dat lijkt op de samenwerking tussen leraar en AI uit aflevering één.",
+   "stem": "Gemiddeld acht komma drie keer. En het belangrijke punt: leraren lazen de gegevens niet los. Ze combineerden ze met wat ze al wisten over de leerling en de klas. Stel je voor, als voorbeeld van mij: een rood vakje betekent iets anders bij een leerling die net ziek was dan bij een leerling die zit te dromen.\n\nNa het kijken gaven leraren vooral feedback, op de taak en op het proces. En leraren die vaker keken, haalden meer en meer verschillende kennis naar boven, en gaven meer en meer gevarieerde feedback. De onderzoekers zien dit als eerste bewijs dat dashboards het lesgeven geleidelijk veranderen.\n\nKort gezegd: een dashboard is geen automatische piloot. Leraren lezen het met hun eigen kennis van de leerling. Mijn interpretatie: dat lijkt op de samenwerking tussen leraar en AI uit aflevering één.",
+   "stilte": 0,
+   "generation_id": "lDQJ7BkAdaKW8ZoNEe2t"
+  },
+  {
+   "id": "h2-1",
+   "tekst": "Deel twee. Een gelijkmatiger verdeling.\n\nEerst twee soorten feedback, in mijn eigen uitleg. Feedback op de taak gaat vooral over het antwoord. Feedback op het proces gaat over hoe je het aanpakt. Anders gezegd: taakfeedback gaat over de uitkomst, procesfeedback over de weg ernaartoe. Procesfeedback geldt als het meest effectief. Toch is ze schaars.\n\nKnoop-van Campen en collega's vergeleken in vijfendertig klassen twee situaties. Feedback die de leraar gaf na een blik op het dashboard. En feedback die de leraar uit zichzelf gaf, of omdat een leerling iets vroeg.\n\nWat denk je: welke van de twee leverde meer procesfeedback op?",
+   "stem": "Deel twee. Een gelijkmatiger verdeling.\n\nEerst twee soorten feedback, in mijn eigen uitleg. Feedback op de taak gaat vooral over het antwoord. Feedback op het proces gaat over hoe je het aanpakt. Anders gezegd: taakfeedback gaat over de uitkomst, procesfeedback over de weg ernaartoe. Procesfeedback geldt als het meest effectief. Toch is ze schaars.\n\nKnoop-van Campen en collega's vergeleken in vijfendertig klassen twee situaties. Feedback die de leraar gaf na een blik op het dashboard. En feedback die de leraar uit zichzelf gaf, of omdat een leerling iets vroeg.\n\nWat denk je: welke van de twee leverde meer procesfeedback op?",
+   "stilte": 3,
+   "generation_id": "4XauooMtIJSOrjExsAm7"
+  },
+  {
+   "id": "h2-2",
+   "tekst": "Na het dashboard gaven leraren ongeveer evenveel taak- als procesfeedback. Uit zichzelf of na een vraag gaven ze veel meer taakfeedback dan procesfeedback. En dat verschil was het grootst bij zwakkere leerlingen.\n\nDenk even na over wat dat betekent. Bij feedback die niet door het dashboard werd uitgelokt, kregen zwakkere leerlingen vooral taakfeedback. Na een blik op het dashboard was de verdeling over leerlingen van verschillend niveau gelijkmatiger. De onderzoekers spreken van een mogelijk belangrijk gelijkmakend effect.\n\nKort gezegd: dashboards kunnen ervoor zorgen dat de soorten feedback gelijkmatiger verdeeld worden over leerlingen van verschillend niveau.",
+   "stem": "Na het dashboard gaven leraren ongeveer evenveel taak- als procesfeedback. Uit zichzelf of na een vraag gaven ze veel meer taakfeedback dan procesfeedback. En dat verschil was het grootst bij zwakkere leerlingen.\n\nDenk even na over wat dat betekent. Bij feedback die niet door het dashboard werd uitgelokt, kregen zwakkere leerlingen vooral taakfeedback. Na een blik op het dashboard was de verdeling over leerlingen van verschillend niveau gelijkmatiger. De onderzoekers spreken van een mogelijk belangrijk gelijkmakend effect.\n\nKort gezegd: dashboards kunnen ervoor zorgen dat de soorten feedback gelijkmatiger verdeeld worden over leerlingen van verschillend niveau.",
+   "stilte": 0,
+   "generation_id": "JAypdSrwbzDZ3R71L9E4"
+  },
+  {
+   "id": "h3-1",
+   "tekst": "Deel drie. Sturing overdragen.\n\nEr zit een paradox in slimme leertechnologie. Een systeem dat voor elke leerling de juiste volgende som kiest, neemt hem ook het nadenken daarover uit handen. Molenaar schrijft dat de meeste adaptieve leertechnologieën de regulatie van leerlingen overnemen.\n\nHaar alternatief noemt ze hybride mens-AI-regulatie. Regulatie is dan een gezamenlijke taak van leerling en AI. En die taak schuift geleidelijk op: van sturing door de AI naar sturing door de leerling zelf, via verschillende tussenvormen. Anders gezegd: de AI is als de zijwieltjes van een fiets, en het doel is dat ze er uiteindelijk af kunnen. Ze richt zich op leerlingen van tien tot veertien jaar.\n\nTwee verwante studies, met Knoop-van Campen als auteur, onderzochten vormen van gedeelde sturing.\n\nIn de eerste deden honderdveertien leerlingen uit groep zeven mee. Een deel werkte een week lang met een vorm van samen sturen met de computer, de rest oefende alleen met de software. De leerlingen in die groep stelden doelen voor de dag en voor de week, en zagen hoe ver ze kwamen. Zij maakten meer opgaven en werkten nauwkeuriger. Maar ze leerden niet meer. Bij het moeilijkste onderwerp leerde de controlegroep zelfs meer. De onderzoekers noemen eerlijk de beperkingen: een kleine groep, verschillen tussen de groepen, een korte duur, en mogelijk overbelasting bij het moeilijke onderwerp.\n\nIn de tweede studie mochten achtenzeventig leerlingen uit groep zeven zelf de moeilijkheid kiezen: makkelijk, midden of moeilijk. Ze zagen daarbij een persoonlijk dashboard met een voorstel.\n\nMoeilijke opgaven kiezen hing samen met meer plezier en meer competentie. Makkelijke kiezen hing samen met meer druk en spanning. En wie het voorstel van het systeem volgde?",
+   "stem": "Deel drie. Sturing overdragen.\n\nEr zit een paradox in slimme leertechnologie. Een systeem dat voor elke leerling de juiste volgende som kiest, neemt hem ook het nadenken daarover uit handen. Molenaar schrijft dat de meeste adaptieve leertechnologieën de regulatie van leerlingen overnemen.\n\nHaar alternatief noemt ze hybride mens-AI-regulatie. Regulatie is dan een gezamenlijke taak van leerling en AI. En die taak schuift geleidelijk op: van sturing door de AI naar sturing door de leerling zelf, via verschillende tussenvormen. Anders gezegd: de AI is als de zijwieltjes van een fiets, en het doel is dat ze er uiteindelijk af kunnen. Ze richt zich op leerlingen van tien tot veertien jaar.\n\nTwee verwante studies, met Knoop-van Campen als auteur, onderzochten vormen van gedeelde sturing.\n\nIn de eerste deden honderdveertien leerlingen uit groep zeven mee. Een deel werkte een week lang met een vorm van samen sturen met de computer, de rest oefende alleen met de software. De leerlingen in die groep stelden doelen voor de dag en voor de week, en zagen hoe ver ze kwamen. Zij maakten meer opgaven en werkten nauwkeuriger. Maar ze leerden niet meer. Bij het moeilijkste onderwerp leerde de controlegroep zelfs meer. De onderzoekers noemen eerlijk de beperkingen: een kleine groep, verschillen tussen de groepen, een korte duur, en mogelijk overbelasting bij het moeilijke onderwerp.\n\nIn de tweede studie mochten achtenzeventig leerlingen uit groep zeven zelf de moeilijkheid kiezen: makkelijk, midden of moeilijk. Ze zagen daarbij een persoonlijk dashboard met een voorstel.\n\nMoeilijke opgaven kiezen hing samen met meer plezier en meer competentie. Makkelijke kiezen hing samen met meer druk en spanning. En wie het voorstel van het systeem volgde?",
+   "stilte": 3,
+   "generation_id": "5HPjZebrsDu6LaIRMBs2"
+  },
+  {
+   "id": "h3-2",
+   "tekst": "Die ervoer minder keuze. Maar ook minder druk, en meer plezier en competentie.\n\nNu een interpretatie van mij, geen conclusie van de onderzoekers. Dit raakt direct aan de zelfdeterminatietheorie uit je vorige reeks. Een goed voorstel kan competentie voeden, ook als het wat keuzevrijheid kost. Autonomie is dan niet hetzelfde als alles zelf kiezen. Het is een verband, geen bewezen oorzaak, want deze studie meet samenhang. Voor jouw coachgesprekken is de vraag: wanneer geef je een voorstel, en wanneer laat je de leerling helemaal vrij?\n\nKort gezegd: slimme technologie kan sturing overnemen, of is bedoeld om sturing aan te leren. Samen sturen, met doelen stellen en voortgang zien, leverde in deze studie nog geen extra leerwinst op.",
+   "stem": "Die ervoer minder keuze. Maar ook minder druk, en meer plezier en competentie.\n\nNu een interpretatie van mij, geen conclusie van de onderzoekers. Dit raakt direct aan de zelfdeterminatietheorie uit je vorige reeks. Een goed voorstel kan competentie voeden, ook als het wat keuzevrijheid kost. Autonomie is dan niet hetzelfde als alles zelf kiezen. Het is een verband, geen bewezen oorzaak, want deze studie meet samenhang. Voor jouw coachgesprekken is de vraag: wanneer geef je een voorstel, en wanneer laat je de leerling helemaal vrij?\n\nKort gezegd: slimme technologie kan sturing overnemen, of is bedoeld om sturing aan te leren. Samen sturen, met doelen stellen en voortgang zien, leverde in deze studie nog geen extra leerwinst op.",
+   "stilte": 0,
+   "generation_id": "LKf0H0UWAwnvV6YmVH7F"
+  },
+  {
+   "id": "h4-1",
+   "tekst": "Terug naar de leraar met de tablet. Het scherm maakt haar niet overbodig. Zij leest het met haar kennis van wie er achter elk vakje zit.\n\nDrie dingen om te onthouden. Eén: leraren lezen dashboards met hun eigen kennis van de leerling, en gaan geleidelijk anders lesgeven. Twee: na een dashboardcheck zijn taak- en procesfeedback gelijkmatiger verdeeld over leerlingen van verschillend niveau. Drie: hybride regulatie wil sturing geleidelijk overdragen van AI naar leerling, maar betere zelfsturing leverde nog niet vanzelf meer leren op.\n\nLeg nu in één zin hardop uit wat het verschil is tussen een systeem dat regulatie overneemt en een systeem dat regulatie aanleert.\n\nIn de laatste aflevering gaan we naar het werk van Tamara van Woezik, over zelfsturing en vrijheid. En we leggen alles samen tot één theoretisch kader voor jouw onderzoek.",
+   "stem": "Terug naar de leraar met de tablet. Het scherm maakt haar niet overbodig. Zij leest het met haar kennis van wie er achter elk vakje zit.\n\nDrie dingen om te onthouden. Eén: leraren lezen dashboards met hun eigen kennis van de leerling, en gaan geleidelijk anders lesgeven. Twee: na een dashboardcheck zijn taak- en procesfeedback gelijkmatiger verdeeld over leerlingen van verschillend niveau. Drie: hybride regulatie wil sturing geleidelijk overdragen van AI naar leerling, maar betere zelfsturing leverde nog niet vanzelf meer leren op.\n\nLeg nu in één zin hardop uit wat het verschil is tussen een systeem dat regulatie overneemt en een systeem dat regulatie aanleert.\n\nIn de laatste aflevering gaan we naar het werk van Tamara van Woezik, over zelfsturing en vrijheid. En we leggen alles samen tot één theoretisch kader voor jouw onderzoek.",
+   "stilte": 0,
+   "generation_id": "3kzX0cCCjnjg28gsqbLZ"
+  }
+ ],
+ "flow": "https://elevenlabs.io/app/flows/6enRfUZPalcyyhoNX4yA"
+}

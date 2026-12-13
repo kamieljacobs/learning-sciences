@@ -1,0 +1,184 @@
+{
+ "10.1787/2cc25e37-en": {
+  "leesniveau": "volledige tekst",
+  "gebruikt_in": "afl. 1 (h1, h2)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "hybride-ai",
+   "adaptieve-technologie",
+   "zelfregulatie"
+  ],
+  "samenvatting": "OECD-hoofdstuk: zes niveaus van automatisering (naar de auto-industrie) voor gepersonaliseerd leren, met voorbeelden; detecteren-diagnosticeren-handelen; meeste schooltools op niveau 1-3; pleidooi voor hybride systemen en drie beleidsaanbevelingen."
+ },
+ "10.1111/ejed.12527": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "afl. 1 (h2)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "hybride-ai"
+  ],
+  "samenvatting": "Introduceert augmentatieperspectief en hybride intelligentie als gemeenschappelijke taal; detect-diagnose-act; zes niveaus; zelfregulatie als voorbeeld."
+ },
+ "10.1016/j.caeai.2022.100070": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "afl. 3 (h3)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "hybride-ai",
+   "zelfregulatie",
+   "agency"
+  ],
+  "samenvatting": "Concept hybride mens-AI-regulatie: regulatie als gezamenlijke taak die geleidelijk van AI naar leerling schuift; adaptieve leertechnologie neemt regulatie nu juist over; 10-14 jaar; prototype."
+ },
+ "10.1016/j.chb.2022.107547": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "afl. 2 (h3)",
+  "relevantie": "nuttig",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "adaptieve-technologie",
+   "zelfregulatie",
+   "multimodale-data"
+  ],
+  "samenvatting": "Gepersonaliseerde scaffolds op basis van live tracedata (n=36) vs algemene (n=32) vs geen (n=30): meer zelfregulerende activiteiten, geen effect op leeruitkomst."
+ },
+ "10.1007/s10648-023-09749-x": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "afl. 4 (h2)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "agency",
+   "adaptieve-technologie"
+  ],
+  "samenvatting": "Agency vanuit filosofie, onderwijs en psychologie; typen en niveaus; ontwikkelingsvoorwaarden; personalisatielus die adaptief bepaalt hoeveel keuze een kind krijgt."
+ },
+ "10.1109/tlt.2018.2851585": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "afl. 3 (h1)",
+  "relevantie": "nuttig",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "dashboards",
+   "leraar"
+  ],
+  "samenvatting": "38 rekenlessen: leraren keken gemiddeld 8,3 keer per les, interpreteerden met eigen kennis van leerlingen, gaven vooral taak- en procesfeedback; dashboards veranderen lesgeven geleidelijk."
+ },
+ "10.1080/10494820.2021.1931346": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "afl. 3 (h2)",
+  "relevantie": "nuttig",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "dashboards",
+   "leraar"
+  ],
+  "samenvatting": "35 klassen: na dashboard evenveel taak- als procesfeedback, zonder dashboard vooral taakfeedback (vooral bij zwakkere leerlingen): gelijkmakend effect."
+ },
+ "10.3389/feduc.2024.1435483": {
+  "leesniveau": "volledige tekst",
+  "gebruikt_in": "afl. 3 (h3)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "zelfregulatie",
+   "adaptieve-technologie",
+   "agency"
+  ],
+  "samenvatting": "Quasi-experiment, 114 leerlingen groep 7: co-regulatie (doelen stellen + voortgang) gaf meer opgaven en hogere nauwkeurigheid maar geen hogere leerwinst; onderschatting bij makkelijke, overschatting bij moeilijke stof."
+ },
+ "10.1111/jcal.12936": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "afl. 3 (h3)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "dashboards",
+   "agency",
+   "motivatie-emotie"
+  ],
+  "samenvatting": "78 leerlingen groep 7 kiezen moeilijkheid: moeilijk kiezen samen met meer plezier en competentie, makkelijk met meer druk; voorstel volgen: minder keuze, minder druk, meer plezier en competentie (correlationeel)."
+ },
+ "10.1007/s10648-020-09576-4": {
+  "leesniveau": "volledige tekst",
+  "gebruikt_in": "afl. 2 (h1, h2)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "inspanning-monitoring",
+   "zelfregulatie"
+  ],
+  "samenvatting": "Effort monitoring and regulation-kader: integratie cognitieve-belastingstheorie en zelfregulatie; drie onderzoeksvragen (inspanning monitoren, reguleren, belasting optimaliseren); inleiding special issue."
+ },
+ "10.1007/s10648-020-09569-3": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "afl. 2 (h2)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "inspanning-monitoring"
+  ],
+  "samenvatting": "Meta-analyse: inspanning en monitoringsoordelen negatief verband (r = −.355); niet meer significant bij doel-gestuurde regulatie; sterker bij probleemoplossen."
+ },
+ "10.1007/s11251-017-9434-0": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "afl. 2 (h3)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "modelling",
+   "zelfregulatie"
+  ],
+  "samenvatting": "Videovoorbeelden met een model dat oplost, zichzelf beoordeelt en de volgende taak kiest: algoritme en vuistregel verbeteren beide de toetsprestatie na zelfstandig leren en de transfer van taakkeuze (keuze voor een fictieve klasgenoot); vuistregel niet beter."
+ },
+ "10.1080/0142159x.2021.1885637": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "afl. 4 (h1)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "zelfsturing",
+   "motivatie-emotie"
+  ],
+  "samenvatting": "15 studenten in teams, 8 maanden: emotie + nieuwsgierige reactie → zelfmonitoring; openheid → kritisch denken; twistgesprekken → minder cohesie. Emoties, openheid en verbondenheid drijven zelfsturend leren."
+ },
+ "10.1080/2331186x.2019.1615766": {
+  "leesniveau": "abstract",
+  "gebruikt_in": "afl. 4 (h1)",
+  "relevantie": "kern",
+  "relevantie_status": "voorstel Claude",
+  "thema": [
+   "zelfsturing",
+   "motivatie-emotie"
+  ],
+  "samenvatting": "Open Space in medische opleiding: autonomie motiveert, zelf structureren geeft onzekerheid; verbondenheid met docenten, sfeer en peers helpen; onzekerheid wordt startpunt voor kritisch denken."
+ },
+ "_extra": [
+  {
+   "doi": "",
+   "titel": "Hybrid human-AI collaboration in education as future scenario (hoofdstuk 11 in: Co-constructing visions for the future of teaching, OECD)",
+   "auteurs": "Inge Molenaar",
+   "jaar": "",
+   "bron": "OECD Publishing",
+   "type": "book-chapter",
+   "onderzoekers": "Molenaar",
+   "citaties": "",
+   "citaties_per_jaar": "",
+   "impact": "onbekend (niet in OpenAlex gevonden)",
+   "open_access": "gratis online",
+   "oa_link": "https://www.oecd.org/en/publications/co-constructing-visions-for-the-future-of-teaching_6211411f-en/full-report/component-17.html",
+   "thema": "hybride-ai; leraar",
+   "thema_status": "vastgesteld",
+   "relevantie": "kern",
+   "relevantie_status": "voorstel Claude",
+   "leesniveau": "volledige tekst",
+   "gebruikt_in": "afl. 1 (h3)",
+   "samenvatting": "Kritiek op AI-onderzoek dat de leraar impliciet vervangbaar maakt; leraar-AI-systeem als analyse-eenheid; vervanging, gedeeltelijke vervanging, complementatie, augmentatie; co-creatie in NOLAI. Jaartal niet op de pagina vermeld.",
+   "steekproef": "",
+   "openalex": ""
+  }
+ ]
+}
