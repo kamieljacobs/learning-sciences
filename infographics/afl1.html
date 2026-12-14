@@ -4,117 +4,189 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Infographic 1 · Van vervangen naar versterken</title>
+<title>Studiekaart · Van vervangen naar versterken</title>
 <link rel="stylesheet" href="stijl.css">
-<style>:root{--accent:#5b5bd6;--accent-zacht:#ecebfb}.getallen div p{font-size:8.1pt}</style>
+<link rel="stylesheet" href="studiekaart.css">
+<style>:root{--accent:#5b5bd6;--accent-zacht:#ecebfb}.kaart > svg{max-height:74mm}</style>
 </head>
 <body>
-<nav class="scherm"><a href="../index.html">← Learning sciences</a><a href="../podcasts/index.html#van-vervangen-naar-versterken">Luister de aflevering</a><a href="pdf/afl1-van-vervangen-naar-versterken.pdf" download>Download pdf</a></nav>
+<nav class="scherm"><a href="../index.html">← Learning sciences</a><a href="../podcasts/index.html#van-vervangen-naar-versterken">Luister de aflevering</a><a href="pdf/afl1-van-vervangen-naar-versterken.pdf" download>Download pdf (2 pagina's)</a></nav>
+
 <main class="pagina">
   <header class="kop">
     <div>
-      <div class="reeks">Learning sciences · Hybride AI en zelfregulatie · aflevering 1</div>
+      <div class="reeks">Studiekaart · Hybride AI · aflevering 1 · pagina 1: het mechanisme</div>
       <h1>Van vervangen naar versterken</h1>
-      <div class="vraag">Moet AI de leraar vervangen, of samen met de leraar beter worden?</div>
+      <div class="vraag">Hoe worden leraar en AI samen beter dan elk apart?</div>
     </div>
     <div class="nr">1</div>
   </header>
 
+  <div class="kernzin">In één zin: volgens Molenaar schuift controle in <b>zes niveaus</b> van leraar naar techniek, maar zit de praktijk op niveau 1 tot 3; AI <b>detecteert, diagnosticeert en handelt</b> (handelen is het moeilijkst); en de eenheid van onderzoek moet het <b>leraar-AI-systeem</b> zijn, van vervanging tot versterking.</div>
+
   <section class="kaart">
-    <h2><span class="num">①</span>Zes niveaus van automatisering</h2>
-    <svg viewBox="0 0 640 150" role="img" aria-label="Trap van zes niveaus, van leraar naar technologie">
-      <rect x="112" y="2" width="306" height="20" rx="10" fill="#ecebfb"/>
-      <text x="265" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#3b3bb0">meeste tools die scholen echt gebruiken</text>
-      <rect x="10" y="94" width="92" height="20" rx="3" fill="#e3e2f8"/>
-      <rect x="112" y="80" width="92" height="34" rx="3" fill="#cfcdf4"/>
-      <rect x="214" y="66" width="92" height="48" rx="3" fill="#a9a6ec"/>
-      <rect x="316" y="52" width="92" height="62" rx="3" fill="#8582e2"/>
-      <rect x="418" y="38" width="92" height="76" rx="3" fill="#5f5bd3"/>
-      <rect x="520" y="24" width="92" height="90" rx="3" fill="#3b3bb0"/>
-      <g font-family="Fraunces,serif" font-weight="700" font-size="18" text-anchor="middle">
-        <text x="56" y="110" fill="#3b3bb0">0</text><text x="158" y="104" fill="#3b3bb0">1</text><text x="260" y="90" fill="#fff">2</text><text x="362" y="76" fill="#fff">3</text><text x="464" y="62" fill="#fff">4</text><text x="566" y="48" fill="#fff">5</text>
+    <h2><span class="num">①</span>Het kader in één beeld</h2>
+    <svg viewBox="0 0 740 320" role="img" aria-label="Zes automatiseringsniveaus, de detecteer-diagnosticeer-handel-cyclus en vormen van samenwerking">
+      <defs>
+        <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1c2333"/></marker>
+        <marker id="mv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#5b5bd6"/></marker>
+        <marker id="stop" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5,0V10" stroke="#a32d2d" stroke-width="3"/></marker>
+      </defs>
+      <g font-family="Source Sans 3, sans-serif">
+        <text x="30" y="10" font-size="8.6" font-weight="700" fill="#5b5bd6">ZES NIVEAUS VAN AUTOMATISERING</text>
+        <rect x="30" y="16" width="190" height="27" rx="4" fill="#3f3fa8"/><text x="36" y="34" font-size="9.4" fill="#fff"><tspan font-weight="700">5</tspan> volledig: techniek doet alles</text>
+        <rect x="30" y="47" width="190" height="27" rx="4" fill="#5b5bd6"/><text x="36" y="65" font-size="9.4" fill="#fff"><tspan font-weight="700">4</tspan> hoog: één vakgebied, zeldzaam</text>
+        <rect x="30" y="78" width="190" height="27" rx="4" fill="#8f8fe6"/><text x="36" y="96" font-size="9.4" fill="#fff"><tspan font-weight="700">3</tspan> conditioneel: waarschuwt leraar</text>
+        <rect x="30" y="109" width="190" height="27" rx="4" fill="#b8b8f0"/><text x="36" y="127" font-size="9.4" fill="#1c2333"><tspan font-weight="700">2</tspan> gedeeltelijk: losse taken</text>
+        <rect x="30" y="140" width="190" height="27" rx="4" fill="#dcdcf8"/><text x="36" y="158" font-size="9.4" fill="#1c2333"><tspan font-weight="700">1</tspan> assistentie: dashboard, ELO</text>
+        <rect x="30" y="171" width="190" height="27" rx="4" fill="#fff" stroke="#d9d3c7"/><text x="36" y="189" font-size="9.4" fill="#1c2333"><tspan font-weight="700">0</tspan> leraar doet alles</text>
+        <path d="M224 80H232V166H224" fill="none" stroke="#245a33" stroke-width="1.6"/>
+        <text x="238" y="118" font-size="8.8" font-weight="700" fill="#245a33">meeste</text><text x="238" y="129" font-size="8.8" font-weight="700" fill="#245a33">school-</text><text x="238" y="140" font-size="8.8" font-weight="700" fill="#245a33">tools</text>
+        <text x="16" y="180" font-size="8.6" fill="#5b6475" transform="rotate(-90 16 180)">controle schuift naar techniek →</text>
+        <rect x="30" y="220" width="230" height="78" rx="8" fill="#ecebfb"/>
+        <text x="145" y="240" text-anchor="middle" font-size="10" font-weight="700" fill="#3f3fa8">Taken van een leraar (schatting)</text>
+        <text x="145" y="258" text-anchor="middle" font-size="9.6" fill="#1c2333">± 6% vervangbaar · ± 22% knelpunt</text>
+        <text x="145" y="274" text-anchor="middle" font-size="9.6" fill="#1c2333">± 72% verdeling leraar en AI</text>
+        <text x="145" y="290" text-anchor="middle" font-size="8.6" fill="#5b6475">Lassébie &amp; Quintini, via Molenaar</text>
+
+        <g text-anchor="middle">
+        <text x="292" y="10" text-anchor="start" font-size="8.6" font-weight="700" fill="#5b5bd6">WAT AI DOET</text>
+        <rect x="292" y="16" width="130" height="54" rx="8" fill="#fff" stroke="#5b5bd6"/><text x="357" y="37" font-size="11" font-weight="700" fill="#3f3fa8">Detecteren</text><text x="357" y="52" font-size="8.8" fill="#5b6475">gedrag, lichaam,</text><text x="357" y="63" font-size="8.8" fill="#5b6475">context, zelfrapportage</text>
+        <rect x="450" y="16" width="130" height="54" rx="8" fill="#fff" stroke="#5b5bd6"/><text x="515" y="37" font-size="11" font-weight="700" fill="#3f3fa8">Diagnosticeren</text><text x="515" y="52" font-size="8.8" fill="#5b6475">kennis (meeste werk),</text><text x="515" y="63" font-size="8.8" fill="#5b6475">motivatie, emotie, SRL</text>
+        <rect x="608" y="16" width="126" height="54" rx="8" fill="#5b5bd6"/><text x="671" y="37" font-size="11" font-weight="700" fill="#fff">Handelen</text><text x="671" y="52" font-size="8.8" fill="#ecebfb">stap · taak · curriculum</text><text x="671" y="63" font-size="8.8" fill="#ecebfb">het moeilijkst</text>
+
+        <rect x="292" y="100" width="150" height="54" rx="8" fill="#fbecec"/><text x="367" y="119" font-size="9.8" font-weight="700" fill="#a32d2d">Barrières</text><text x="367" y="133" font-size="8.8" fill="#a32d2d">leraar buiten de lus;</text><text x="367" y="145" font-size="8.8" fill="#a32d2d">scholen werken in groepen</text>
+        <rect x="292" y="168" width="150" height="34" rx="8" fill="#fff" stroke="#d9d3c7"/><text x="367" y="189" font-size="9.8" font-weight="700">Langzame adoptie</text>
+
+        <rect x="470" y="100" width="150" height="54" rx="8" fill="#3f3fa8"/><text x="545" y="120" font-size="10" font-weight="700" fill="#fff">Eenheid van onderzoek:</text><text x="545" y="134" font-size="10" font-weight="700" fill="#fff">leraar-AI-systeem</text><text x="545" y="147" font-size="8.6" fill="#ecebfb">niet de tool alleen</text>
+        <rect x="644" y="100" width="90" height="102" rx="8" fill="#ecebfb"/><text x="689" y="118" font-size="9.4" font-weight="700" fill="#3f3fa8">Co-evolutie</text><text x="689" y="134" font-size="8.6" fill="#1c2333">dashboard</text><text x="689" y="148" font-size="8.6" fill="#1c2333">→ anders</text><text x="689" y="160" font-size="8.6" fill="#1c2333">feedback geven</text><text x="689" y="174" font-size="8.6" fill="#1c2333">→ vragen om</text><text x="689" y="186" font-size="8.6" fill="#1c2333">nieuwe functies</text>
+        <rect x="490" y="168" width="148" height="34" rx="8" fill="#fbecec"/><text x="564" y="184" font-size="9.4" font-weight="700" fill="#a32d2d">Oververtrouwen in AI</text><text x="564" y="196" font-size="8.4" fill="#a32d2d">(meta-review, buiten onderwijs)</text>
+
+        <rect x="292" y="232" width="104" height="58" rx="6" fill="#f1efe9"/><text x="344" y="252" font-size="9.4" font-weight="700">Vervanging</text><text x="344" y="266" font-size="8.4" fill="#5b6475">tutorsysteem</text><text x="344" y="277" font-size="8.4" fill="#5b6475">zonder leraar</text>
+        <rect x="402" y="232" width="104" height="58" rx="6" fill="#ecebfb"/><text x="454" y="250" font-size="9.2" font-weight="700">Gedeeltelijke</text><text x="454" y="262" font-size="9.2" font-weight="700">vervanging</text><text x="454" y="276" font-size="8.4" fill="#5b6475">AI: goed/fout</text>
+        <rect x="512" y="232" width="104" height="58" rx="6" fill="#dcdcf8"/><text x="564" y="252" font-size="9.4" font-weight="700">Aanvulling</text><text x="564" y="266" font-size="8.4" fill="#5b6475">spraakherkenning</text><text x="564" y="277" font-size="8.4" fill="#5b6475">volgt lezen</text>
+        <rect x="622" y="232" width="112" height="58" rx="6" fill="#b8b8f0"/><text x="678" y="252" font-size="9.4" font-weight="700">Versterking</text><text x="678" y="266" font-size="8.4" fill="#1c2333">AI voorspelt,</text><text x="678" y="277" font-size="8.4" fill="#1c2333">leraar verfijnt</text>
+        <text x="513" y="310" font-size="8.8" fill="#5b6475">technologie-gericht  ←——————→  mens-gericht</text>
+        </g>
       </g>
-      <g text-anchor="middle" fill="#1c2333" font-size="11">
-        <text x="56" y="130" font-weight="700">leraar alleen</text><text x="56" y="144" fill="#5b6475">geen technologie</text>
-        <text x="158" y="130" font-weight="700">assistentie</text><text x="158" y="144" fill="#5b6475">dashboard, ELO</text>
-        <text x="260" y="130" font-weight="700">deels</text><text x="260" y="144" fill="#5b6475">Snappet</text>
-        <text x="362" y="130" font-weight="700">conditioneel</text><text x="362" y="144" fill="#5b6475">MATHia</text>
-        <text x="464" y="130" font-weight="700">hoog</text><text x="464" y="144" fill="#5b6475">MathSpring</text>
-        <text x="566" y="130" font-weight="700">volledig</text><text x="566" y="144" fill="#5b6475">consumenten-apps</text>
+      <path d="M422 43H446" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M580 43H604" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M367 154V164" stroke="#a32d2d" stroke-width="2" stroke-dasharray="3 2" marker-end="url(#stop)"/>
+      <path d="M480 154C468 190 462 210 458 228" fill="none" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M638 190C664 208 676 216 678 228" fill="none" stroke="#a32d2d" stroke-width="2" marker-end="url(#stop)"/>
+      <path d="M620 127H640" stroke="#5b5bd6" stroke-width="1.6" marker-end="url(#mv)"/>
+      <path d="M260 259H288" stroke="#1c2333" stroke-width="1.6" marker-end="url(#m)"/>
+      <g font-family="Fraunces, serif" font-size="11" font-weight="700" fill="#5b5bd6" text-anchor="middle">
+        <circle cx="16" cy="24" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="16" y="28">1</text>
+        <circle cx="434" cy="30" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="434" y="34">2</text>
+        <circle cx="671" cy="84" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="671" y="88">3</text>
+        <circle cx="384" cy="160" r="8.5" fill="#fff" stroke="#a32d2d"/><text x="384" y="164" fill="#a32d2d">4</text>
+        <circle cx="452" cy="186" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="452" y="190">5</text>
+        <circle cx="700" cy="212" r="8.5" fill="#fff" stroke="#a32d2d"/><text x="700" y="216" fill="#a32d2d">6</text>
+        <circle cx="630" cy="114" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="630" y="118">7</text>
+        <circle cx="274" cy="246" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="274" y="250">8</text>
       </g>
     </svg>
-    <p style="margin-top:1mm">Model uit de auto-industrie (SAE), door Molenaar toegepast op gepersonaliseerd leren. Controle schuift van leraar naar technologie. Snappet: ±2800 Nederlandse scholen (±45% van de basisscholen); MATHia: ±600.000 leerlingen (VS); niveau 4 is zeldzaam. Of niveau 5 op school wenselijk is, betwijfelt zij.</p>
-    <div class="bron">Molenaar 2021, OECD Digital Education Outlook, H3 <span class="lees vol">volledige tekst</span></div>
+    <div class="legenda">
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#1c2333" stroke-width="2"/></svg>aangehaald onderzoek / waarneming</span>
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#1c2333" stroke-width="2" stroke-dasharray="6 4"/></svg>indeling of stelling van het kader</span>
+      <span><svg width="14" height="10"><path d="M7 0V10" stroke="#a32d2d" stroke-width="3"/></svg>remt</span>
+      <span>schematisch</span>
+    </div>
   </section>
+
+  <section class="kaart">
+    <h2><span class="num">②</span>De pijlen uitgelegd: oorzaak → gevolg, en hoe zeker</h2>
+    <div class="pijlen">
+      <div class="pijl"><span class="n">1</span><div><b>Zes niveaus</b>Model uit de auto-industrie toegepast op gepersonaliseerd leren; voorbeelden: Snappet (2), MATHia (3). Meeste schooltools op niveau 1 tot 3. <span class="tag t-mech">kader</span><span class="bw">Molenaar 2021, OECD H3</span></div></div>
+      <div class="pijl"><span class="n">2</span><div><b>Detecteren → diagnosticeren → handelen</b>Gedeelde taal voor wat AI doet; het meeste werk gaat over kennis in gestructureerde vakken. <span class="tag t-mech">kader</span><span class="bw">Molenaar 2021; cyclus: Molenaar 2022 (abstract)</span></div></div>
+      <div class="pijl"><span class="n">3</span><div><b>Handelen het moeilijkst</b>Heel veel mogelijke reacties en weinig bewijs over welke werkt; meten blijft lastig, zeker bij zelfsturing. <span class="tag t-mech">stelling</span><span class="bw">Molenaar 2021</span></div></div>
+      <div class="pijl"><span class="n">4</span><div><b>Barrières ⊣ adoptie</b>Leraren voelen zich buiten de lus gezet; scholen organiseren leren in groepen, niet per individu. <span class="tag t-mech">stelling</span><span class="bw">Molenaar 2021</span></div></div>
+      <div class="pijl"><span class="n">5</span><div><b>Leraar-AI-systeem → vormen van samenwerking</b>"Verbetert deze AI het leren?" behandelt de leraar stilzwijgend als vervangbaar; bestudeer het duo. <span class="tag t-mech">kader</span><span class="bw">Molenaar 2026, OECD H11</span></div></div>
+      <div class="pijl"><span class="n">6</span><div><b>Oververtrouwen ⊣ versterking</b>Mens-AI-combinaties presteerden vaak slechter dan de beste van beide, vooral bij beslissen; geen onderwijsstudies. <span class="tag t-emp">aangehaald</span><span class="bw">Vaccaro e.a. 2024, via Molenaar 2026 H11</span></div></div>
+      <div class="pijl"><span class="n">7</span><div><b>Co-evolutie</b>Dashboardinformatie beïnvloedt hoe leraren feedback geven en verdelen; volgens de notities vragen leraren daarna om nieuwe functies. <span class="tag t-emp">aangehaald</span><span class="bw">Knoop-van Campen e.a. 2021, via Molenaar 2026 H11</span></div></div>
+      <div class="pijl"><span class="n">8</span><div><b>Taken → arbeidsdeling</b>Schatting: weinig vervangbaar, het meeste leent zich voor verdeling tussen leraar en AI. <span class="tag t-emp">aangehaalde schatting</span><span class="bw">Lassébie &amp; Quintini 2022, via Molenaar 2026 H11</span></div></div>
+    </div>
+  </section>
+
+  <footer class="voet"><b>Kernbronnen</b> · Molenaar (2021) OECD Digital Education Outlook, H3, volledige tekst · Molenaar (2026), OECD Co-constructing visions for the future of teaching, H11, volledige tekst · Molenaar (2022) EJED, abstract.</footer>
+</main>
+
+<main class="pagina">
+  <header class="kop">
+    <div>
+      <div class="reeks">Studiekaart · Hybride AI · aflevering 1 · pagina 2: begrippen, wortels en verbanden</div>
+      <h1>Waar past dit in het kader?</h1>
+    </div>
+    <div class="nr">1</div>
+  </header>
 
   <div class="rij r2">
     <section class="kaart">
-      <h2><span class="num">②</span>Detecteren, diagnose, handelen</h2>
-      <svg viewBox="0 0 300 100" role="img" aria-label="Cyclus van drie stappen">
-        <defs><marker id="pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#5b5bd6"/></marker></defs>
-        <g font-size="12" text-anchor="middle">
-          <circle cx="50" cy="44" r="34" fill="#ecebfb"/><text x="50" y="41" font-weight="700">detecteren</text><text x="50" y="55" font-size="10" fill="#5b6475">gegevens</text>
-          <circle cx="150" cy="44" r="34" fill="#cfcdf4"/><text x="150" y="41" font-weight="700">diagnose</text><text x="150" y="55" font-size="10" fill="#5b6475">wat speelt er?</text>
-          <circle cx="250" cy="44" r="34" fill="#5b5bd6"/><text x="250" y="41" font-weight="700" fill="#fff">handelen</text><text x="250" y="55" font-size="9" fill="#fff">moeilijkste stap</text>
-        </g>
-        <path d="M86 44H112" stroke="#5b5bd6" stroke-width="2" marker-end="url(#pijl)"/>
-        <path d="M186 44H212" stroke="#5b5bd6" stroke-width="2" marker-end="url(#pijl)"/>
-        <path d="M250 80 Q150 112 50 80" fill="none" stroke="#5b5bd6" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#pijl)"/>
-      </svg>
-      <ul class="punt">
-        <li><b>Detecteren:</b> gedrag (logs, oogbewegingen), lichaam (hartslag, huidgeleiding), context (spraak, video), zelfrapportage.</li>
-        <li><b>Diagnose:</b> kennis, motivatie, metacognitie, emotie. Meeste werk gaat over kennis in gestructureerde vakken.</li>
-        <li><b>Handelen</b> op stap-, taak- of curriculumniveau. Moeilijkst: veel mogelijke reacties, weinig bewijs.</li>
-      </ul>
-      <div class="bron">Molenaar 2021 (OECD) <span class="lees vol">volledige tekst</span> · Molenaar 2022, EJED <span class="lees abs">abstract</span></div>
+      <h2><span class="num">③</span>Kernbegrippen</h2>
+      <dl class="begr">
+        <dt>Automatiseringsniveau</dt><dd>Hoeveel controle bij de techniek ligt, van 0 (leraar) tot 5 (techniek).</dd>
+        <dt>Detecteren</dt><dd>Gegevens verzamelen: logbestanden, muis, ogen, hartslag, spraak, zelfrapportage.</dd>
+        <dt>Diagnosticeren</dt><dd>Afleiden wat er in de leerling omgaat: kennis, motivatie, emotie, zelfregulatie.</dd>
+        <dt>Adaptiviteit</dt><dd>Op stapniveau (feedback in een opgave), taakniveau (volgende opgave), curriculumniveau (volgorde).</dd>
+        <dt>Leraar-AI-systeem</dt><dd>Het duo als eenheid van onderzoek, niet de tool alleen.</dd>
+        <dt>Complementatie</dt><dd>AI versterkt een bestaande lespraktijk, zoals spraakherkenning die het lezen continu volgt.</dd>
+        <dt>Augmentatie</dt><dd>AI maakt nieuwe lespraktijken mogelijk, bv. de AI voorspelt, de leraar verfijnt.</dd>
+      </dl>
+      <div class="bron">Molenaar 2021 (H3) en 2026 (H11) <span class="lees vol">volledige tekst</span> · 2022 <span class="lees abs">abstract</span></div>
     </section>
 
     <section class="kaart">
-      <h2><span class="num">③</span>Vier vormen van samenwerking</h2>
-      <svg viewBox="0 0 300 150" role="img" aria-label="Vier vormen van samenwerking tussen leraar en AI">
-        <g font-size="11.5">
-          <rect x="2" y="14" width="146" height="62" rx="6" fill="#eef0f4"/>
-          <text x="10" y="32" font-weight="700">Volledige vervanging</text><text x="10" y="48" fill="#5b6475">remediëring: tutorsysteem,</text><text x="10" y="62" fill="#5b6475">zonder hulp van leraar</text>
-          <rect x="152" y="14" width="146" height="62" rx="6" fill="#eef0f4"/>
-          <text x="160" y="32" font-weight="700">Gedeeltelijke vervanging</text><text x="160" y="48" fill="#5b6475">AI: direct goed/fout;</text><text x="160" y="62" fill="#5b6475">uitleg blijft bij leraar</text>
-          <rect x="2" y="84" width="146" height="62" rx="6" fill="#cfcdf4"/>
-          <text x="10" y="102" font-weight="700">Aanvulling</text><text x="10" y="118" fill="#3b3bb0">spraakherkenning volgt</text><text x="10" y="132" fill="#3b3bb0">het lezen continu</text>
-          <rect x="152" y="84" width="146" height="62" rx="6" fill="#5b5bd6"/>
-          <text x="160" y="102" font-weight="700" fill="#fff">Versterking</text><text x="160" y="118" fill="#fff">AI voorspelt wat de klas</text><text x="160" y="132" fill="#fff">nodig heeft, leraar verfijnt</text>
-        </g>
-        <text x="2" y="9" font-size="9.5" font-weight="700" fill="#5b6475">TECHNOLOGIE-GERICHT ↑</text>
-        <text x="298" y="9" font-size="9.5" font-weight="700" fill="#3b3bb0" text-anchor="end">↓ MENS-GERICHT (onder)</text>
-      </svg>
-      <p><b>Analyse-eenheid = het leraar-AI-systeem</b>, niet de tool. De vraag "verbetert deze AI het leren?" behandelt de leraar stilzwijgend als vervangbaar.</p>
-      <div class="bron">Molenaar, OECD-hoofdstuk 11 (Co-constructing visions…) <span class="lees vol">volledige tekst</span></div>
+      <h2><span class="num">④</span>Wortels: waarop Molenaar voortbouwt</h2>
+      <div class="tijdlijn">
+        <div><span class="j">1950s</span><span><b>Skinner</b>: leermachines; volledige automatisering lang het sjabloon.</span></div>
+        <div><span class="j">—</span><span><b>Bloom</b>: persoonlijke tutor ± 2 standaarddeviaties; heranalyse <b>VanLehn</b>: ± 0,75; goede tutorsystemen evenaren tutoren in smalle domeinen.</span></div>
+        <div><span class="j">—</span><span><b>SAE-niveaus</b> van zelfrijdende auto's.</span></div>
+        <div><span class="j">2019-20</span><span><b>Dellermann</b>, <b>Akata e.a.</b>: hybride intelligentie.</span></div>
+        <div><span class="j">2022</span><span><b>Lassébie &amp; Quintini</b>: welke taken zijn te automatiseren.</span></div>
+        <div><span class="j">2023</span><span><b>Milanez</b>: vervanging, complementatie, augmentatie.</span></div>
+        <div><span class="j">2024</span><span><b>Cukurova</b>: socio-technisch systeem. <b>Vaccaro e.a.</b>: meta-review mens + AI.</span></div>
+      </div>
+      <div class="bron">Rol zoals Molenaar ze beschrijft · zelf <span class="lees">niet gelezen</span></div>
     </section>
   </div>
 
   <section class="kaart">
-    <div class="getallen">
-      <div><div class="getal">≈2 SD<small>→ ≈0,75</small></div><p>Effect van een persoonlijke tutor volgens Bloom; een heranalyse (VanLehn) komt lager uit. Goede tutorsystemen evenaren mensen in <b>smalle</b> domeinen.</p></div>
-      <div><div class="getal">6 · 22 · 72<small>%</small></div><p>Taken van leraren: vervangbaar · knelpunt voor automatisering · geschikt voor arbeidsdeling (Lassébie &amp; Quintini 2022, aangehaald door Molenaar).</p></div>
-      <div><div class="getal">mens+AI<small>≠ vanzelf beter</small></div><p>Meta-review (Vaccaro e.a. 2024): combinaties presteren vaak slechter dan de beste van mens of AI alleen, vooral bij beslissingen. Geen onderwijsstudies. Samenwerking gaat niet vanzelf goed.</p></div>
-    </div>
-    <div class="bron">Molenaar 2021 en OECD-hoofdstuk 11 <span class="lees vol">volledige tekst</span></div>
+    <h2><span class="num">⑤</span>Hoe sterk is het bewijs per schakel?</h2>
+    <table class="bewijs">
+      <tr><th>Schakel</th><th>Soort bewijs</th><th>Bij wie</th><th>Let op</th></tr>
+      <tr><td>Praktijk zit op niveau 1-3</td><td>overzicht met voorbeelden</td><td>Snappet ± 2800 NL-basisscholen (± 45%); MATHia ± 600.000 leerlingen</td><td>stand bij verschijnen (2021)</td></tr>
+      <tr><td>Tutor ↔ leerwinst</td><td>aangehaald (Bloom, VanLehn)</td><td>ontbreekt</td><td>effect kleiner na heranalyse; smalle domeinen</td></tr>
+      <tr><td>Handelen het moeilijkst; barrières</td><td>stelling uit overzicht</td><td>n.v.t.</td><td>geen eigen meting</td></tr>
+      <tr><td>Mens + AI vaak slechter dan beste van beide</td><td>aangehaalde meta-review</td><td>studies buiten onderwijs</td><td>niet zomaar naar de klas</td></tr>
+      <tr><td>Taakverdeling 6 / 22 / 72%</td><td>aangehaalde schatting</td><td>ontbreekt</td><td>classificatie van taken; methode niet gelezen</td></tr>
+    </table>
   </section>
 
   <div class="rij r2">
     <section class="kaart int">
-      <span class="label">Interpretatie · geen bevinding uit de bronnen</span>
-      <p>Mijn onderzoeksidee (een leraar die zijn AI-gebruik hardop voordoet) past in dit kader: de eenheid wordt <b>leraar + AI + leerling</b>. De vraag wordt welke vorm van samenwerking de leraar voordoet: vervanging of versterking?</p>
+      <span class="label">Verbanden met de rest van het kader · interpretatie</span>
+      <ul class="punt">
+        <li><b>Handelen vraagt pedagogisch oordeel</b>: daar komt de leraar weer in beeld.</li>
+        <li><b>Controleren achteraf</b> lijkt eerder op gedeeltelijke vervanging dan op versterking.</li>
+        <li><b>Onderzoeksidee</b>: een leraar die zijn AI-gebruik voordoet; bestudeer dan het systeem leraar-AI-leerling. Welke vorm doet hij voor?</li>
+        <li><b>Oververtrouwen ↔ SYNC-valkuilen</b>: wie te veel aan AI overlaat, belandt mogelijk op de automatische piloot (reeks 2).</li>
+      </ul>
     </section>
-    <section class="kaart int">
-      <span class="label">Gespreksvragen · eigen suggesties</span>
-      <ol class="vragen">
-        <li>Hoe meet je in een klas welke vorm van samenwerking er feitelijk plaatsvindt?</li>
-        <li>Op welk automatiseringsniveau zou een AI-coach in mijn studie zitten?</li>
-        <li>Hoe voorkom je dat leerlingen te veel op de AI vertrouwen?</li>
+    <section class="kaart toets">
+      <h2><span class="num">⑥</span>Toets jezelf</h2>
+      <ol>
+        <li>Op welke niveaus zitten de meeste schooltools?</li>
+        <li>Noem de drie stappen en de moeilijkste.</li>
+        <li>Op welke drie niveaus kan AI zich aanpassen?</li>
+        <li>Waarom is "werkt deze AI?" volgens Molenaar te smal?</li>
+        <li>Wat is het verschil tussen complementatie en augmentatie?</li>
       </ol>
+      <div class="antw"><b>Antwoorden in het kort.</b> 1 niveau 1 tot 3. 2 detecteren, diagnosticeren, handelen; handelen. 3 stap, taak, curriculum. 4 het behandelt de leraar als vervangbaar; bestudeer het leraar-AI-systeem. 5 bestaande praktijk versterken vs nieuwe praktijk mogelijk maken (AI voorspelt, leraar verfijnt).</div>
     </section>
   </div>
 
-  <footer class="voet"><b>Bronnen</b> · Molenaar, I. (2021). Personalisation of learning: Towards hybrid human-AI learning technologies. OECD Digital Education Outlook 2021, H3. doi:10.1787/2cc25e37-en · Molenaar, I. (2022). Towards hybrid human-AI learning technologies. European Journal of Education. doi:10.1111/ejed.12527 · Molenaar, I. Hybrid human-AI collaboration in education as future scenario. OECD, Co-constructing visions for the future of teaching, H11 (jaar niet vermeld). Volledig register: kamieljacobs.github.io/learning-sciences/bronnen.html</footer>
+  <footer class="voet"><b>Bronnen</b> · Molenaar, I. (2021). Personalisation of learning: Towards hybrid human-AI learning technologies. OECD Digital Education Outlook 2021, H3. doi:10.1787/2cc25e37-en <i>volledige tekst</i> · Molenaar, I. (2026). Hybrid human-AI collaboration in education as future scenario. In OECD, Co-constructing visions for the future of teaching, H11. doi:10.1787/6211411f-en <i>volledige tekst</i> · Molenaar, I. (2022). Towards hybrid human-AI learning technologies. European Journal of Education. doi:10.1111/ejed.12527 <i>abstract</i> · Werken in de tijdlijn alleen zoals Molenaar ze aanhaalt; niet zelf gelezen.</footer>
 </main>
 </body>
 </html>

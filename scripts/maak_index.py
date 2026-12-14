@@ -51,7 +51,7 @@ for r in R:
         inf = a.get('infographic'); p = pdf(inf)
         knoppen = [f'<a class="knop" href="podcasts/index.html#{a["id"]}">▶ Luister</a>']
         if inf:
-            knoppen.append(f'<a class="knop stil" href="{inf}">Infographic</a>')
+            knoppen.append(f'<a class="knop stil" href="{inf}">Studiekaart</a>')
         if p:
             knoppen.append(f'<a class="knop stil" href="{p}" download>Pdf</a>')
         rijen.append(f'''    <li class="afl"><img src="{a['beeld']}" alt=""><div class="ai"><div class="at"><span class="anr">{a['nr']}</span>{e(a['titel'])}</div><div class="av">{e(a.get('vraag',''))}</div><div class="am">{duur(a)} min · {len(a['hoofdstukken'])} delen</div><div class="ak">{' '.join(knoppen)}</div></div></li>''')
@@ -112,7 +112,7 @@ h3{{font:700 20px/1.2 var(--titel);margin:30px 0 10px}}
   <header class="tool-kop">
     <div class="mono">Persoonlijke studiesite · theoretisch kader</div>
     <h1>Learning sciences</h1>
-    <p>Een theoretisch kader op promotieniveau, om naar te luisteren. Elke reeks bestaat uit podcasts met per aflevering een A4-infographic om naast het luisteren of in een gesprek te gebruiken.</p>
+    <p>Een theoretisch kader op promotieniveau, om naar te luisteren. Elke reeks bestaat uit podcasts met per aflevering een studiekaart van twee A4-pagina's: het oorzaak-gevolgmechanisme, kernbegrippen, de wortels in eerdere literatuur, de sterkte van het bewijs, verbanden met de andere reeksen en toetsvragen.</p>
     <div class="stats">{stats}</div>
   </header>
   <h3 id="reeksen">Reeksen</h3>
@@ -130,7 +130,7 @@ h3{{font:700 20px/1.2 var(--titel);margin:30px 0 10px}}
    <ul class="bron">
     <li>Alleen bronnen uit OpenAlex of Europe PMC, met DOI. Per bron staat erbij of de volledige tekst, alleen de samenvatting of alleen de titel gelezen is (<a href="bronnen.html">bronnenregister</a>).</li>
     <li>Elke bewering in een aflevering is gekoppeld aan een studie (zie de kop van elk script). Eigen interpretaties worden in de aflevering hardop zo genoemd.</li>
-    <li>Elk script en elke infographic is vóór publicatie gecontroleerd door een aparte controle-agent. Steekproeven door mij staan in het register.</li>
+    <li>Elk script en elke studiekaart is vóór publicatie gecontroleerd door een aparte controle-agent. Steekproeven door mij staan in het register.</li>
    </ul>
   </section>
   <footer class="tool-voet">Persoonlijke studiesite van Kamiel Jacobs. Podcasts gemaakt met Claude en ElevenLabs (stem Remko). Gegevens over publicaties: OpenAlex (CC0).</footer>

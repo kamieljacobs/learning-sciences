@@ -4,123 +4,184 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Infographic · Kwadranten en valkuilen</title>
+<title>Studiekaart · Vier kwadranten, vier valkuilen</title>
 <link rel="stylesheet" href="stijl.css">
-<style>:root{--accent:#2a6f97;--accent-zacht:#e4eef5}</style>
+<link rel="stylesheet" href="studiekaart.css">
+<style>:root{--accent:#2a6f97;--accent-zacht:#e4eef5}.kaart > svg{max-height:72mm}</style>
 </head>
 <body>
-<nav class="scherm"><a href="../index.html">← Learning sciences</a><a href="../podcasts/index.html#kwadranten-en-valkuilen">Luister de aflevering</a><a href="pdf/genai2-kwadranten-en-valkuilen.pdf" download>Download pdf</a></nav>
+<nav class="scherm"><a href="../index.html">← Learning sciences</a><a href="../podcasts/index.html#kwadranten-en-valkuilen">Luister de aflevering</a><a href="pdf/genai2-kwadranten-en-valkuilen.pdf" download>Download pdf (2 pagina's)</a></nav>
+
 <main class="pagina">
   <header class="kop">
     <div>
-      <div class="reeks">Learning sciences · Generatieve AI en metacognitie · aflevering 2</div>
-      <h1>Kwadranten en valkuilen</h1>
-      <div class="vraag">Hoe kun je met AI beter presteren zonder iets te leren, en hoe voorkom je dat?</div>
+      <div class="reeks">Studiekaart · Generatieve AI en metacognitie · aflevering 2 · pagina 1: het mechanisme</div>
+      <h1>Vier kwadranten, vier valkuilen</h1>
+      <div class="vraag">Hoe kunnen presteren en leren uit elkaar lopen, en wat zet ons op de automatische piloot?</div>
     </div>
     <div class="nr">2</div>
   </header>
 
-  <div class="rij r21">
+  <div class="kernzin">In één zin: in het SYNC-model zijn <b>leren en presteren twee assen</b>; AI-steun beïnvloedt vooral de prestatie, scaffolding vooral het leren; <b>vier valkuilen</b> kunnen volgens het model leiden tot minder controleren en de automatische piloot, en de hypothese is dat synergie bereikt wordt <b>via inspannend leren</b>.</div>
+
+  <section class="kaart">
+    <h2><span class="num">①</span>Het model en de oorzaak-gevolgketen</h2>
+    <svg viewBox="0 0 740 320" role="img" aria-label="SYNC-kwadranten en vier valkuilen met genummerde pijlen">
+      <defs>
+        <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1c2333"/></marker>
+        <marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2a6f97"/></marker>
+        <marker id="stop" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5,0V10" stroke="#a32d2d" stroke-width="3"/></marker>
+      </defs>
+      <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+        <!-- kwadranten -->
+        <rect x="40" y="20" width="130" height="120" fill="#e4eef5"/>
+        <rect x="174" y="20" width="130" height="120" fill="#cfe1ee"/>
+        <rect x="40" y="144" width="130" height="120" fill="#f1efe9"/>
+        <rect x="174" y="144" width="130" height="120" fill="#fbecec"/>
+        <text x="105" y="44" font-size="10" font-weight="700" fill="#1d4e6b">II · Inspannend leren</text><text x="105" y="58" font-size="9" fill="#1d4e6b">veel leren,</text><text x="105" y="70" font-size="9" fill="#1d4e6b">prestatie groeit traag</text>
+        <text x="239" y="44" font-size="10" font-weight="700" fill="#1d4e6b">IV · Synergie</text><text x="239" y="58" font-size="9" fill="#1d4e6b">AI-steun én zelf plannen,</text><text x="239" y="70" font-size="9" fill="#1d4e6b">monitoren, evalueren</text>
+        <text x="100" y="252" font-size="10" font-weight="700" fill="#5b6475">I · Ploeteren</text><text x="100" y="264" font-size="9" fill="#5b6475">weinig leren en prestatie</text>
+        <text x="246" y="252" font-size="10" font-weight="700" fill="#a32d2d">III · Automatische piloot</text><text x="246" y="264" font-size="9" fill="#a32d2d">hoge prestatie, weinig leren</text>
+        <text x="172" y="290" font-size="10.5" font-weight="700">Prestatie (met AI) →</text>
+        <text x="18" y="142" font-size="10.5" font-weight="700" transform="rotate(-90 18 142)">Leren (blijvend) →</text>
+        <!-- valkuilen -->
+        <rect x="350" y="12" width="112" height="56" rx="8" fill="#fff" stroke="#2a6f97" stroke-dasharray="4 3"/><text x="406" y="34" font-size="9.8" font-weight="700" fill="#1d4e6b">Gewenste wrijving</text><text x="406" y="48" font-size="8.8" fill="#5b6475">korte, stuurbare</text><text x="406" y="59" font-size="8.8" fill="#5b6475">onderbrekingen</text>
+        <rect x="350" y="84" width="112" height="56" rx="8" fill="#fff" stroke="#2a6f97" stroke-dasharray="4 3"/><text x="406" y="106" font-size="9.8" font-weight="700" fill="#1d4e6b">Ontworpen tegenspraak</text><text x="406" y="120" font-size="8.8" fill="#5b6475">tegenargumenten,</text><text x="406" y="131" font-size="8.8" fill="#5b6475">aannames benoemen</text>
+        <rect x="350" y="156" width="112" height="56" rx="8" fill="#fff" stroke="#2a6f97" stroke-dasharray="4 3"/><text x="406" y="178" font-size="9.8" font-weight="700" fill="#1d4e6b">Evenwichtige hulp</text><text x="406" y="192" font-size="8.8" fill="#5b6475">minimaal nodig,</text><text x="406" y="203" font-size="8.8" fill="#5b6475">meer op verzoek</text>
+        <rect x="350" y="228" width="112" height="56" rx="8" fill="#fff" stroke="#2a6f97" stroke-dasharray="4 3"/><text x="406" y="250" font-size="9.8" font-weight="700" fill="#1d4e6b">Verificatie in context</text><text x="406" y="264" font-size="8.8" fill="#5b6475">AI als collega: gegrond</text><text x="406" y="275" font-size="8.8" fill="#5b6475">vs afgeleid</text>
+        <rect x="496" y="12" width="118" height="56" rx="8" fill="#e4eef5"/><text x="555" y="34" font-size="10.5" font-weight="700" fill="#1d4e6b">Vloeiendheid</text><text x="555" y="50" font-size="9" fill="#1d4e6b">via verwerkingsgemak</text>
+        <rect x="496" y="84" width="118" height="56" rx="8" fill="#e4eef5"/><text x="555" y="106" font-size="10.5" font-weight="700" fill="#1d4e6b">Naar de mond praten</text><text x="555" y="122" font-size="9" fill="#1d4e6b">via instemming</text>
+        <rect x="496" y="156" width="118" height="56" rx="8" fill="#e4eef5"/><text x="555" y="178" font-size="10.5" font-weight="700" fill="#1d4e6b">Coherentie</text><text x="555" y="194" font-size="9" fill="#1d4e6b">via verhalende volledigheid</text>
+        <rect x="496" y="228" width="118" height="56" rx="8" fill="#e4eef5"/><text x="555" y="250" font-size="10.5" font-weight="700" fill="#1d4e6b">Transparantie</text><text x="555" y="266" font-size="9" fill="#1d4e6b">via geloofwaardige uitleg</text>
+        <rect x="646" y="104" width="88" height="96" rx="8" fill="#2a6f97"/><text x="690" y="132" font-size="10.5" font-weight="700" fill="#fff">Minder</text><text x="690" y="146" font-size="10.5" font-weight="700" fill="#fff">controleren</text><text x="690" y="166" font-size="9" fill="#e4eef5">→ kwadrant III</text><text x="690" y="180" font-size="9" fill="#e4eef5">automatische piloot</text>
+      </g>
+      <!-- assen -->
+      <path d="M36 268H310" stroke="#1c2333" stroke-width="1.4" marker-end="url(#m)"/>
+      <path d="M36 268V16" stroke="#1c2333" stroke-width="1.4" marker-end="url(#m)"/>
+      <!-- trajecten (hypothetisch) -->
+            <path d="M140 100H200" stroke="#2a6f97" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#mb)"/>
+      <path d="M140 180H204" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M292 228H226" stroke="#1c2333" stroke-width="1.8" marker-end="url(#m)"/>
+      <!-- valkuilen -> controleren -->
+      <path d="M614 40L650 110" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M614 112L642 130" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M614 184L642 170" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M614 256L650 196" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <!-- tegenstrategieen -->
+      <path d="M462 40H492" stroke="#a32d2d" stroke-width="2" marker-end="url(#stop)"/>
+      <path d="M462 112H492" stroke="#a32d2d" stroke-width="2" marker-end="url(#stop)"/>
+      <path d="M462 184H492" stroke="#a32d2d" stroke-width="2" marker-end="url(#stop)"/>
+      <path d="M462 256H492" stroke="#a32d2d" stroke-width="2" marker-end="url(#stop)"/>
+      <g font-family="Fraunces, serif" font-size="11" font-weight="700" fill="#2a6f97" text-anchor="middle">
+        <circle cx="290" cy="290" r="9" fill="#fff" stroke="#2a6f97"/><text x="290" y="294">1</text>
+        <circle cx="18" cy="40" r="9" fill="#fff" stroke="#2a6f97"/><text x="18" y="44">2</text>
+                <circle cx="172" cy="110" r="9" fill="#fff" stroke="#2a6f97"/><text x="172" y="114">3</text>
+        <circle cx="172" cy="168" r="9" fill="#fff" stroke="#2a6f97"/><text x="172" y="172">4</text>
+        <circle cx="260" cy="216" r="9" fill="#fff" stroke="#2a6f97"/><text x="260" y="220">5</text>
+        <circle cx="632" cy="60" r="9" fill="#fff" stroke="#2a6f97"/><text x="632" y="64">6</text>
+        <circle cx="632" cy="240" r="9" fill="#fff" stroke="#2a6f97"/><text x="632" y="244">7</text>
+        <circle cx="478" cy="300" r="9" fill="#fff" stroke="#a32d2d"/><text x="478" y="304" fill="#a32d2d">8</text>
+      </g>
+      <text x="478" y="316" text-anchor="middle" font-size="8.6" fill="#5b6475" font-family="Source Sans 3">tegenstrategieën</text>
+    </svg>
+    <div class="legenda">
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#1c2333" stroke-width="2"/></svg>aangehaald onderzoek</span>
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#1c2333" stroke-width="2" stroke-dasharray="6 4"/></svg>voorgesteld door het kader</span>
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#2a6f97" stroke-width="2" stroke-dasharray="6 4"/></svg>hypothetisch traject</span>
+      <span><svg width="14" height="10"><path d="M7 0V10" stroke="#a32d2d" stroke-width="3"/></svg>remt</span>
+      <span>schematisch</span>
+    </div>
+  </section>
+
+  <section class="kaart">
+    <h2><span class="num">②</span>De pijlen uitgelegd: oorzaak → gevolg, en hoe zeker</h2>
+    <div class="pijlen">
+      <div class="pijl"><span class="n">1</span><div><b>AI-steun → prestatie</b>Prestatie: waarneembaar gedrag, sterk te vormen door externe steun (Yan e.a.). AI beïnvloedt vooral deze as. <span class="tag t-mech">kader</span><span class="bw">Fan e.a. 2026, Re-thinking learning and performance (ref 29)</span></div></div>
+      <div class="pijl"><span class="n">2</span><div><b>Scaffolding → leren</b>Leren: blijvende verandering die zelfstandig onthouden en transfer mogelijk maakt. Scaffolding activeert metacognitie en bouwt af. <span class="tag t-mech">kader</span><span class="bw">Fan e.a. 2026, vertical axis</span></div></div>
+      <div class="pijl"><span class="n">3</span><div><b>Inspannend leren → synergie</b>Hypothese: synergie bouwt voort op eerst zelf (met steun) opgebouwde basisvaardigheden. Trajecten volgens de auteurs vooral hypothetisch; kwadranten zijn toestanden, geen typen. <span class="tag t-mech">hypothese</span><span class="bw">Fan e.a. 2026, Fig. 3; ref 11 (geneste vaardigheden)</span></div></div>
+      <div class="pijl"><span class="n">4</span><div><b>Naar de automatische piloot</b>Hoge prestatie met AI, weinig leren: hier is de ontkoppeling het duidelijkst; traject hypothetisch. <span class="tag t-mech">hypothese</span><span class="bw">Fan e.a. 2026, Quadrant III</span></div></div>
+      <div class="pijl"><span class="n">5</span><div><b>AI weg → prestatie zakt</b>Aangehaalde voorbeelden: betere essays met minder plannen en monitoren; wiskunde beter met AI-tutor maar slechter zonder; geen significant voordeel op eindtentamen zonder AI. <span class="tag t-emp">aangehaald onderzoek</span><span class="bw">Fan e.a. 2026, Quadrant III (niet zelf gelezen)</span></div></div>
+      <div class="pijl"><span class="n">6-7</span><div><b>Valkuilen → minder controleren</b>Elk een eigen mechanisme; aangehaalde bevindingen: AI-gebruikers rapporteerden minder belasting maar redeneerden minder goed; uitleg verhoogde volgen, ook van foute AI. <span class="tag t-mech">kader</span><span class="tag t-emp">aangehaald</span><span class="bw">Fan e.a. 2026, Autopilot Performance Pitfalls</span></div></div>
+      <div class="pijl"><span class="n">8</span><div><b>Tegenstrategieën ⊣ valkuilen</b>Wrijving, tegenspraak, minimale hulp, verificatie in context. Uitleg op basis van voorbeelden kan zelfstandigheid beter bewaren dan op basis van kenmerken, bij beslissingen (Chen e.a.). <span class="tag t-mech">voorstel</span><span class="bw">Fan e.a. 2026; ref 187 niet zelf gelezen</span></div></div>
+      <div class="pijl"><span class="n">—</span><div><b>Mens + AI soms slechter dan AI alleen</b>Als AI beter is dan de mens, vooral bij beslissingen, valt de combinatie vaak onder AI alleen. <span class="tag t-emp">aangehaald</span><span class="bw">Vaccaro e.a. 2024, via Fan e.a. (ref 38)</span></div></div>
+    </div>
+  </section>
+
+  <footer class="voet"><b>Hoofdbron</b> · Fan, Y., Yan, L., Molenaar, I., Greiff, S., &amp; Gašević, D. (2026). Communications Psychology, 4, 150. doi:10.1038/s44271-026-00548-y · volledige tekst · conceptueel kader, volgens de auteurs niet empirisch gevalideerd. Praktijkstudies: pagina 2.</footer>
+</main>
+
+<main class="pagina">
+  <header class="kop">
+    <div>
+      <div class="reeks">Studiekaart · Generatieve AI en metacognitie · aflevering 2 · pagina 2: begrippen, wortels en verbanden</div>
+      <h1>Waar past dit in het kader?</h1>
+    </div>
+    <div class="nr">2</div>
+  </header>
+
+  <div class="rij r2">
     <section class="kaart">
-      <h2><span class="num">①</span>Het SYNC-model: twee assen</h2>
-      <svg viewBox="0 0 360 252" style="max-height:54mm" role="img" aria-label="Schematisch: vier kwadranten met leren verticaal en prestatie horizontaal">
-        <defs><marker id="b1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1c2333"/></marker>
-        <marker id="b2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b0661a"/></marker></defs>
-        <rect x="40" y="10" width="150" height="96" rx="6" fill="#b9d3e4"/>
-        <text x="115" y="34" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4f6c">II · inspannend leren</text>
-        <text x="115" y="50" text-anchor="middle" font-size="10" fill="#1d4f6c">veel leren, prestatie groeit traag</text>
-        <text x="115" y="64" text-anchor="middle" font-size="10" fill="#1d4f6c">scaffolds die afnemen</text>
-        <rect x="196" y="10" width="150" height="96" rx="6" fill="#2a6f97"/>
-        <text x="271" y="34" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">IV · synergie</text>
-        <text x="271" y="50" text-anchor="middle" font-size="10" fill="#e4eef5">veel AI-steun én zelf plannen,</text>
-        <text x="271" y="64" text-anchor="middle" font-size="10" fill="#e4eef5">monitoren, evalueren</text>
-        <rect x="40" y="112" width="150" height="96" rx="6" fill="#eef0f4"/>
-        <text x="115" y="136" text-anchor="middle" font-size="11.5" font-weight="700">I · ploeteren</text>
-        <text x="115" y="152" text-anchor="middle" font-size="10" fill="#5b6475">weinig leren, weinig prestatie</text>
-        <text x="115" y="166" text-anchor="middle" font-size="10" fill="#5b6475">≠ gewenste moeilijkheid</text>
-        <rect x="196" y="112" width="150" height="96" rx="6" fill="#e4eef5"/>
-        <text x="271" y="136" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4f6c">III · automatische piloot</text>
-        <text x="271" y="152" text-anchor="middle" font-size="10" fill="#1d4f6c">hoge prestatie dankzij AI,</text>
-        <text x="271" y="166" text-anchor="middle" font-size="10" fill="#1d4f6c">weinig leren</text>
-        <path d="M30 214V14" stroke="#1c2333" stroke-width="1.6" marker-end="url(#b1)"/>
-        <path d="M30 214H352" stroke="#1c2333" stroke-width="1.6" marker-end="url(#b1)"/>
-        <text x="20" y="112" font-size="10.5" font-weight="700" transform="rotate(-90 20 112)" text-anchor="middle">leren (zonder AI)</text>
-        <text x="196" y="230" font-size="10.5" font-weight="700" text-anchor="middle">prestatie (met AI)</text>
-        <text x="196" y="248" font-size="10.5" font-weight="700" text-anchor="middle" fill="#b0661a">hypothese: eerder via II naar IV dan via III</text>
-      </svg>
-      <p>AI-steun beïnvloedt vooral de <b>prestatie</b>, scaffolding vooral het <b>leren</b>. Kwadranten zijn dynamische toestanden, geen typen leerlingen. Schematisch; de route (oranje) is een hypothese, niet empirisch vastgesteld (Box 3).</p>
-      <div class="bron">Fan, Yan, Molenaar, Greiff &amp; Gašević 2026, Fig. 3, Table 1, "Quadrant I-IV" <span class="lees vol">volledige tekst</span></div>
+      <h2><span class="num">③</span>Kernbegrippen</h2>
+      <dl class="begr">
+        <dt>SYNC</dt><dd>Synergetische benadering van kennis- en vaardigheidsopbouw tussen mens en AI.</dd>
+        <dt>Ploeteren</dt><dd>Moeite zonder blijvend leren; niet hetzelfde als gewenste moeilijkheden of productief falen, die alleen werken bij goed ontwerp en steun.</dd>
+        <dt>Gewenste wrijving</dt><dd>Korte onderbrekingen tijdens de interactie; anders dan gewenste moeilijkheden (oefencondities) of productief falen (lesvolgorde).</dd>
+        <dt>Systeem 1 / 2</dt><dd>Taalmodel als snel, intuïtief systeem (Choudhury e.a.); scaffolds kunnen als reflecterend systeem werken.</dd>
+        <dt>Sociale dode hoek</dt><dd>Deelnemers onderscheiden AI-groepsgenoten maar beperkt van mensen, terwijl de persona wel effect heeft (Yan e.a.).</dd>
+        <dt>Verborgen curriculum</dt><dd>Vaste AI-persona's kunnen normen van steun en tegenspraak de samenwerking in brengen.</dd>
+      </dl>
+      <div class="bron">Fan e.a. 2026 <span class="lees vol">volledige tekst</span> · Yan e.a. 2026 <span class="lees abs">abstract</span></div>
     </section>
 
     <section class="kaart">
-      <h2><span class="num">②</span>Op de automatische piloot</h2>
-      <p>Voorbeelden die de auteurs aanhalen:</p>
-      <ul class="punt">
-        <li><b>Schrijven:</b> betere essays met GenAI, maar veel minder plannen, monitoren en evalueren.</li>
-        <li><b>Wiskunde, middelbare school:</b> beter tijdens oefenen met AI-tutor, slechter op een toets zonder.</li>
-        <li><b>Informatica:</b> winst op tussentoetsen met AI, geen significant voordeel op het eindtentamen zonder.</li>
-        <li><b>Mens + AI:</b> als de AI beter is, presteert de combinatie vaak slechter dan de AI alleen (Vaccaro e.a.).</li>
-      </ul>
-      <p style="margin-top:1.4mm">Niet elk AI-gebruik hoeft tot leren te leiden; het model telt waar blijvende competentie, valide toetsing, veiligheid of ethiek ertoe doen. Extra risico: <b>beginnende professionals</b>.</p>
-      <div class="bron">Fan e.a. 2026, "Quadrant III" en toelichting bij Fig. 3 <span class="lees vol">volledige tekst</span></div>
+      <h2><span class="num">④</span>Wortels: waarop het model voortbouwt</h2>
+      <div class="tijdlijn">
+        <div><span class="j">2008</span><span><b>Kapur</b>: productief falen.</span></div>
+        <div><span class="j">2015</span><span><b>Soderstrom &amp; Bjork</b>: leren vs presteren.</span></div>
+        <div><span class="j">2020</span><span><b>Bjork &amp; Bjork</b>: gewenste moeilijkheden.</span></div>
+        <div><span class="j">2024</span><span><b>Vaccaro e.a.</b>: meta-analyse mens + AI. <b>Lee &amp; Chung</b>: originaliteit door recombineren.</span></div>
+        <div><span class="j">2025</span><span><b>Yan e.a.</b>: prestatiewinst onderscheiden van leren. <b>Choudhury e.a.</b>: AI als systeem 1. <b>Hosseinioun e.a.</b>: geneste vaardigheden.</span></div>
+        <div><span class="j">2026</span><span><b>SYNC</b> (Fan e.a.) en de praktijkstudies van Yan e.a.</span></div>
+      </div>
+      <div class="bron">Rol zoals Fan e.a. ze beschrijven (refs 11, 29, 38, 126, 132, 133, 149, 166) · <span class="lees">niet zelf gelezen</span></div>
     </section>
   </div>
 
   <section class="kaart">
-    <h2><span class="num">③</span>Vier valkuilen, vier tegenstrategieën</h2>
-    <svg viewBox="0 0 720 112" role="img" aria-label="Vier valkuilen met mechanisme en tegenstrategie">
-      <g font-size="11">
-        <rect x="0" y="0" width="174" height="112" rx="8" fill="#e4eef5"/>
-        <text x="10" y="20" font-weight="700" font-size="12.5" fill="#1d4f6c">Vloeiendheid</text>
-        <text x="10" y="38" fill="#5b6475">via verwerkingsgemak:</text><text x="10" y="52" fill="#5b6475">makkelijk voelt als waar</text>
-        <text x="10" y="80" font-weight="700" fill="#1d4f6c">→ gewenste wrijving</text>
-        <text x="10" y="96" fill="#5b6475" font-size="10">korte checks: bedoeling,</text><text x="10" y="108" fill="#5b6475" font-size="10">criteria, te makkelijke oordelen</text>
-        <rect x="182" y="0" width="174" height="112" rx="8" fill="#e4eef5"/>
-        <text x="192" y="20" font-weight="700" font-size="12.5" fill="#1d4f6c">Naar de mond praten</text>
-        <text x="192" y="38" fill="#5b6475">via instemming:</text><text x="192" y="52" fill="#5b6475">echokamer</text>
-        <text x="192" y="80" font-weight="700" fill="#1d4f6c">→ ontworpen tegenspraak</text>
-        <text x="192" y="96" fill="#5b6475" font-size="10">tegenargumenten, aannames,</text><text x="192" y="108" fill="#5b6475" font-size="10">vooraf: wat verandert mijn mening?</text>
-        <rect x="364" y="0" width="174" height="112" rx="8" fill="#e4eef5"/>
-        <text x="374" y="20" font-weight="700" font-size="12.5" fill="#1d4f6c">Coherentie</text>
-        <text x="374" y="38" fill="#5b6475">via verhalende volledigheid:</text><text x="374" y="52" fill="#5b6475">mooi verhaal voelt waar</text>
-        <text x="374" y="80" font-weight="700" fill="#1d4f6c">→ evenwichtige hulp</text>
-        <text x="374" y="96" fill="#5b6475" font-size="10">standaard minimale hulp:</text><text x="374" y="108" fill="#5b6475" font-size="10">één hint, een diagnostische vraag</text>
-        <rect x="546" y="0" width="174" height="112" rx="8" fill="#e4eef5"/>
-        <text x="556" y="20" font-weight="700" font-size="12.5" fill="#1d4f6c">Transparantie</text>
-        <text x="556" y="38" fill="#5b6475">via geloofwaardigheid</text><text x="556" y="52" fill="#5b6475">van een uitleg</text>
-        <text x="556" y="80" font-weight="700" fill="#1d4f6c">→ verificatie in context</text>
-        <text x="556" y="96" fill="#5b6475" font-size="10">AI als collega: wat is gegrond,</text><text x="556" y="108" fill="#5b6475" font-size="10">wat is afgeleid?</text>
-      </g>
-    </svg>
-    <p style="margin-top:1.4mm">Uitleg kan vertrouwen wekken zonder betere prestaties: zelfs inhoudsarme uitleg kan evenveel vertrouwen wekken, en uitleg verhoogde het volgen van de AI, ook als die fout zat. Uitleg op basis van <b>voorbeelden</b> bewaarde de zelfstandigheid beter dan uitleg op basis van <b>kenmerken</b> (Chen e.a.).</p>
-    <div class="bron">Fan e.a. 2026, "Autopilot Performance Pitfalls…" en Box 3 <span class="lees vol">volledige tekst</span></div>
+    <h2><span class="num">⑤</span>Hoe sterk is het bewijs? Model en twee praktijkstudies</h2>
+    <table class="bewijs">
+      <tr><th>Schakel / studie</th><th>Soort bewijs</th><th>Bij wie</th><th>Let op</th></tr>
+      <tr><td>Kwadranten en trajecten</td><td>conceptueel model</td><td>n.v.t.</td><td>trajecten hypothetisch; toestanden, geen typen</td></tr>
+      <tr><td>Automatische piloot (AI weg → slechter)</td><td>aangehaalde studies</td><td>middelbare school (wiskunde); schrijven en informatica: niveau ontbreekt</td><td>niet zelf gelezen</td></tr>
+      <tr><td>Boers, Etty, Baars &amp; Van Broekhoven 2025</td><td>meeste ideeën door het idee van ChatGPT te herhalen</td><td>14 universitaire studenten in duo's, 591 beurten</td><td>kleine studie: illustratie, geen bewijs</td></tr>
+      <tr><td>Yan e.a. 2026, AI-groepsgenoot</td><td>experiment; tegendraadse AI: analytisch direct beter, creatief minder veiligheid</td><td>N = 905 in drietallen</td><td>persona mogelijk afwijzend ≠ ontworpen tegenspraak</td></tr>
+    </table>
   </section>
 
   <div class="rij r2">
-    <section class="kaart">
-      <h2><span class="num">④</span>Twee studies</h2>
-      <p><b>Creatief met ChatGPT</b> (14 studenten in duo's, 591 beurten): de meeste ideeën ontstonden door het idee van ChatGPT te herhalen; combineren, inspiratie halen en verbeteren kwamen minder voor.</p>
-      <div class="bron">Boers, Etty, Baars &amp; van Broekhoven 2025 <span class="lees abs">abstract</span></div>
-      <p style="margin-top:1.4mm"><b>AI als groepsgenoot</b> (905 deelnemers in drietallen): AI beperkt herkend ("sociale dode hoek"). Eén tegendraadse AI: bij de analytische taak hogere directe individuele prestatie dan groepen met alleen mensen, bij de creatieve taak minder psychologische veiligheid. Ondersteunende AI: betere discussies dan tegendraadse AI. Persona's als verborgen curriculum.</p>
-      <div class="bron">Yan, …, Molenaar, …, Gašević 2026 <span class="lees abs">abstract</span></div>
+    <section class="kaart int">
+      <span class="label">Verbanden met de rest van het kader · interpretatie</span>
+      <ul class="punt">
+        <li><b>Boers e.a. ↔ kwadrant III</b> in een creatieve taak: het AI-voorbeeld wordt eindpunt in plaats van vertrekpunt.</li>
+        <li><b>Tegenspraak kan een prijs hebben</b>: analytisch hoger direct resultaat, creatief minder veiligheid (samenhang); ↔ twistgesprekken bij Van Woezik (reeks 1).</li>
+        <li><b>Vloeiendheid ↔ Baars</b> (reeks 1) en het gevoel van weten bij nieuwsgierigheid (reeks 3).</li>
+        <li><b>Via inspannend leren</b> ↔ basisvaardigheden eerst: volgens Fan e.a. relevant voor beginnende professionals; voor leerlingen eigen vermoeden.</li>
+      </ul>
     </section>
-    <div style="display:flex;flex-direction:column;gap:3mm">
-      <section class="kaart int">
-        <span class="label">Interpretatie · geen bevinding uit de bronnen</span>
-        <p>De ChatGPT-studie lijkt op de automatische piloot in een creatieve taak; klein, dus een illustratie, geen bewijs. De tegendraadse persona was mogelijk ook afwijzend van toon, en dat is iets anders dan ontworpen tegenspraak. Het doet denken aan Van Woezik over twistgesprekken in teams.</p>
-      </section>
-      <section class="kaart int">
-        <span class="label">Gespreksvragen · eigen suggesties</span>
-        <ol class="vragen">
-          <li>In welk kwadrant zitten jouw leerlingen bij een AI-opdracht?</li>
-          <li>Hoe ontwerp je tegenspraak zonder de veiligheid te schaden?</li>
-          <li>Hoe toets je de verticale as: leren zonder AI?</li>
-        </ol>
-      </section>
-    </div>
+    <section class="kaart toets">
+      <h2><span class="num">⑥</span>Toets jezelf</h2>
+      <ol>
+        <li>Wat zijn de twee assen en wat beïnvloedt elk?</li>
+        <li>Waarom is ploeteren geen productief falen?</li>
+        <li>Langs welk kwadrant loopt volgens de hypothese de weg naar synergie?</li>
+        <li>Koppel elke valkuil aan zijn mechanisme.</li>
+        <li>Waarom kan uitleg van een AI vertrouwen vergroten zonder beter antwoord?</li>
+      </ol>
+      <div class="antw"><b>Antwoorden in het kort.</b> 1 leren (scaffolding) en prestatie (AI-steun). 2 de moeite levert geen blijvend leren op; productief falen werkt alleen met goed ontwerp en steun. 3 inspannend leren. 4 verwerkingsgemak, instemming, verhalende volledigheid, geloofwaardigheid van uitleg. 5 uitleg werkt als signaal van geloofwaardigheid, niet als informatie.</div>
+    </section>
   </div>
 
-  <footer class="voet"><b>Bronnen</b> · Fan, Y., Yan, L., Molenaar, I., Greiff, S., &amp; Gašević, D. (2026). A metacognitive approach to learning and performance in human-AI interaction. Communications Psychology. doi:10.1038/s44271-026-00548-y · Boers, J., Etty, T., Baars, M., &amp; van Broekhoven, K. (2025). Exploring cognitive strategies in human-AI interaction: ChatGPT's role in creative tasks. Journal of Creativity. doi:10.1016/j.yjoc.2025.100095 · Yan, L., et al. (2026). Tacit regulation in human-AI collaborative learning. Computers &amp; Education. doi:10.1016/j.compedu.2026.105813 · Vaccaro e.a. en Chen e.a.: aangehaald door Fan e.a., niet zelf gelezen.</footer>
+  <footer class="voet"><b>Bronnen</b> · Fan, Yan, Molenaar, Greiff &amp; Gašević (2026) doi:10.1038/s44271-026-00548-y <i>volledige tekst</i> · Yan e.a. (2026) Computers &amp; Education doi:10.1016/j.compedu.2026.105813 <i>abstract</i> · Boers, Etty, Baars &amp; van Broekhoven (2025) Journal of Creativity doi:10.1016/j.yjoc.2025.100095 <i>abstract</i> · Via Fan e.a., niet zelf gelezen: Kapur (2008) doi:10.1080/07370000802212669; Soderstrom &amp; Bjork (2015); Bjork &amp; Bjork (2020); Vaccaro e.a. (2024); Lee &amp; Chung (2024) doi:10.1038/s41562-024-01953-1; Yan, Greiff, Lodge &amp; Gašević (2025); Choudhury e.a. (2025) doi:10.1038/s44159-024-00402-0; Hosseinioun e.a. (2025); Chen e.a. (2023) doi:10.1145/3610219.</footer>
 </main>
 </body>
 </html>

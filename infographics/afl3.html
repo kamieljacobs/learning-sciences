@@ -4,109 +4,178 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Infographic 3 · De leraar in de lus</title>
+<title>Studiekaart · De leraar in de lus</title>
 <link rel="stylesheet" href="stijl.css">
-<style>:root{--accent:#c2506a;--accent-zacht:#fbe9ed}</style>
+<link rel="stylesheet" href="studiekaart.css">
+<style>:root{--accent:#5b5bd6;--accent-zacht:#ecebfb}.kaart > svg{max-height:74mm}</style>
 </head>
 <body>
-<nav class="scherm"><a href="../index.html">← Learning sciences</a><a href="../podcasts/index.html#de-leraar-in-de-lus">Luister de aflevering</a><a href="pdf/afl3-de-leraar-in-de-lus.pdf" download>Download pdf</a></nav>
+<nav class="scherm"><a href="../index.html">← Learning sciences</a><a href="../podcasts/index.html#de-leraar-in-de-lus">Luister de aflevering</a><a href="pdf/afl3-de-leraar-in-de-lus.pdf" download>Download pdf (2 pagina's)</a></nav>
+
 <main class="pagina">
   <header class="kop">
     <div>
-      <div class="reeks">Learning sciences · Hybride AI en zelfregulatie · aflevering 3</div>
+      <div class="reeks">Studiekaart · Hybride AI · aflevering 3 · pagina 1: het mechanisme</div>
       <h1>De leraar in de lus</h1>
-      <div class="vraag">Wat doet een leraar met een dashboard, en hoe draag je sturing over aan de leerling?</div>
+      <div class="vraag">Wat doen leraren met een dashboard, en hoe draag je sturing over van AI naar leerling?</div>
+    </div>
+    <div class="nr">3</div>
+  </header>
+
+  <div class="kernzin">In één zin: leraren lezen een dashboard <b>met hun eigen kennis</b> van leerling en klas; na een dashboardcheck zijn de soorten feedback <b>gelijkmatiger verdeeld</b> over niveaus; en <b>hybride regulatie</b> wil sturing geleidelijk overdragen van AI naar leerling, al gaf betere zelfsturing in één studie nog <b>geen extra leerwinst</b>.</div>
+
+  <section class="kaart">
+    <h2><span class="num">①</span>De oorzaak-gevolgketen</h2>
+    <svg viewBox="0 0 740 320" role="img" aria-label="Dashboardgebruik door leraren, gelijkmakend effect en het overdragen van regulatie">
+      <defs>
+        <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1c2333"/></marker>
+        <marker id="stop" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5,0V10" stroke="#a32d2d" stroke-width="3"/></marker>
+      </defs>
+      <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+        <text x="6" y="9" text-anchor="start" font-size="8.4" font-weight="700" fill="#5b5bd6">A · LERAAR EN DASHBOARD</text>
+        <rect x="6" y="16" width="120" height="56" rx="8" fill="#fff" stroke="#d9d3c7"/><text x="66" y="38" font-size="10.5" font-weight="700">Live dashboard</text><text x="66" y="53" font-size="8.8" fill="#5b6475">voortgang, prestatie</text>
+        <rect x="150" y="16" width="140" height="56" rx="8" fill="#ecebfb"/><text x="220" y="38" font-size="10.5" font-weight="700" fill="#3f3fa8">Leraar kijkt</text><text x="220" y="53" font-size="8.8" fill="#3f3fa8">gemiddeld 8,3 keer per les</text>
+        <rect x="314" y="16" width="180" height="56" rx="8" fill="#ecebfb"/><text x="404" y="36" font-size="10.5" font-weight="700" fill="#3f3fa8">Interpreteert met eigen</text><text x="404" y="50" font-size="10.5" font-weight="700" fill="#3f3fa8">kennis van leerling en klas</text>
+        <rect x="518" y="16" width="216" height="56" rx="8" fill="#e3efe6"/><text x="626" y="38" font-size="10.5" font-weight="700" fill="#245a33">Vooral taak- en procesfeedback</text><text x="626" y="53" font-size="8.8" fill="#245a33">vaker kijken ↔ meer, diversere feedback</text>
+
+        <text x="6" y="98" text-anchor="start" font-size="8.4" font-weight="700" fill="#5b5bd6">B · WIE KRIJGT WELKE FEEDBACK? (35 KLASSEN)</text>
+        <rect x="6" y="104" width="170" height="40" rx="8" fill="#fff" stroke="#5b5bd6"/><text x="91" y="121" font-size="9.8" font-weight="700" fill="#3f3fa8">Na een dashboardcheck</text><text x="91" y="135" font-size="8.6" fill="#5b6475">dashboard-geïnitieerd</text>
+        <rect x="6" y="152" width="170" height="40" rx="8" fill="#fff" stroke="#d9d3c7"/><text x="91" y="169" font-size="9.8" font-weight="700">Uit zichzelf of op vraag</text><text x="91" y="183" font-size="8.6" fill="#5b6475">mens-geïnitieerd</text>
+        <rect x="200" y="104" width="190" height="40" rx="8" fill="#e3efe6"/><text x="295" y="128" font-size="9.8" font-weight="700" fill="#245a33">Taak ≈ procesfeedback</text>
+        <rect x="200" y="152" width="190" height="40" rx="8" fill="#fbecec"/><text x="295" y="169" font-size="9.4" font-weight="700" fill="#a32d2d">Veel meer taak dan proces</text><text x="295" y="183" font-size="8.6" fill="#a32d2d">verschil grootst bij zwakkere leerlingen</text>
+        <rect x="418" y="110" width="170" height="76" rx="8" fill="#5b5bd6"/><text x="503" y="132" font-size="10.5" font-weight="700" fill="#fff">Mogelijk gelijkmakend</text><text x="503" y="146" font-size="10.5" font-weight="700" fill="#fff">effect</text><text x="503" y="162" font-size="8.6" fill="#ecebfb">soorten feedback gelijkmatiger</text><text x="503" y="174" font-size="8.6" fill="#ecebfb">verdeeld over niveaus</text>
+
+        <text x="6" y="214" text-anchor="start" font-size="8.4" font-weight="700" fill="#5b5bd6">C · STURING OVERDRAGEN</text>
+        <rect x="6" y="220" width="150" height="44" rx="8" fill="#fbecec"/><text x="81" y="238" font-size="9.4" font-weight="700" fill="#a32d2d">Adaptieve technologie</text><text x="81" y="252" font-size="9.4" font-weight="700" fill="#a32d2d">neemt regulatie over</text>
+        <rect x="180" y="220" width="230" height="44" rx="8" fill="#fff" stroke="#5b5bd6" stroke-dasharray="4 3"/><text x="295" y="238" font-size="9.6" font-weight="700" fill="#3f3fa8">Hybride regulatie</text><text x="295" y="253" font-size="8.8" fill="#3f3fa8">AI-regulatie → tussenvormen → zelfregulatie</text>
+        <rect x="6" y="272" width="150" height="42" rx="8" fill="#fff" stroke="#5b5bd6"/><text x="81" y="289" font-size="9.4" font-weight="700" fill="#3f3fa8">Co-regulatie (n = 114)</text><text x="81" y="303" font-size="8.6" fill="#5b6475">doelen stellen, voortgang zien</text>
+        <rect x="180" y="272" width="230" height="42" rx="8" fill="#f1efe9"/><text x="295" y="289" font-size="9.2" font-weight="700">Meer opgaven, nauwkeuriger</text><text x="295" y="303" font-size="9" font-weight="700" fill="#a32d2d">geen extra leerwinst</text>
+        <rect x="600" y="196" width="134" height="118" rx="8" fill="#ecebfb"/>
+        <text x="667" y="212" font-size="9.4" font-weight="700" fill="#3f3fa8">Zelf moeilijkheid</text><text x="667" y="224" font-size="9.4" font-weight="700" fill="#3f3fa8">kiezen (n = 78)</text>
+        <text x="667" y="242" font-size="8.6" fill="#1c2333"><tspan font-weight="700">moeilijk</tspan> ↔ plezier,</text><text x="667" y="253" font-size="8.6" fill="#1c2333">competentie</text>
+        <text x="667" y="268" font-size="8.6" fill="#1c2333"><tspan font-weight="700">makkelijk</tspan> ↔ druk, spanning</text>
+        <text x="667" y="284" font-size="8.6" fill="#1c2333"><tspan font-weight="700">voorstel volgen</tspan> ↔ minder</text><text x="667" y="295" font-size="8.6" fill="#1c2333">keuze ervaren, minder druk,</text><text x="667" y="306" font-size="8.6" fill="#1c2333">meer plezier, competentie</text>
+      </g>
+      <path d="M126 44H146" stroke="#1c2333" stroke-width="1.6" marker-end="url(#m)"/>
+      <path d="M290 44H310" stroke="#1c2333" stroke-width="1.6" marker-end="url(#m)"/>
+      <path d="M494 44H514" stroke="#1c2333" stroke-width="1.6" marker-end="url(#m)"/>
+      <path d="M176 124H196" stroke="#1c2333" stroke-width="1.6" marker-end="url(#m)"/>
+      <path d="M176 172H196" stroke="#1c2333" stroke-width="1.6" marker-end="url(#m)"/>
+      <path d="M390 124L414 136" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M390 172L414 160" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M156 242H176" stroke="#9aa3b2" stroke-width="1.4"/><text x="166" y="237" text-anchor="middle" font-size="7.4" fill="#5b6475" font-family="Source Sans 3">i.p.v.</text>
+      <path d="M156 293H176" stroke="#1c2333" stroke-width="1.6" marker-end="url(#m)"/>
+            <g font-family="Fraunces, serif" font-size="11" font-weight="700" fill="#5b5bd6" text-anchor="middle">
+        <circle cx="136" cy="30" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="136" y="34">1</text>
+        <circle cx="300" cy="30" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="300" y="34">2</text>
+        <circle cx="504" cy="30" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="504" y="34">3</text>
+        <circle cx="186" cy="110" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="186" y="114">4</text>
+        <circle cx="404" cy="148" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="404" y="152">5</text>
+        <circle cx="166" cy="258" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="166" y="262">6</text>
+        <circle cx="420" cy="242" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="420" y="246">7</text>
+        <circle cx="166" cy="280" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="166" y="284">8</text>
+        <circle cx="586" cy="226" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="586" y="230">9</text>
+      </g>
+    </svg>
+    <div class="legenda">
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#1c2333" stroke-width="2"/></svg>gevonden (observatie, samenhang, quasi-experiment)</span>
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#1c2333" stroke-width="2" stroke-dasharray="6 4"/></svg>conclusie / voorstel</span>
+      <span><svg width="14" height="10"><path d="M7 0V10" stroke="#a32d2d" stroke-width="3"/></svg>neemt over / remt</span>
+      <span>schematisch</span>
+    </div>
+  </section>
+
+  <section class="kaart">
+    <h2><span class="num">②</span>De pijlen uitgelegd: oorzaak → gevolg, en hoe zeker</h2>
+    <div class="pijlen">
+      <div class="pijl"><span class="n">1-2</span><div><b>Kijken en interpreteren</b>38 rekenlessen, 38 leraren, observatie en stimulated recall; leraren combineerden de gegevens met wat ze al wisten. <span class="tag t-emp">gevonden</span><span class="bw">Molenaar &amp; Knoop-van Campen 2018 (abstract)</span></div></div>
+      <div class="pijl"><span class="n">3</span><div><b>Vaker kijken ↔ meer feedback</b>Hing samen met meer en diversere kennis en feedback; volgens de auteurs eerste bewijs dat dashboards lesgeven geleidelijk veranderen. <span class="tag t-emp">samenhang</span><span class="bw">idem (abstract)</span></div></div>
+      <div class="pijl"><span class="n">4</span><div><b>Bron van feedback → soort feedback</b>Na dashboard: evenveel taak- als procesfeedback; uit zichzelf of op vraag: veel meer taakfeedback, vooral bij zwakkere leerlingen. <span class="tag t-emp">gevonden</span><span class="bw">Knoop-van Campen, Wise &amp; Molenaar 2021 (abstract)</span></div></div>
+      <div class="pijl"><span class="n">5</span><div><b>→ gelijkmakend effect</b>De onderzoekers spreken van een mogelijk belangrijk gelijkmakend effect. <span class="tag t-mech">conclusie auteurs</span><span class="bw">idem</span></div></div>
+      <div class="pijl"><span class="n">6</span><div><b>Overnemen i.p.v. aanleren</b>De meeste adaptieve leertechnologieën nemen de regulatie van leerlingen over. <span class="tag t-mech">stelling</span><span class="bw">Molenaar 2022, CAEAI (abstract)</span></div></div>
+      <div class="pijl"><span class="n">7</span><div><b>Hybride regulatie</b>Regulatie als gezamenlijke taak, geleidelijk van AI naar leerling via tussenvormen; doelgroep 10-14 jaar. <span class="tag t-mech">voorstel</span><span class="bw">Molenaar 2022 (abstract)</span></div></div>
+      <div class="pijl"><span class="n">8</span><div><b>Co-regulatie → gedrag, niet leerwinst</b>Groep 7, vier scholen, één week breuken; bij het moeilijkste onderwerp leerde de controlegroep meer. Kleine groep, korte duur. <span class="tag t-emp">quasi-experiment</span><span class="bw">Horvers, …, Knoop-van Campen e.a. 2024 (volledige tekst)</span></div></div>
+      <div class="pijl"><span class="n">9</span><div><b>Keuze ↔ beleving</b>Groep 7 met persoonlijk dashboard met voorstel; samenhang, geen bewezen oorzaak. <span class="tag t-emp">samenhang</span><span class="bw">Knoop-van Campen, van der Graaf e.a. 2024, JCAL (abstract)</span></div></div>
+    </div>
+  </section>
+
+  <footer class="voet"><b>Kernbronnen</b> · Molenaar &amp; Knoop-van Campen (2018) · Knoop-van Campen, Wise &amp; Molenaar (2021) · Molenaar (2022) · Knoop-van Campen e.a. (2024): abstracts · Horvers e.a. (2024): volledige tekst. DOI's: pagina 2.</footer>
+</main>
+
+<main class="pagina">
+  <header class="kop">
+    <div>
+      <div class="reeks">Studiekaart · Hybride AI · aflevering 3 · pagina 2: begrippen, wortels en verbanden</div>
+      <h1>Waar past dit in het kader?</h1>
     </div>
     <div class="nr">3</div>
   </header>
 
   <div class="rij r2">
     <section class="kaart">
-      <h2><span class="num">①</span>Het dashboard in de klas</h2>
-      <div class="getallen" style="grid-template-columns:1fr 1fr">
-        <div><div class="getal">38<small>rekenlessen</small></div><p>basisschool; observatie + stimulated recall-interviews met de 38 leraren</p></div>
-        <div><div class="getal">8,3<small>× per les</small></div><p>gemiddeld aantal keer dat een leraar op het dashboard keek</p></div>
-      </div>
-      <ul class="punt" style="margin-top:1.4mm">
-        <li>Leraren lezen de gegevens <b>met hun eigen kennis</b> van leerling en klas.</li>
-        <li>Na een blik: vooral <b>taak- en procesfeedback</b>.</li>
-        <li>Vaker kijken hing samen met meer en meer diverse kennis en feedback.</li>
-        <li>Volgens de auteurs eerste bewijs dat dashboards het lesgeven <b>geleidelijk</b> veranderen.</li>
-      </ul>
-      <div class="bron">Molenaar &amp; Knoop-van Campen 2018, IEEE Trans. Learning Technologies <span class="lees abs">abstract</span></div>
+      <h2><span class="num">③</span>Kernbegrippen</h2>
+      <dl class="begr">
+        <dt>Leraardashboard</dt><dd>Live venster op voortgang en prestatie van leerlingen.</dd>
+        <dt>Stimulated recall</dt><dd>Achteraf in een interview laten vertellen hoe je de informatie las en begreep.</dd>
+        <dt>Taak- / procesfeedback</dt><dd>Over de uitkomst, of over de aanpak (eigen uitleg).</dd>
+        <dt>Gelijkmakend effect</dt><dd>Soorten feedback gelijkmatiger verdeeld over leerlingen van verschillend niveau.</dd>
+        <dt>Hybride regulatie</dt><dd>Regulatie als gezamenlijke taak van leerling en AI, die geleidelijk naar de leerling schuift.</dd>
+        <dt>Co-regulatie</dt><dd>Samen sturen met de computer: doelen stellen en voortgang zien.</dd>
+      </dl>
+      <div class="bron">abstracts, Horvers e.a. <span class="lees vol">volledige tekst</span></div>
     </section>
 
     <section class="kaart">
-      <h2><span class="num">②</span>Een gelijkmatiger verdeling</h2>
-      <svg viewBox="0 0 300 120" role="img" aria-label="Schematische vergelijking van taak- en procesfeedback">
-        <text x="0" y="12" font-size="9.5" font-weight="700" fill="#b0661a">SCHEMATISCH · GEEN ECHTE WAARDEN</text>
-        <g font-size="10.5">
-          <text x="70" y="34" text-anchor="middle" font-weight="700">na dashboard</text>
-          <rect x="34" y="66" width="30" height="34" fill="#f0a6b6"/><rect x="76" y="66" width="30" height="34" fill="#c2506a"/>
-          <text x="49" y="114" text-anchor="middle" fill="#5b6475">taak</text><text x="91" y="114" text-anchor="middle" fill="#5b6475">proces</text>
-          <text x="70" y="54" text-anchor="middle" fill="#c2506a" font-weight="700">≈ evenveel</text>
-          <text x="220" y="34" text-anchor="middle" font-weight="700">leraar zelf / na vraag</text>
-          <rect x="184" y="60" width="30" height="40" fill="#f0a6b6"/><rect x="226" y="91" width="30" height="9" fill="#c2506a"/>
-          <text x="199" y="114" text-anchor="middle" fill="#5b6475">taak</text><text x="241" y="114" text-anchor="middle" fill="#5b6475">proces</text>
-          <text x="220" y="54" text-anchor="middle" fill="#c2506a" font-weight="700">veel meer taak</text>
-        </g>
-        <line x1="20" y1="100" x2="285" y2="100" stroke="#5b6475"/>
-      </svg>
-      <p>35 klassen. Procesfeedback geldt als meest effectief, maar is schaars. Het verschil was het grootst bij <b>zwakkere leerlingen</b>. Na een dashboardcheck waren de soorten feedback gelijkmatiger verdeeld over niveaus: een mogelijk belangrijk <b>gelijkmakend effect</b>.</p>
-      <div class="bron">Knoop-van Campen, Wise &amp; Molenaar 2021, Interactive Learning Environments <span class="lees abs">abstract</span></div>
+      <h2><span class="num">④</span>Wortels en ontwikkeling</h2>
+      <div class="tijdlijn">
+        <div><span class="j">1998</span><span><b>Winne &amp; Hadwin</b>: COPES-model, gebruikt in de co-regulatiestudie (via Horvers e.a.).</span></div>
+        <div><span class="j">—</span><span><b>Verbert</b>: procesmodel van learning analytics, toegepast om dashboardgebruik te onderzoeken (abstract Molenaar &amp; Knoop-van Campen).</span></div>
+        <div><span class="j">2018</span><span><b>Molenaar &amp; Knoop-van Campen</b>: wat leraren met dashboards doen.</span></div>
+        <div><span class="j">2021</span><span><b>Knoop-van Campen, Wise &amp; Molenaar</b>: gelijkmakend effect.</span></div>
+        <div><span class="j">2022</span><span><b>Molenaar</b>: hybride mens-AI-regulatie.</span></div>
+        <div><span class="j">2024</span><span><b>Horvers e.a.</b>: co-regulatie; <b>Knoop-van Campen e.a.</b>: keuze met leerlingdashboard.</span></div>
+      </div>
+      <div class="bron">Winne &amp; Hadwin en Verbert <span class="lees">niet zelf gelezen</span></div>
     </section>
   </div>
 
   <section class="kaart">
-    <h2><span class="num">③</span>Sturing overdragen: hybride mens-AI-regulatie</h2>
-    <svg viewBox="0 0 640 74" role="img" aria-label="Regulatie schuift geleidelijk van AI naar leerling">
-      <defs><linearGradient id="g3" x1="0" x2="1"><stop offset="0" stop-color="#c2506a"/><stop offset="1" stop-color="#f6d3db"/></linearGradient><linearGradient id="g4" x1="0" x2="1"><stop offset="0" stop-color="#f6d3db"/><stop offset="1" stop-color="#1c2333"/></linearGradient></defs>
-      <path d="M10 10 L630 10 L630 30 Z" fill="url(#g4)" opacity=".85"/>
-      <path d="M10 10 L10 30 L630 30 Z" fill="url(#g3)" opacity=".85"/>
-      <text x="16" y="48" font-size="12" font-weight="700" fill="#c2506a">AI reguleert</text>
-      <text x="624" y="48" font-size="12" font-weight="700" fill="#1c2333" text-anchor="end">leerling reguleert zelf</text>
-      <text x="320" y="48" font-size="11" fill="#5b6475" text-anchor="middle">gezamenlijke taak · verschillende tussenvormen</text>
-      <text x="320" y="66" font-size="10.5" fill="#5b6475" text-anchor="middle">concept + prototype voor leerlingen van 10-14 jaar · de meeste adaptieve leertechnologie neemt regulatie juist óver</text>
-    </svg>
-    <div class="bron" style="margin-top:.6mm">Molenaar 2022, Computers and Education: Artificial Intelligence <span class="lees abs">abstract</span></div>
-    <div class="rij r2" style="margin-top:2.4mm;gap:5mm">
-      <div>
-        <p><b>Samen sturen met doelen en voortgang</b> · 114 leerlingen groep 7, één week, breuken. De interventiegroep stelde dag- en weekdoelen en zag voortgang.</p>
-        <ul class="punt">
-          <li>meer opgaven, hogere nauwkeurigheid</li>
-          <li>geen extra leerwinst; bij het moeilijke onderwerp leerde de controlegroep meer</li>
-          <li>beperkingen: kleine groep, groepsverschillen, kort, mogelijk overbelasting</li>
-        </ul>
-        <div class="bron">Horvers, …, Knoop-van Campen e.a. 2024, Frontiers in Education <span class="lees vol">volledige tekst</span></div>
-      </div>
-      <div>
-        <p><b>Zelf de moeilijkheid kiezen</b> · 78 leerlingen groep 7, met een persoonlijk dashboard en een voorstel. <i>Samenhang, geen oorzaak:</i></p>
-        <ul class="punt">
-          <li>moeilijk kiezen ↔ meer plezier en competentie</li>
-          <li>makkelijk kiezen ↔ meer druk en spanning</li>
-          <li>voorstel volgen ↔ minder keuze ervaren, maar minder druk en meer plezier en competentie</li>
-        </ul>
-        <div class="bron">Knoop-van Campen, van der Graaf, Horvers, Kooi, Dijkstra &amp; Molenaar 2024, JCAL <span class="lees abs">abstract</span></div>
-      </div>
-    </div>
+    <h2><span class="num">⑤</span>Hoe sterk is het bewijs per schakel?</h2>
+    <table class="bewijs">
+      <tr><th>Schakel</th><th>Soort bewijs</th><th>Bij wie</th><th>Let op</th></tr>
+      <tr><td>Leraren lezen dashboard met eigen kennis</td><td>observatie + stimulated recall</td><td>38 leraren, basisschool, rekenen</td><td>beschrijvend</td></tr>
+      <tr><td>Dashboard → gelijkmatiger feedback</td><td>vergelijking van feedbackbronnen</td><td>35 K-12-klassen (schooltype ontbreekt)</td><td>"mogelijk" gelijkmakend; samenhang</td></tr>
+      <tr><td>Hybride regulatie</td><td>conceptueel + prototype</td><td>bedoeld voor 10-14 jaar</td><td>alleen abstract gelezen</td></tr>
+      <tr><td>Co-regulatie → gedrag, niet leren</td><td>quasi-experiment, per school</td><td>114 leerlingen groep 7, 4 scholen</td><td>één week; groepsverschillen</td></tr>
+      <tr><td>Voorstel volgen ↔ plezier, competentie</td><td>samenhang</td><td>78 leerlingen groep 7</td><td>basisschool ≠ vo</td></tr>
+    </table>
   </section>
 
   <div class="rij r2">
     <section class="kaart int">
-      <span class="label">Interpretatie · geen bevinding uit de bronnen</span>
-      <p>Verband met de zelfdeterminatietheorie: een goed voorstel kan <b>competentie</b> voeden, ook als het wat keuzevrijheid kost. Autonomie is dan niet hetzelfde als alles zelf kiezen. Voor coachgesprekken: wanneer geef je een voorstel, en wanneer laat je vrij?</p>
+      <span class="label">Verbanden met de rest van het kader · interpretatie</span>
+      <ul class="punt">
+        <li><b>Dashboard lezen ↔ leraar-AI-systeem</b> (afl. 1): geen automatische piloot, maar samenwerking.</li>
+        <li><b>Voorstel volgen ↔ zelfdeterminatietheorie</b>: een goed voorstel kan competentie voeden, ook als het wat keuze kost; autonomie ≠ alles zelf kiezen.</li>
+        <li><b>Coaching</b>: wanneer geef je een voorstel, wanneer laat je vrij?</li>
+        <li><b>Zijwieltjes ↔ onloading</b> en afbouwen (reeks 2).</li>
+        <li><b>Leraar en dashboard</b> wordt verdiept in reeks 4.</li>
+      </ul>
     </section>
-    <section class="kaart int">
-      <span class="label">Gespreksvragen · eigen suggesties</span>
-      <ol class="vragen">
-        <li>Hoe zou een "dashboard" eruitzien voor de manier waarop leerlingen AI gebruiken?</li>
-        <li>Welke tussenvormen van gedeelde regulatie zijn er in het HHAIR-prototype uitgewerkt?</li>
-        <li>Zijn deze resultaten uit groep 7 te verwachten in het voortgezet onderwijs?</li>
+    <section class="kaart toets">
+      <h2><span class="num">⑥</span>Toets jezelf</h2>
+      <ol>
+        <li>Hoe vaak keken leraren gemiddeld per les, en hoe lazen ze de gegevens?</li>
+        <li>Wat is het gelijkmakende effect?</li>
+        <li>Wat is het verschil tussen regulatie overnemen en aanleren?</li>
+        <li>Wat leverde co-regulatie wel en niet op?</li>
+        <li>Wat hing samen met het volgen van het voorstel?</li>
       </ol>
+      <div class="antw"><b>Antwoorden in het kort.</b> 1 8,3 keer; met eigen kennis van leerling en klas. 2 na een dashboardcheck zijn de soorten feedback gelijkmatiger verdeeld over leerlingen van verschillend niveau. 3 overnemen: het systeem stuurt; aanleren: sturing schuift geleidelijk naar de leerling. 4 meer opgaven en nauwkeuriger, geen extra leerwinst. 5 minder keuze ervaren, minder druk, meer plezier en competentie.</div>
     </section>
   </div>
 
-  <footer class="voet"><b>Bronnen</b> · Molenaar, I., &amp; Knoop-van Campen, C.A.N. (2018). How teachers make dashboard information actionable. IEEE Transactions on Learning Technologies. doi:10.1109/tlt.2018.2851585 · Knoop-van Campen, C.A.N., Wise, A.F., &amp; Molenaar, I. (2021). The equalizing effect of teacher dashboards on feedback in K-12 classrooms. Interactive Learning Environments. doi:10.1080/10494820.2021.1931346 · Molenaar, I. (2022). The concept of hybrid human-AI regulation. Computers and Education: AI. doi:10.1016/j.caeai.2022.100070 · Horvers, A., et al. (2024). How does co-regulation with adaptive learning technologies affect… Frontiers in Education, 9. doi:10.3389/feduc.2024.1435483 · Knoop-van Campen, C.A.N., et al. (2024). Enacting control with student dashboards: The role of motivation. JCAL. doi:10.1111/jcal.12936</footer>
+  <footer class="voet"><b>Bronnen</b> · Molenaar &amp; Knoop-van Campen (2018) IEEE TLT doi:10.1109/tlt.2018.2851585 <i>abstract</i> · Knoop-van Campen, Wise &amp; Molenaar (2021) ILE doi:10.1080/10494820.2021.1931346 <i>abstract</i> · Molenaar (2022) Computers &amp; Education: AI doi:10.1016/j.caeai.2022.100070 <i>abstract</i> · Horvers e.a. (2024) Frontiers in Education doi:10.3389/feduc.2024.1435483 <i>volledige tekst</i> · Knoop-van Campen, van der Graaf, Horvers, Kooi, Dijkstra &amp; Molenaar (2024) JCAL doi:10.1111/jcal.12936 <i>abstract</i>.</footer>
 </main>
 </body>
 </html>

@@ -4,109 +4,187 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Infographic · Presteren is geen leren</title>
+<title>Studiekaart · Presteren is geen leren</title>
 <link rel="stylesheet" href="stijl.css">
-<style>:root{--accent:#2a6f97;--accent-zacht:#e4eef5}</style>
+<link rel="stylesheet" href="studiekaart.css">
+<style>:root{--accent:#2a6f97;--accent-zacht:#e4eef5}.kaart > svg{max-height:70mm}</style>
 </head>
 <body>
-<nav class="scherm"><a href="../index.html">← Learning sciences</a><a href="../podcasts/index.html#presteren-is-geen-leren">Luister de aflevering</a><a href="pdf/genai1-presteren-is-geen-leren.pdf" download>Download pdf</a></nav>
+<nav class="scherm"><a href="../index.html">← Learning sciences</a><a href="../podcasts/index.html#presteren-is-geen-leren">Luister de aflevering</a><a href="pdf/genai1-presteren-is-geen-leren.pdf" download>Download pdf (2 pagina's)</a></nav>
+
 <main class="pagina">
   <header class="kop">
     <div>
-      <div class="reeks">Learning sciences · Generatieve AI en metacognitie · aflevering 1</div>
+      <div class="reeks">Studiekaart · Generatieve AI en metacognitie · aflevering 1 · pagina 1: het mechanisme</div>
       <h1>Presteren is geen leren</h1>
-      <div class="vraag">Wat gebeurt er als je niet alleen je denken, maar ook je denken over denken uitbesteedt?</div>
+      <div class="vraag">Wat gebeurt er als je met AI niet alleen je denken uitbesteedt, maar ook je denken óver je denken?</div>
     </div>
     <div class="nr">1</div>
   </header>
 
-  <div class="rij r12">
+  <div class="kernzin">In één zin: volgens Fan, Molenaar e.a. is <b>cognitief uitbesteden</b> soms nuttig zolang je metacognitie de beslissing neemt, maar bij <b>metacognitief uitbesteden</b> geef je de regie zelf weg; dat kan presteren en leren uit elkaar laten lopen. Tegengif: <b>onloading</b>.</div>
+
+  <section class="kaart">
+    <h2><span class="num">①</span>De oorzaak-gevolgketen (volgens het kader)</h2>
+    <svg viewBox="0 0 740 320" role="img" aria-label="Oorzaak-gevolgketen van cognitief en metacognitief uitbesteden met genummerde pijlen">
+      <defs>
+        <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1c2333"/></marker>
+        <marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2a6f97"/></marker>
+        <marker id="stop" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5,0V10" stroke="#a32d2d" stroke-width="3"/></marker>
+      </defs>
+      <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+        <rect x="6" y="10" width="150" height="52" rx="8" fill="#fff" stroke="#d9d3c7"/>
+        <text x="81" y="31" font-size="11" font-weight="700">Overtuigingen,</text><text x="81" y="46" font-size="11" font-weight="700">eerdere ervaring</text>
+        <rect x="196" y="10" width="150" height="52" rx="8" fill="#fff" stroke="#d9d3c7"/>
+        <text x="271" y="31" font-size="11" font-weight="700">Eigen vaardigheid</text><text x="271" y="46" font-size="11" font-weight="700">vs hulpmiddel</text>
+        <rect x="386" y="10" width="160" height="52" rx="8" fill="#e4eef5"/>
+        <text x="466" y="30" font-size="11.5" font-weight="700" fill="#1d4e6b">Strategie kiezen</text><text x="466" y="45" font-size="9.6" fill="#1d4e6b">zelf · samen · uitbesteden</text><text x="466" y="57" font-size="9" fill="#1d4e6b">(een metacognitieve beslissing)</text>
+        <rect x="386" y="96" width="160" height="50" rx="8" fill="#fff" stroke="#2a6f97"/>
+        <text x="466" y="117" font-size="11.5" font-weight="700" fill="#1d4e6b">Cognitief uitbesteden</text><text x="466" y="133" font-size="9.6" fill="#5b6475">opslaan, zoeken, rekenen</text>
+        <rect x="590" y="10" width="144" height="52" rx="8" fill="#e3efe6"/>
+        <text x="662" y="31" font-size="11" font-weight="700" fill="#245a33">Taaksucces ↑</text><text x="662" y="47" font-size="9.6" fill="#245a33">presteren nu</text>
+        <rect x="590" y="96" width="144" height="50" rx="8" fill="#fbecec"/>
+        <text x="662" y="116" font-size="11" font-weight="700" fill="#a32d2d">Diepte van verwerking</text><text x="662" y="132" font-size="9.6" fill="#a32d2d">kan afnemen</text>
+        <rect x="196" y="150" width="170" height="60" rx="8" fill="#2a6f97"/>
+        <text x="281" y="173" font-size="11.5" font-weight="700" fill="#fff">Metacognitief uitbesteden</text><text x="281" y="189" font-size="9.6" fill="#e4eef5">plannen, monitoren, evalueren,</text><text x="281" y="201" font-size="9.6" fill="#e4eef5">kalibreren aan AI gegeven</text>
+        <rect x="6" y="150" width="150" height="60" rx="8" fill="#e4eef5"/>
+        <text x="81" y="171" font-size="10.5" font-weight="700" fill="#1d4e6b">Vloeiende prestatie</text><text x="81" y="185" font-size="9.4" fill="#1d4e6b">aan eigen kennis toegeschreven:</text><text x="81" y="198" font-size="9.4" fill="#1d4e6b">zelfvertrouwen ↑</text>
+        <rect x="590" y="250" width="144" height="58" rx="8" fill="#e3efe6" stroke="#245a33"/>
+        <text x="662" y="271" font-size="11" font-weight="700" fill="#245a33">Leren</text><text x="662" y="287" font-size="9.6" fill="#245a33">onthouden, transfer,</text><text x="662" y="299" font-size="9.6" fill="#245a33">zelfregulatie</text>
+        <rect x="196" y="250" width="170" height="58" rx="8" fill="#fff" stroke="#2a6f97" stroke-dasharray="4 3"/>
+        <text x="281" y="270" font-size="11" font-weight="700" fill="#1d4e6b">Onloading</text><text x="281" y="285" font-size="9.4" fill="#5b6475">micro · meso · macro,</text><text x="281" y="298" font-size="9.4" fill="#5b6475">voorwaardelijk afbouwen</text>
+        <rect x="406" y="250" width="140" height="58" rx="8" fill="#e4eef5"/>
+        <text x="476" y="271" font-size="10.5" font-weight="700" fill="#1d4e6b">Regie terug</text><text x="476" y="287" font-size="9.4" fill="#1d4e6b">zelf plannen, voorspellen,</text><text x="476" y="299" font-size="9.4" fill="#1d4e6b">controleren; meta-leren</text>
+        <text x="281" y="238" font-size="9" fill="#a32d2d">te veel steun ⊣ autonomie</text>
+      </g>
+      <path d="M156 36H192" stroke="#1c2333" stroke-width="1.8" marker-end="url(#m)"/>
+      <path d="M346 36H382" stroke="#1c2333" stroke-width="1.8" marker-end="url(#m)"/>
+      <path d="M466 62V92" stroke="#1c2333" stroke-width="1.8" marker-end="url(#m)"/>
+      <path d="M546 104L586 50" stroke="#1c2333" stroke-width="1.8" marker-end="url(#m)"/>
+      <path d="M546 121H584" stroke="#a32d2d" stroke-width="2" marker-end="url(#stop)"/>
+      <path d="M662 146V246" stroke="#1c2333" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M420 62C380 100 340 120 320 146" fill="none" stroke="#1c2333" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M366 196C470 210 560 230 584 262" fill="none" stroke="#a32d2d" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#stop)"/>
+      <path d="M196 180H160" stroke="#2a6f97" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#mb)"/>
+      <path d="M40 150V66" stroke="#2a6f97" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#mb)"/>
+      <path d="M366 279H402" stroke="#1c2333" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M546 279H586" stroke="#1c2333" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <g font-family="Fraunces, serif" font-size="12" font-weight="700" fill="#2a6f97" text-anchor="middle">
+        <circle cx="174" cy="22" r="9" fill="#fff" stroke="#2a6f97"/><text x="174" y="26">1</text>
+        <circle cx="364" cy="22" r="9" fill="#fff" stroke="#2a6f97"/><text x="364" y="26">2</text>
+        <circle cx="480" cy="78" r="9" fill="#fff" stroke="#2a6f97"/><text x="480" y="82">3</text>
+        <circle cx="578" cy="74" r="9" fill="#fff" stroke="#2a6f97"/><text x="578" y="78">4</text>
+        <circle cx="566" cy="137" r="9" fill="#fff" stroke="#a32d2d"/><text x="566" y="141" fill="#a32d2d">5</text>
+        <circle cx="676" cy="196" r="9" fill="#fff" stroke="#2a6f97"/><text x="676" y="200">6</text>
+        <circle cx="360" cy="108" r="9" fill="#fff" stroke="#2a6f97"/><text x="360" y="112">7</text>
+        <circle cx="520" cy="222" r="9" fill="#fff" stroke="#a32d2d"/><text x="520" y="226" fill="#a32d2d">8</text>
+        <circle cx="56" cy="108" r="9" fill="#fff" stroke="#2a6f97"/><text x="56" y="112">9</text>
+        <circle cx="566" cy="265" r="9" fill="#fff" stroke="#2a6f97"/><text x="566" y="269">10</text>
+      </g>
+    </svg>
+    <div class="legenda">
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#1c2333" stroke-width="2"/></svg>aangehaald onderzoek</span>
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#1c2333" stroke-width="2" stroke-dasharray="6 4"/></svg>voorgesteld door het kader (niet getoetst)</span>
+      <span><svg width="14" height="10"><path d="M7 0V10" stroke="#a32d2d" stroke-width="3"/></svg>remt / schaadt</span>
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#2a6f97" stroke-width="2" stroke-dasharray="3 3"/></svg>zelfversterkende lus</span>
+      <span>schematisch</span>
+    </div>
+  </section>
+
+  <section class="kaart">
+    <h2><span class="num">②</span>De pijlen uitgelegd: oorzaak → gevolg, en hoe zeker</h2>
+    <div class="pijlen">
+      <div class="pijl"><span class="n">1-2</span><div><b>Ervaring → vergelijken → strategie</b>Model van Risko &amp; Gilbert: overtuigingen activeren, eigen vaardigheid naast het hulpmiddel leggen, strategie kiezen; de uitkomst koppelt terug. <span class="tag t-emp">aangehaald model</span><span class="bw">Fan e.a. 2026, sectie Cognitive offloading (ref 46 niet zelf gelezen)</span></div></div>
+      <div class="pijl"><span class="n">3</span><div><b>Strategie → cognitief uitbesteden</b>Het besluit om uit te besteden is zelf metacognitief; in het gezonde scenario blijft metacognitie aan het stuur. <span class="tag t-emp">aangehaald</span><span class="bw">Fan e.a. 2026, ref 46 (niet zelf gelezen)</span></div></div>
+      <div class="pijl"><span class="n">4-5</span><div><b>Uitbesteden → taaksucces ↑, diepte ↓</b>AI verhoogt vaak het directe taaksucces en dempt de verwerking die onthouden en transfer ondersteunt. Bij internettoegang: minder maar accuratere antwoorden (Ferguson e.a., ref 67). <span class="tag t-emp">aangehaald onderzoek</span><span class="bw">Fan e.a. 2026, refs 31, 59, 60 (niet zelf gelezen)</span></div></div>
+      <div class="pijl"><span class="n">6</span><div><b>Diepte → leren</b>Minder inspanning is niet hetzelfde als beter leren; uitbesteden: betrouwbaarder uitvoeren, maar mogelijk minder opslaan (transactief geheugen). <span class="tag t-mech">kader</span><span class="bw">Fan e.a. 2026; refs 31, 59, 60, 68-70 niet zelf gelezen</span></div></div>
+      <div class="pijl"><span class="n">7</span><div><b>Regie zelf uitbesteden</b>Vijf scenario's (taak te moeilijk of weinig waard; nieuwe taak; geen oordeel over strategie; oppervlakkige feedback; opgeblazen vertrouwen). <span class="tag t-mech">kader</span><span class="bw">Fan e.a. 2026, sectie Definition and Scenarios</span></div></div>
+      <div class="pijl"><span class="n">8</span><div><b>Metacognitief uitbesteden ⊣ leren</b>Drie mechanismen: monitoring niet geactiveerd, evaluatie uitbesteed, oordeel vertekend. Kan volgens de auteurs vaak schadelijk zijn. <span class="tag t-mech">kader</span><span class="bw">Fan e.a. 2026</span></div></div>
+      <div class="pijl"><span class="n">9</span><div><b>Vloeiendheid → vertrouwen → meer uitbesteden</b>Als ondersteunde vloeiendheid aan eigen kennis wordt toegeschreven, kan vertrouwen stijgen: een zichzelf in stand houdende lus. <span class="tag t-emp">aangehaald</span><span class="bw">Fan e.a. 2026, refs 35, 46, 69, 71 (niet zelf gelezen)</span></div></div>
+      <div class="pijl"><span class="n">10</span><div><b>Onloading → regie terug → leren</b>Momenten waarop de lerende plant, voorspelt en controleert; triggers: nieuwe taak, hoge kosten van fouten, slechte zelfinschatting. Te veel steun kan autonomie verstoren. <span class="tag t-mech">kader</span><span class="bw">Fan e.a. 2026, sectie Metacognitive onloading</span></div></div>
+    </div>
+  </section>
+
+  <footer class="voet"><b>Hoofdbron</b> · Fan, Y., Yan, L., Molenaar, I., Greiff, S., &amp; Gašević, D. (2026). Communications Psychology, 4, 150. doi:10.1038/s44271-026-00548-y · volledige tekst gelezen · conceptueel kader, volgens de auteurs niet empirisch gevalideerd.</footer>
+</main>
+
+<main class="pagina">
+  <header class="kop">
+    <div>
+      <div class="reeks">Studiekaart · Generatieve AI en metacognitie · aflevering 1 · pagina 2: begrippen, wortels en verbanden</div>
+      <h1>Waar past dit in het kader?</h1>
+    </div>
+    <div class="nr">1</div>
+  </header>
+
+  <div class="rij r2">
     <section class="kaart">
-      <h2><span class="num">①</span>Uitbesteden is een keuze</h2>
-      <svg viewBox="0 0 260 188" role="img" aria-label="Beslismodel van Risko en Gilbert: overtuigingen, vergelijken, strategie kiezen, terugkoppeling">
-        <defs><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2a6f97"/></marker></defs>
-        <g font-size="11" text-anchor="middle">
-          <rect x="10" y="6" width="240" height="36" rx="8" fill="#e4eef5"/><text x="130" y="22" font-weight="700" fill="#1d4f6c">1. overtuigingen en ervaring</text><text x="130" y="36" fill="#1d4f6c" font-size="10"><tspan font-style="italic">vorige keer verzon het dingen</tspan></text>
-          <rect x="10" y="56" width="240" height="36" rx="8" fill="#b9d3e4"/><text x="130" y="72" font-weight="700" fill="#1d4f6c">2. eigen vaardigheid ↔ hulpmiddel</text><text x="130" y="86" fill="#1d4f6c" font-size="10">kan ik dit zelf?</text>
-          <rect x="10" y="106" width="240" height="36" rx="8" fill="#2a6f97"/><text x="130" y="122" font-weight="700" fill="#fff">3. strategie kiezen</text><text x="130" y="136" fill="#fff" font-size="10">zelf · samen · uitbesteden</text>
-        </g>
-        <path d="M130 42V54" stroke="#2a6f97" stroke-width="2" marker-end="url(#a1)"/><path d="M130 92V104" stroke="#2a6f97" stroke-width="2" marker-end="url(#a1)"/>
-        <path d="M250 124C262 124 262 24 252 24" fill="none" stroke="#2a6f97" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#a1)"/>
-        <text x="130" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#1c2333">De beslissing om uit te besteden is zelf metacognitief.</text>
-        <text x="130" y="180" text-anchor="middle" font-size="10" fill="#5b6475">Uitkomst koppelt terug naar het volgende oordeel.</text>
-      </svg>
-      <p>Minder inspanning is niet hetzelfde als beter leren: AI verhoogt vaak het directe taaksucces, terwijl de diepte van verwerking afneemt. Met internettoegang gaven mensen minder, maar accuratere antwoorden (Ferguson e.a., aangehaald door de auteurs).</p>
-      <div class="bron">Fan, Yan, Molenaar, Greiff &amp; Gašević 2026, sectie "Cognitive offloading and metacognition…" <span class="lees vol">volledige tekst</span></div>
+      <h2><span class="num">③</span>Kernbegrippen</h2>
+      <dl class="begr">
+        <dt>Drie belastingen</dt><dd>Intrinsiek (de taak), extrinsiek (slecht materiaal), germane (ordenen, verbinden: bevordert leren).</dd>
+        <dt>Metacognitieve belasting</dt><dd>De moeite om het bouwen van kennis te monitoren en bij te sturen (Valcke).</dd>
+        <dt>Cognitief uitbesteden</dt><dd>Opslaan, zoeken of rekenen overlaten aan iets buiten je hoofd.</dd>
+        <dt>Metacognitief uitbesteden</dt><dd>Plannen, monitoren, evalueren en kalibreren (bewust of onbewust) aan AI overlaten.</dd>
+        <dt>Transactief geheugen</dt><dd>Weten waar of hoe je het antwoord vindt, in plaats van het antwoord zelf.</dd>
+        <dt>Onloading</dt><dd>Metacognitie doelbewust ondersteunen en weer eigen maken tijdens AI-gebruik.</dd>
+        <dt>Meta-leren</dt><dd>Leren hoe je leert: binnenste lussen (binnen een taak) en buitenste lussen (strategie op langere termijn).</dd>
+      </dl>
+      <div class="bron">Fan e.a. 2026, Box 1-2 en secties <span class="lees vol">volledige tekst</span></div>
     </section>
 
     <section class="kaart">
-      <h2><span class="num">②</span>Cognitief of metacognitief uitbesteden</h2>
-      <svg viewBox="0 0 340 92" role="img" aria-label="Verschil tussen cognitief en metacognitief uitbesteden">
-        <rect x="0" y="0" width="166" height="92" rx="8" fill="#eef0f4"/>
-        <text x="12" y="20" font-size="12" font-weight="700">Cognitief</text>
-        <text x="12" y="38" font-size="10.5" fill="#5b6475">je laat opslaan, zoeken of</text>
-        <text x="12" y="52" font-size="10.5" fill="#5b6475">rekenen over</text>
-        <text x="12" y="78" font-size="11" font-weight="700">soms nodig en nuttig</text>
-        <rect x="174" y="0" width="166" height="92" rx="8" fill="#2a6f97"/>
-        <text x="186" y="20" font-size="12" font-weight="700" fill="#fff">Metacognitief</text>
-        <text x="186" y="38" font-size="10.5" fill="#e4eef5">je laat ook plannen, monitoren,</text>
-        <text x="186" y="52" font-size="10.5" fill="#e4eef5">evalueren en kalibreren over</text>
-        <text x="186" y="78" font-size="11" font-weight="700" fill="#fff">kan vaak schadelijk zijn</text>
-      </svg>
-      <p style="margin-top:1.6mm"><b>Vijf scenario's</b> waarin het misgaat:</p>
-      <ol class="vragen">
-        <li>Taak lijkt te moeilijk of weinig waard; bij een eenmalige taak kan delegeren verstandig zijn.</li>
-        <li>Nieuwe taak met weinig aanwijzingen: metacognitie wordt niet eens geactiveerd.</li>
-        <li>Oordeel of AI-geletterdheid ontbreekt: je laat ook de evaluatie van je strategie over.</li>
-        <li>Feedback die er goed uitziet maar oppervlakkig is, versterkt de lus.</li>
-        <li>Vloeiend succes blaast zelfvertrouwen en zelfeffectiviteit op.</li>
-      </ol>
-      <p style="margin-top:1.2mm">Drie mechanismen: monitoring niet geactiveerd · evaluatie uitbesteed · vertekend oordeel. Waarom juist bij GenAI: direct en vloeiend, schijn van juistheid, redeneren als zwarte doos.</p>
-      <div class="bron">Fan e.a. 2026, Box 1-2 en "The Definition and Scenarios of Metacognitive Offloading" <span class="lees vol">volledige tekst</span></div>
+      <h2><span class="num">④</span>Wortels: waarop het kader voortbouwt</h2>
+      <div class="tijdlijn">
+        <div><span class="j">2004</span><span><b>Paas, Renkl &amp; Sweller</b>: drie soorten belasting (ook Sweller 2010, 2011).</span></div>
+        <div><span class="j">2002</span><span><b>Valcke</b>: metacognitieve belasting als perspectief op germane belasting.</span></div>
+        <div><span class="j">2011</span><span><b>Sparrow, Liu &amp; Wegner</b>: aangehaald bij minder opslaan en transactief geheugen.</span></div>
+        <div><span class="j">2015</span><span><b>Ferguson e.a.</b>: internet en de bereidheid om te antwoorden. <b>Soderstrom &amp; Bjork</b>: leren vs presteren.</span></div>
+        <div><span class="j">2016</span><span><b>Risko &amp; Gilbert</b>: model van cognitief uitbesteden.</span></div>
+        <div><span class="j">2023</span><span><b>Egner</b>: cognitieve controle, stabiliteit en flexibiliteit.</span></div>
+        <div><span class="j">2024</span><span><b>Nussenbaum &amp; Hartley</b>: meta-leren.</span></div>
+        <div><span class="j">2025</span><span><b>Fan e.a.</b>: "metacognitive laziness".</span></div>
+        <div><span class="j">2026</span><span><b>Fan, Yan, Molenaar, Greiff &amp; Gašević</b>: SYNC-kader.</span></div>
+      </div>
+      <div class="bron">Rol zoals Fan e.a. 2026 ze beschrijven (refs 31, 46, 51-53, 55, 67, 69, 90, 117, 126) · zelf <span class="lees">niet gelezen</span></div>
     </section>
   </div>
 
   <section class="kaart">
-    <h2><span class="num">③</span>Het tegengif: metacognitief terugleggen (onloading)</h2>
-    <div class="rij r3" style="gap:3mm">
-      <div style="background:#e4eef5;border-radius:2mm;padding:2mm 2.6mm">
-        <div class="getal" style="font-size:13pt">micro</div>
-        <p>Binnen één prompt: hulpvragen, controlestappen, toetsen aan criteria.</p>
-      </div>
-      <div style="background:#b9d3e4;border-radius:2mm;padding:2mm 2.6mm">
-        <div class="getal" style="font-size:13pt">meso</div>
-        <p>Over een taak: mijlpalen, fasen, duidelijke rollen: wat doet de AI, waar oordeelt de mens.</p>
-      </div>
-      <div style="background:#2a6f97;color:#fff;border-radius:2mm;padding:2mm 2.6mm">
-        <div class="getal" style="font-size:13pt;color:#fff">macro</div>
-        <p>Over langere tijd: hulp afbouwen of vervangen naarmate competentie groeit.</p>
-      </div>
-    </div>
-    <ul class="punt" style="margin-top:1.4mm">
-      <li><b>Voorbeelden:</b> checklist vóór de prompt · vragen halverwege ("wat moet een goed antwoord bevatten?") · na afloop reconstrueren zonder AI of een transfertaak.</li>
-      <li><b>Triggers:</b> nieuwe taak · hoge kosten van fouten · lerende die zichzelf slecht inschat. Steun voorwaardelijk afbouwen.</li>
-      <li><b>Meta-leren</b> (Nussenbaum &amp; Hartley): binnenste lus binnen een taak, buitenste lus over veel taken heen.</li>
-      <li><b>Niet te veel:</b> overmatige scaffolding kan autonomie verstoren en zelfregulatie verzwakken. Doel: gekalibreerde, afnemende steun.</li>
-    </ul>
-    <div class="bron">Fan e.a. 2026, "Metacognitive onloading with learning scaffolding" <span class="lees vol">volledige tekst</span> · Status: conceptueel kader, niet empirisch gevalideerd (Limitations)</div>
+    <h2><span class="num">⑤</span>Hoe sterk is het bewijs per schakel?</h2>
+    <table class="bewijs">
+      <tr><th>Schakel</th><th>Soort bewijs</th><th>Bij wie</th><th>Let op</th></tr>
+      <tr><td>AI ↑ taaksucces, ↓ diepte</td><td>aangehaald onderzoek</td><td>ontbreekt (refs niet gelezen)</td><td>uit een theoretisch artikel</td></tr>
+      <tr><td>Internet → minder maar accuratere antwoorden</td><td>aangehaald onderzoek</td><td>ontbreekt</td><td>internet, niet generatieve AI</td></tr>
+      <tr><td>Metacognitief uitbesteden ⊣ leren</td><td>kader; deels aangehaald (ref 31)</td><td>n.v.t.</td><td>mechanisme niet systematisch getoetst; weinig gevestigde maten</td></tr>
+      <tr><td>Vertrouwen-lus</td><td>aangehaald onderzoek</td><td>ontbreekt</td><td>toetsing ontbreekt (refs niet gelezen)</td></tr>
+      <tr><td>Onloading werkt</td><td>voorstel</td><td>n.v.t. (bespreking vooral over lerenden die direct met AI werken)</td><td>weinig over klas, samenwerken, de leraar</td></tr>
+    </table>
   </section>
 
   <div class="rij r2">
     <section class="kaart int">
-      <span class="label">Bron + interpretatie</span>
-      <p><b>Bron (Limitations):</b> het kader besteedt weinig aandacht aan gebruik dat via de leraar loopt. <b>Interpretatie:</b> een leraar die hardop voordoet wat hij wel en niet uitbesteedt, is mogelijk onloading op mesoniveau met de leraar als model. Of dat werkt, is een open vraag. Verwant aan reeks 1: moeite als cue (Baars) en hybride regulatie (Molenaar).</p>
+      <span class="label">Verbanden met de rest van het kader · interpretatie</span>
+      <ul class="punt">
+        <li><b>Vloeiendheid ↔ Baars</b> (reeks 1): gevoelens van moeite en gemak zijn onbetrouwbare signalen voor leren.</li>
+        <li><b>Onloading ↔ hybride regulatie</b> (reeks 1, Molenaar): steun die competentie voedt maar autonomie kan kosten.</li>
+        <li><b>Wat je denkt te weten</b> ↔ nieuwsgierigheid (reeks 3): een opgeblazen gevoel van weten dooft het gat.</li>
+        <li><b>Onderzoeksidee</b>: een leraar die hardop voordoet wat hij uitbesteedt, als onloading op mesoniveau.</li>
+      </ul>
     </section>
-    <section class="kaart int">
-      <span class="label">Gespreksvragen · eigen suggesties</span>
-      <ol class="vragen">
-        <li>Welke van de vijf scenario's zie je het vaakst bij leerlingen? En bij jezelf?</li>
-        <li>Hoe zou je metacognitief uitbesteden kunnen meten of coderen in een klas?</li>
-        <li>Wanneer is uitbesteden in het vo juist wél de verstandige keuze?</li>
+    <section class="kaart toets">
+      <h2><span class="num">⑥</span>Toets jezelf</h2>
+      <ol>
+        <li>Wat is het verschil tussen cognitief en metacognitief uitbesteden?</li>
+        <li>Wanneer is uitbesteden volgens de auteurs juist verstandig?</li>
+        <li>Noem de drie mechanismen achter de vijf scenario's.</li>
+        <li>Wat zijn de drie niveaus van onloading?</li>
+        <li>Waarom is meer steun niet altijd beter?</li>
       </ol>
+      <div class="antw"><b>Antwoorden in het kort.</b> 1 werk vs de regie over het werk. 2 bij een eenmalige of onbelangrijke taak, als het alleen om presteren gaat. 3 monitoring niet geactiveerd, evaluatie uitbesteed, oordeel vertekend. 4 micro (prompt), meso (taak), macro (langere tijd). 5 bij lerenden die het al kunnen, kan steun autonomie en zelfregulatie verstoren.</div>
     </section>
   </div>
 
-  <footer class="voet"><b>Bron</b> · Fan, Y., Yan, L., Molenaar, I., Greiff, S., &amp; Gašević, D. (2026). A metacognitive approach to learning and performance in human-AI interaction. Communications Psychology, 4, 150. doi:10.1038/s44271-026-00548-y · Overige namen (Risko &amp; Gilbert, Ferguson e.a., Nussenbaum &amp; Hartley) zijn werken die Fan e.a. aanhalen; niet zelf gelezen.</footer>
+  <footer class="voet"><b>Bron</b> · Fan, Y., Yan, L., Molenaar, I., Greiff, S., &amp; Gašević, D. (2026). Communications Psychology, 4, 150. doi:10.1038/s44271-026-00548-y <i>volledige tekst</i> · Werken in de tijdlijn alleen zoals Fan e.a. ze aanhalen, niet zelf gelezen: Paas, Renkl &amp; Sweller (2004); Sweller (2010, 2011); Valcke (2002); Sparrow, Liu &amp; Wegner (2011) doi:10.1126/science.1207745; Ferguson, McLean &amp; Risko (2015); Soderstrom &amp; Bjork (2015); Risko &amp; Gilbert (2016); Egner (2023); Nussenbaum &amp; Hartley (2024) doi:10.1038/s44159-024-00304-1; Fan e.a. (2025).</footer>
 </main>
 </body>
 </html>
