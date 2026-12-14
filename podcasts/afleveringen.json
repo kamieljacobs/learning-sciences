@@ -223,7 +223,8 @@
      "duur": 51,
      "tekst": "Terug naar de twee studenten. De eerste presteerde beter, de tweede leerde misschien meer. Het artikel van Fan, Molenaar en collega's geeft taal voor dat verschil.</p><p>Drie dingen om te onthouden. Eén: cognitief uitbesteden kan verstandig zijn, zolang je metacognitie de beslissing neemt. Twee: bij metacognitief uitbesteden geef je de regie zelf weg, en dat kan volgens de auteurs vaak schadelijk zijn voor leren. Drie: onloading betekent op micro-, meso- en macroniveau momenten ontwerpen waarop de lerende moet plannen, voorspellen en controleren, en die steun weer afbouwen.</p><p>Leg nu in één zin hardop uit wat het verschil is tussen cognitief en metacognitief uitbesteden.</p><p>Volgende keer: het SYNC-model zelf, met vier kwadranten, van ploeteren tot synergie, en vier valkuilen waardoor we op de automatische piloot terechtkomen."
     }
-   ]
+   ],
+   "infographic": "infographics/genai1.html"
   },
   {
    "id": "kwadranten-en-valkuilen",
@@ -266,7 +267,8 @@
      "duur": 54,
      "tekst": "Terug naar de zelfrijdende auto. Je komt aan, maar je hebt niet leren rijden. Het SYNC-model maakt dat onderscheid hanteerbaar.</p><p>Drie dingen om te onthouden. Eén: leren en prestatie zijn twee assen; AI beïnvloedt vooral de prestatie, scaffolding vooral het leren, en de hypothese is dat synergie bereikt wordt via inspannend leren. Twee: vloeiendheid, naar de mond praten, coherentie en transparantie zijn vier valkuilen met elk een eigen mechanisme en een eigen tegenstrategie. Drie: het model is nog niet empirisch getoetst; de studies van Boers en Yan laten zien hoe divers de praktijk is.</p><p>Leg nu in één zin hardop uit waarom uitleg van een AI het vertrouwen kan vergroten zonder dat het antwoord beter wordt.</p><p>Volgende keer: AI die helpt om te leren over leren, met FLoRA en het Lighthouse-project, en de vraag hoe leraar en AI het werk verdelen."
     }
-   ]
+   ],
+   "infographic": "infographics/genai2.html"
   },
   {
    "id": "ai-om-te-leren-over-leren",
@@ -315,7 +317,8 @@
      "duur": 40,
      "tekst": "Drie dingen om te onthouden. Eén: AI om te leren over leren is een derde invalshoek naast leren mét en óver AI; in het Lighthouse-project met 433 studenten konden studenten en docenten ermee werken, maar dit artikel mat geen effecten. Twee: generatieve AI-steun kan door andere AI worden gecontroleerd, maar ook die controleur heeft vertekeningen. Drie: automatisering en versterking gebeuren tegelijk; transformatie was in vier cases het duidelijkst in plannen en reflecteren.</p><p>Leg nu in één zin hardop uit waarom een dashboard dat zelfregulatie zichtbaar maakt toch kan leiden tot metacognitief uitbesteden."
     }
-   ]
+   ],
+   "infographic": "infographics/genai3.html"
   }
  ]
 }

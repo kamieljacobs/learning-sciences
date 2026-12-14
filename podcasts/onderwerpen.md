@@ -3,6 +3,9 @@
 Status: `voorstel` (nog niet gekozen) · `gekozen` · `bezig` · `klaar`.
 Prioriteit kiest Kamiel. Elke aflevering krijgt een A4-infographic (Kamiel, 14 dec 2026). Bronnen worden pas per reeks gezocht in OpenAlex/Europe PMC (zie CLAUDE.md); niets op deze lijst is een inhoudelijke bewering.
 
+## Volgorde (Kamiel, 14 dec 2026)
+1. Nieuwsgierigheid · 2. Leraar en dashboard (+ goed dashboard) · 3. Adaptieve scaffolds · 4. Begaafde leerlingen, zelfregulatie en onderpresteren · 5. Macht en samenwerken · 6. Robots die leren
+
 ## Klaar
 - Hybride AI en zelfregulatie (reeks 1, 4 afl.) · `klaar`
 - Generatieve AI en metacognitie (reeks 2, 3 afl.) · `klaar`
@@ -34,7 +37,7 @@ Prioriteit kiest Kamiel. Elke aflevering krijgt een A4-infographic (Kamiel, 14 d
 - Hoe een taalmodel werkt, van woorden naar voorspellingen, op promotieniveau maar zonder formules · `voorstel`
 - Vertrouwen in AI: automation bias, kalibratie, uitleg · `voorstel`
 - AI en creativiteit: homogenisering tegenover verrijking · `voorstel`
-- Embodied AI: robots die leren (reinforcement learning, foundation models voor robots) · `voorstel`
+- Embodied AI: robots die leren (reinforcement learning, foundation models voor robots), opstap naar Kamiels robotica-plan · `gekozen`
 - AI-geletterdheid voor leerlingen en leraren · `voorstel`
 - Ethiek, privacy en de AI-verordening in het onderwijs · `voorstel`
 
