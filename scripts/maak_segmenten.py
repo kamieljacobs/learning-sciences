@@ -43,6 +43,13 @@ EXTRA = [
     (r'^cues([:.,?!]?)$', r'kjoes\1'),
     (r'^VanLehn', 'Ven-Len'),
     (r'^SYNC([:.,?!-]?)', r'Sink\1'),
+    # reeks Nieuwsgierigheid (wachtlijst podcasts/nieuwsgierigheid/uitspraak.md)
+    (r'^PACE-', 'Pees-'),
+    (r'^PACE([:.,?!]?)$', r'Pees\1'),
+    (r'^ACC([:.,?!]?)$', r'A-C-C\1'),
+    (r'^SN/VTA([:.,?!]?)$', r'S-N V-T-A\1'),
+    (r'^npj$', 'N-P-J'),
+    (r'^Loewenstein', 'Loowenstain'),
 ]
 
 
