@@ -1,0 +1,24 @@
+/* Aanvulling op stijl.css voor studiekaarten (2 pagina's: mechanisme + plaats in het kader) */
+.kernzin{font:600 11pt/1.35 "Source Sans 3",sans-serif;background:var(--accent-zacht);border-left:1.4mm solid var(--accent);padding:2.4mm 3.2mm;border-radius:1.6mm}
+.legenda{display:flex;gap:4.5mm;flex-wrap:wrap;font:600 7.6pt "Source Sans 3",sans-serif;color:var(--grijs);margin-top:1mm}
+.legenda span{display:inline-flex;align-items:center;gap:1.6mm}
+.pijlen{display:grid;grid-template-columns:1fr 1fr;gap:1.8mm 4mm}
+.pijl{display:grid;grid-template-columns:6mm 1fr;gap:1.4mm;font-size:8.1pt;line-height:1.26}
+.pijl .n{font:700 10pt "Fraunces",serif;color:var(--accent)}
+.pijl b{display:block}
+.pijl .bw{font:500 6.8pt "Plex",monospace;color:var(--grijs);margin-top:.5mm;display:block}
+.tag{display:inline-block;font:600 6.4pt "Plex",monospace;padding:.2mm 1.3mm;border-radius:1mm;margin:.4mm 1mm 0 0;text-transform:uppercase;letter-spacing:.04em}
+.t-emp{background:#e3efe6;color:#245a33}.t-mech{background:#ecebfb;color:#3d3d9e}.t-int{background:var(--int-zacht);color:var(--int)}
+dl.begr{display:grid;grid-template-columns:auto 1fr;gap:1.1mm 3mm;font-size:8.1pt;line-height:1.26}
+dl.begr dt{font-weight:700;color:var(--accent)}
+.tijdlijn{display:grid;gap:.8mm;font-size:8pt;line-height:1.3}
+.tijdlijn div{display:grid;grid-template-columns:11mm 1fr;gap:2mm}
+.tijdlijn .j{font:700 9pt "Fraunces",serif;color:var(--accent)}
+table.bewijs{width:100%;border-collapse:collapse;font-size:7.6pt;line-height:1.2}
+table.bewijs th{font:600 6.8pt "Plex",monospace;text-transform:uppercase;color:var(--grijs);text-align:left;border-bottom:.8pt solid var(--lijn);padding:.8mm 1mm}
+table.bewijs td{border-bottom:.5pt solid var(--lijn);padding:.7mm 1mm;vertical-align:top}
+.toets ol{padding-left:4.6mm;font-size:8.5pt;line-height:1.3}
+.toets li{margin:.4mm 0}
+.antw{font-size:7.1pt;color:var(--grijs);line-height:1.3;margin-top:1.4mm;border-top:.6pt dashed var(--lijn);padding-top:1.2mm}
+.kaart > svg{display:block;width:100%;max-height:72mm}
+.legenda svg{width:auto !important;height:auto;flex:none;margin:0}
