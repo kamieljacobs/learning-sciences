@@ -15,28 +15,29 @@
 h2{font:700 26px/1.2 var(--titel);margin:4px 0 6px}
 h3{font:700 20px/1.2 var(--titel);margin:30px 0 10px}
 .stats{font:500 13px var(--meta);color:var(--text3);letter-spacing:.04em;margin-top:10px}
-.tegels{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:14px 0 8px}
-.tegel{display:flex;flex-direction:column;gap:4px;background:var(--surface);border:1px solid var(--line2);border-radius:var(--radius);padding:14px;color:inherit;text-decoration:none}
-.tegel:hover{border-color:var(--text3)}
-.tegel img{width:56px;height:56px;border-radius:50%;object-fit:cover;margin-bottom:6px}
-.tn{font:600 11px var(--meta);color:var(--text3);letter-spacing:.08em;text-transform:uppercase}
-.tt{font:700 18px/1.2 var(--titel)}
-.tm{font:500 12px var(--meta);color:var(--text3)}
-.reeks{margin:34px 0;padding-top:18px;border-top:1px solid var(--line2);scroll-margin-top:16px}
-.rk p{color:var(--text2);margin:4px 0}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px 0;margin:10px 0 0;background:var(--bg,inherit);border-bottom:1px solid var(--line2)}
+.tab{display:flex;align-items:center;gap:8px;flex:0 0 auto;padding:6px 12px 6px 6px;border:1px solid var(--line2);border-radius:999px;color:inherit;text-decoration:none;background:var(--surface)}
+.tab img{width:28px;height:28px;border-radius:50%;object-fit:cover}
+.tab .tt{display:block;font:700 14px/1.15 var(--titel)}
+.tab .tm{display:block;font:500 11px var(--meta);color:var(--text3)}
+.tab.actief{border-color:var(--text);box-shadow:inset 0 0 0 1px var(--text)}
+.reeks{margin:14px 0 24px;scroll-margin-top:70px}
+.js .reeks.paneel{display:none}.js .reeks.paneel.toon{display:block}
+.rk h2{font-size:22px;margin:0 0 2px}
+.rk p{color:var(--text2);margin:0;font-size:15px}
 .rk .ond{font:500 12px var(--meta);color:var(--text3)}
-.afls{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
-.afl{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:start;background:var(--surface);border:1px solid var(--line2);border-radius:var(--radius);padding:12px 14px}
-.afl img{width:64px;height:64px;border-radius:50%;object-fit:cover}
-.at{font:700 18px/1.25 var(--titel)}
-.anr{display:inline-block;min-width:1.6em;color:var(--text3)}
-.av{color:var(--text2);margin-top:2px}
-.am{font:500 12px var(--meta);color:var(--text3);margin-top:4px}
-.ak{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
-.ak .knop{padding:5px 12px;font-size:14px}
-.komt{color:var(--text2)}
-.bron li{margin:6px 0;color:var(--text2)}
-@media (max-width:560px){.afl{grid-template-columns:44px 1fr}.afl img{width:44px;height:44px}.tegels{grid-template-columns:1fr;gap:8px}.tegel{display:grid;grid-template-columns:44px 1fr;column-gap:12px;padding:10px 12px}.tegel img{width:44px;height:44px;margin:0;grid-row:span 3}}
+.afls{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}
+.afl{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line2);border-radius:var(--radius);padding:8px 12px}
+.at{font:700 16px/1.25 var(--titel)}
+.anr{display:inline-block;min-width:1.4em;color:var(--text3)}
+.av{color:var(--text2);font-size:14px;margin-top:1px}
+.am{font:500 11px var(--meta);color:var(--text3);margin-left:4px}
+.ak{display:flex;flex-wrap:nowrap;gap:5px;flex:0 0 auto}
+.ak .knop{padding:4px 10px;font-size:13px}
+details.extra{margin:10px 0;border-top:1px solid var(--line2);padding-top:8px}
+details.extra summary{cursor:pointer;font:700 16px var(--titel)}
+.komt,.bron li{color:var(--text2)}
+@media (max-width:640px){.tool-kop .mono,.tool-kop p,.stats{display:none}.tool-kop h1{margin:6px 0 0}.rk p{font-size:14px}.afl{flex-direction:column;align-items:stretch}.ak{flex-wrap:wrap}.av{display:none}}
 </style>
 </head>
 <body>
@@ -45,54 +46,66 @@ h3{font:700 20px/1.2 var(--titel);margin:30px 0 10px}
   <header class="tool-kop">
     <div class="mono">Persoonlijke studiesite · theoretisch kader</div>
     <h1>Learning sciences</h1>
-    <p>Een theoretisch kader op promotieniveau, om naar te luisteren. Elke reeks bestaat uit podcasts met per aflevering een studiekaart van twee A4-pagina's: het oorzaak-gevolgmechanisme, kernbegrippen, de wortels in eerdere literatuur, de sterkte van het bewijs, verbanden met de andere reeksen en toetsvragen.</p>
+    <p>Een theoretisch kader op promotieniveau: podcasts, met per aflevering een studiekaart van twee A4-pagina's (mechanisme, begrippen, wortels, bewijs, verbanden, toetsvragen).</p>
     <div class="stats">3 reeksen · 10 afleveringen · 112 minuten · 283 bronnen in het register</div>
   </header>
-  <h3 id="reeksen">Reeksen</h3>
-  <div class="tegels">
-   <a class="tegel" href="#hybride-ai"><img src="img/afl1.webp" alt=""><span class="tn">Reeks 1</span><span class="tt">Hybride AI en zelfregulatie</span><span class="tm">4 afleveringen · 29 min</span></a>
-<a class="tegel" href="#genai-metacognitie"><img src="img/genai1.webp" alt=""><span class="tn">Reeks 2</span><span class="tt">Generatieve AI en metacognitie</span><span class="tm">3 afleveringen · 40 min</span></a>
-<a class="tegel" href="#nieuwsgierigheid"><img src="img/nieuws1.webp" alt=""><span class="tn">Reeks 3</span><span class="tt">Nieuwsgierigheid</span><span class="tm">3 afleveringen · 43 min</span></a>
-  </div>
-  <section class="reeks" id="hybride-ai">
-   <div class="rk"><span class="mono">Reeks 1 · 4 afleveringen · 29 min</span><h2>Hybride AI en zelfregulatie</h2><p>Hoe mens en AI samen het leren sturen: van vervangen naar versterken, metacognitie, de leraar met een dashboard, en motivatie.</p><p class="ond">Molenaar, Baars, Knoop-van Campen, Van Woezik</p></div>
+  <nav class="tabs" id="reeksen" aria-label="Reeksen">
+   <a class="tab" href="#hybride-ai" data-tab="hybride-ai"><img src="img/afl1.webp" alt=""><span><span class="tt">Hybride AI en zelfregulatie</span><span class="tm">4 afl. · 29 min</span></span></a>
+<a class="tab" href="#genai-metacognitie" data-tab="genai-metacognitie"><img src="img/genai1.webp" alt=""><span><span class="tt">Generatieve AI en metacognitie</span><span class="tm">3 afl. · 40 min</span></span></a>
+<a class="tab" href="#nieuwsgierigheid" data-tab="nieuwsgierigheid"><img src="img/nieuws1.webp" alt=""><span><span class="tt">Nieuwsgierigheid</span><span class="tm">3 afl. · 43 min</span></span></a>
+  </nav>
+  <section class="reeks paneel" id="hybride-ai">
+   <div class="rk"><h2>Hybride AI en zelfregulatie</h2><p>Hoe mens en AI samen het leren sturen: van vervangen naar versterken, metacognitie, de leraar met een dashboard, en motivatie. <span class="ond">Molenaar, Baars, Knoop-van Campen, Van Woezik</span></p></div>
    <ol class="afls">
-    <li class="afl"><img src="img/afl1.webp" alt=""><div class="ai"><div class="at"><span class="anr">1</span>Van vervangen naar versterken</div><div class="av">Moet AI de leraar vervangen, of samen met de leraar beter worden?</div><div class="am">9 min · 5 delen</div><div class="ak"><a class="knop" href="podcasts/index.html#van-vervangen-naar-versterken">▶ Luister</a> <a class="knop stil" href="infographics/afl1.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/afl1-van-vervangen-naar-versterken.pdf" download>Pdf</a></div></div></li>
-    <li class="afl"><img src="img/afl2.webp" alt=""><div class="ai"><div class="at"><span class="anr">2</span>Leren over je eigen leren</div><div class="av">Waarom voelt de beste manier van leren vaak als de slechtste?</div><div class="am">7 min · 5 delen</div><div class="ak"><a class="knop" href="podcasts/index.html#leren-over-je-eigen-leren">▶ Luister</a> <a class="knop stil" href="infographics/afl2.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/afl2-leren-over-je-eigen-leren.pdf" download>Pdf</a></div></div></li>
-    <li class="afl"><img src="img/afl3.webp" alt=""><div class="ai"><div class="at"><span class="anr">3</span>De leraar in de lus</div><div class="av">Wat doet een leraar met een dashboard, en hoe draag je sturing over aan de leerling?</div><div class="am">6 min · 5 delen</div><div class="ak"><a class="knop" href="podcasts/index.html#de-leraar-in-de-lus">▶ Luister</a> <a class="knop stil" href="infographics/afl3.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/afl3-de-leraar-in-de-lus.pdf" download>Pdf</a></div></div></li>
-    <li class="afl"><img src="img/afl4.webp" alt=""><div class="ai"><div class="at"><span class="anr">4</span>Vrijheid, structuur en verbinding</div><div class="av">Hoeveel keuze geef je lerenden, en wat houdt ze overeind?</div><div class="am">7 min · 5 delen</div><div class="ak"><a class="knop" href="podcasts/index.html#vrijheid-structuur-verbinding">▶ Luister</a> <a class="knop stil" href="infographics/afl4.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/afl4-vrijheid-structuur-verbinding.pdf" download>Pdf</a></div></div></li>
+    <li class="afl"><div class="ai"><div class="at"><span class="anr">1</span>Van vervangen naar versterken <span class="am">9 min</span></div><div class="av">Moet AI de leraar vervangen, of samen met de leraar beter worden?</div></div><div class="ak"><a class="knop" href="podcasts/index.html#van-vervangen-naar-versterken">▶ Luister</a> <a class="knop stil" href="infographics/afl1.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/afl1-van-vervangen-naar-versterken.pdf" download>Pdf</a></div></li>
+    <li class="afl"><div class="ai"><div class="at"><span class="anr">2</span>Leren over je eigen leren <span class="am">7 min</span></div><div class="av">Waarom voelt de beste manier van leren vaak als de slechtste?</div></div><div class="ak"><a class="knop" href="podcasts/index.html#leren-over-je-eigen-leren">▶ Luister</a> <a class="knop stil" href="infographics/afl2.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/afl2-leren-over-je-eigen-leren.pdf" download>Pdf</a></div></li>
+    <li class="afl"><div class="ai"><div class="at"><span class="anr">3</span>De leraar in de lus <span class="am">6 min</span></div><div class="av">Wat doet een leraar met een dashboard, en hoe draag je sturing over aan de leerling?</div></div><div class="ak"><a class="knop" href="podcasts/index.html#de-leraar-in-de-lus">▶ Luister</a> <a class="knop stil" href="infographics/afl3.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/afl3-de-leraar-in-de-lus.pdf" download>Pdf</a></div></li>
+    <li class="afl"><div class="ai"><div class="at"><span class="anr">4</span>Vrijheid, structuur en verbinding <span class="am">7 min</span></div><div class="av">Hoeveel keuze geef je lerenden, en wat houdt ze overeind?</div></div><div class="ak"><a class="knop" href="podcasts/index.html#vrijheid-structuur-verbinding">▶ Luister</a> <a class="knop stil" href="infographics/afl4.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/afl4-vrijheid-structuur-verbinding.pdf" download>Pdf</a></div></li>
    </ol>
   </section>
-  <section class="reeks" id="genai-metacognitie">
-   <div class="rk"><span class="mono">Reeks 2 · 3 afleveringen · 40 min</span><h2>Generatieve AI en metacognitie</h2><p>Wat gebeurt er als leerlingen niet alleen hun denken, maar ook hun denken over denken uitbesteden aan AI? Het SYNC-model, valkuilen en tegenstrategieën.</p><p class="ond">Fan, Molenaar e.a.; Baars; Van der Graaf</p></div>
+  <section class="reeks paneel" id="genai-metacognitie">
+   <div class="rk"><h2>Generatieve AI en metacognitie</h2><p>Wat gebeurt er als leerlingen niet alleen hun denken, maar ook hun denken over denken uitbesteden aan AI? Het SYNC-model, valkuilen en tegenstrategieën. <span class="ond">Fan, Molenaar e.a.; Baars; Van der Graaf</span></p></div>
    <ol class="afls">
-    <li class="afl"><img src="img/genai1.webp" alt=""><div class="ai"><div class="at"><span class="anr">1</span>Presteren is geen leren</div><div class="av">Wat gebeurt er als je niet alleen je denken, maar ook je denken over denken uitbesteedt aan AI?</div><div class="am">13 min · 6 delen</div><div class="ak"><a class="knop" href="podcasts/index.html#presteren-is-geen-leren">▶ Luister</a> <a class="knop stil" href="infographics/genai1.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/genai1-presteren-is-geen-leren.pdf" download>Pdf</a></div></div></li>
-    <li class="afl"><img src="img/genai2.webp" alt=""><div class="ai"><div class="at"><span class="anr">2</span>Kwadranten en valkuilen</div><div class="av">Hoe kun je met AI beter presteren zonder iets te leren, en hoe voorkom je dat?</div><div class="am">15 min · 5 delen</div><div class="ak"><a class="knop" href="podcasts/index.html#kwadranten-en-valkuilen">▶ Luister</a> <a class="knop stil" href="infographics/genai2.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/genai2-kwadranten-en-valkuilen.pdf" download>Pdf</a></div></div></li>
-    <li class="afl"><img src="img/genai3.webp" alt=""><div class="ai"><div class="at"><span class="anr">3</span>AI om te leren over leren</div><div class="av">Kan AI je leerproces zichtbaar maken, en wie doet dan wat: leraar of AI?</div><div class="am">12 min · 6 delen</div><div class="ak"><a class="knop" href="podcasts/index.html#ai-om-te-leren-over-leren">▶ Luister</a> <a class="knop stil" href="infographics/genai3.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/genai3-ai-om-te-leren-over-leren.pdf" download>Pdf</a></div></div></li>
+    <li class="afl"><div class="ai"><div class="at"><span class="anr">1</span>Presteren is geen leren <span class="am">13 min</span></div><div class="av">Wat gebeurt er als je niet alleen je denken, maar ook je denken over denken uitbesteedt aan AI?</div></div><div class="ak"><a class="knop" href="podcasts/index.html#presteren-is-geen-leren">▶ Luister</a> <a class="knop stil" href="infographics/genai1.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/genai1-presteren-is-geen-leren.pdf" download>Pdf</a></div></li>
+    <li class="afl"><div class="ai"><div class="at"><span class="anr">2</span>Kwadranten en valkuilen <span class="am">15 min</span></div><div class="av">Hoe kun je met AI beter presteren zonder iets te leren, en hoe voorkom je dat?</div></div><div class="ak"><a class="knop" href="podcasts/index.html#kwadranten-en-valkuilen">▶ Luister</a> <a class="knop stil" href="infographics/genai2.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/genai2-kwadranten-en-valkuilen.pdf" download>Pdf</a></div></li>
+    <li class="afl"><div class="ai"><div class="at"><span class="anr">3</span>AI om te leren over leren <span class="am">12 min</span></div><div class="av">Kan AI je leerproces zichtbaar maken, en wie doet dan wat: leraar of AI?</div></div><div class="ak"><a class="knop" href="podcasts/index.html#ai-om-te-leren-over-leren">▶ Luister</a> <a class="knop stil" href="infographics/genai3.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/genai3-ai-om-te-leren-over-leren.pdf" download>Pdf</a></div></li>
    </ol>
   </section>
-  <section class="reeks" id="nieuwsgierigheid">
-   <div class="rk"><span class="mono">Reeks 3 · 3 afleveringen · 43 min</span><h2>Nieuwsgierigheid</h2><p>Wat nieuwsgierigheid is, wat er in het brein gebeurt (PACE-kader), en wat dat wel en niet betekent voor de klas en voor coachen.</p><p class="ond">Loewenstein, Gruber &amp; Ranganath, Fandakova, Keller e.a.</p></div>
+  <section class="reeks paneel" id="nieuwsgierigheid">
+   <div class="rk"><h2>Nieuwsgierigheid</h2><p>Wat nieuwsgierigheid is, wat er in het brein gebeurt (PACE-kader), en wat dat wel en niet betekent voor de klas en voor coachen. <span class="ond">Loewenstein, Gruber &amp; Ranganath, Fandakova, Keller e.a.</span></p></div>
    <ol class="afls">
-    <li class="afl"><img src="img/nieuws1.webp" alt=""><div class="ai"><div class="at"><span class="anr">1</span>Het gat in je kennis</div><div class="av">Wat is nieuwsgierigheid, wat wekt het op, en waarom voelt informatie als een beloning?</div><div class="am">15 min · 6 delen</div><div class="ak"><a class="knop" href="podcasts/index.html#het-gat-in-je-kennis">▶ Luister</a> <a class="knop stil" href="infographics/nieuws1.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/nieuws1-het-gat-in-je-kennis.pdf" download>Pdf</a></div></div></li>
-    <li class="afl"><img src="img/nieuws2.webp" alt=""><div class="ai"><div class="at"><span class="anr">2</span>Nieuwsgierigheid in het brein</div><div class="av">Wat gebeurt er in je brein als je nieuwsgierig bent, en waarom onthoud je dan beter?</div><div class="am">14 min · 7 delen</div><div class="ak"><a class="knop" href="podcasts/index.html#nieuwsgierigheid-in-het-brein">▶ Luister</a> <a class="knop stil" href="infographics/nieuws2.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/nieuws2-nieuwsgierigheid-in-het-brein.pdf" download>Pdf</a></div></div></li>
-    <li class="afl"><img src="img/nieuws3.webp" alt=""><div class="ai"><div class="at"><span class="anr">3</span>Nieuwsgierigheid in de klas</div><div class="av">Wat betekent dit voor kinderen, pubers en je lessen, en waar houdt het effect op?</div><div class="am">14 min · 7 delen</div><div class="ak"><a class="knop" href="podcasts/index.html#nieuwsgierigheid-in-de-klas">▶ Luister</a> <a class="knop stil" href="infographics/nieuws3.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/nieuws3-nieuwsgierigheid-in-de-klas.pdf" download>Pdf</a></div></div></li>
+    <li class="afl"><div class="ai"><div class="at"><span class="anr">1</span>Het gat in je kennis <span class="am">15 min</span></div><div class="av">Wat is nieuwsgierigheid, wat wekt het op, en waarom voelt informatie als een beloning?</div></div><div class="ak"><a class="knop" href="podcasts/index.html#het-gat-in-je-kennis">▶ Luister</a> <a class="knop stil" href="infographics/nieuws1.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/nieuws1-het-gat-in-je-kennis.pdf" download>Pdf</a></div></li>
+    <li class="afl"><div class="ai"><div class="at"><span class="anr">2</span>Nieuwsgierigheid in het brein <span class="am">14 min</span></div><div class="av">Wat gebeurt er in je brein als je nieuwsgierig bent, en waarom onthoud je dan beter?</div></div><div class="ak"><a class="knop" href="podcasts/index.html#nieuwsgierigheid-in-het-brein">▶ Luister</a> <a class="knop stil" href="infographics/nieuws2.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/nieuws2-nieuwsgierigheid-in-het-brein.pdf" download>Pdf</a></div></li>
+    <li class="afl"><div class="ai"><div class="at"><span class="anr">3</span>Nieuwsgierigheid in de klas <span class="am">14 min</span></div><div class="av">Wat betekent dit voor kinderen, pubers en je lessen, en waar houdt het effect op?</div></div><div class="ak"><a class="knop" href="podcasts/index.html#nieuwsgierigheid-in-de-klas">▶ Luister</a> <a class="knop stil" href="infographics/nieuws3.html">Studiekaart</a> <a class="knop stil" href="infographics/pdf/nieuws3-nieuwsgierigheid-in-de-klas.pdf" download>Pdf</a></div></li>
    </ol>
   </section>
-  <section class="reeks">
-   <h2>Komt nog</h2>
+  <details class="extra"><summary>Komt nog</summary>
    <ol class="komt"><li>Leraar en dashboard (+ goed dashboard)</li><li>Adaptieve scaffolds</li><li>Begaafde leerlingen, zelfregulatie en onderpresteren</li><li>Macht en samenwerken</li><li>Robots die leren</li></ol>
    <p class="komt">De volledige verzamellijst met ideeën staat in <code>podcasts/onderwerpen.md</code> in de repository.</p>
-  </section>
-  <section class="reeks">
-   <h2>Werkwijze</h2>
+  </details>
+  <details class="extra"><summary>Werkwijze</summary>
    <ul class="bron">
     <li>Alleen bronnen uit OpenAlex of Europe PMC, met DOI. Per bron staat erbij of de volledige tekst, alleen de samenvatting of alleen de titel gelezen is (<a href="bronnen.html">bronnenregister</a>).</li>
     <li>Elke bewering in een aflevering is gekoppeld aan een studie (zie de kop van elk script). Eigen interpretaties worden in de aflevering hardop zo genoemd.</li>
     <li>Elk script en elke studiekaart is vóór publicatie gecontroleerd door een aparte controle-agent. Steekproeven door mij staan in het register.</li>
    </ul>
-  </section>
+  </details>
   <footer class="tool-voet">Persoonlijke studiesite van Kamiel Jacobs. Podcasts gemaakt met Claude en ElevenLabs (stem Remko). Gegevens over publicaties: OpenAlex (CC0).</footer>
 </div>
+<script>
+(function(){
+  var d=document.documentElement; d.classList.add('js');
+  var tabs=[].slice.call(document.querySelectorAll('.tab')), pan=[].slice.call(document.querySelectorAll('.paneel'));
+  function toon(id,scroll){
+    if(!document.getElementById(id)) id=pan[0]&&pan[0].id;
+    pan.forEach(function(p){p.classList.toggle('toon',p.id===id)});
+    tabs.forEach(function(t){t.classList.toggle('actief',t.dataset.tab===id)});
+    try{localStorage.setItem('ls-reeks',id)}catch(e){}
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(ev){ev.preventDefault();toon(t.dataset.tab);history.replaceState(null,'','#'+t.dataset.tab)})});
+  var start=location.hash.slice(1); if(!start){try{start=localStorage.getItem('ls-reeks')}catch(e){}}
+  toon(start||'');
+})();
+</script>
 </body>
 </html>

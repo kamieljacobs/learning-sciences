@@ -45,7 +45,7 @@ for r in R:
     if not afl:
         continue
     mins = sum(duur(a) for a in afl)
-    tegels.append(f'''<a class="tegel" href="#{r['id']}"><img src="{r['cover']}" alt=""><span class="tn">Reeks {r['nr']}</span><span class="tt">{e(r['titel'])}</span><span class="tm">{len(afl)} afleveringen · {mins} min</span></a>''')
+    tegels.append(f'''<a class="tab" href="#{r['id']}" data-tab="{r['id']}"><img src="{r['cover']}" alt=""><span><span class="tt">{e(r['titel'])}</span><span class="tm">{len(afl)} afl. · {mins} min</span></span></a>''')
     rijen = []
     for a in afl:
         inf = a.get('infographic'); p = pdf(inf)
@@ -54,9 +54,9 @@ for r in R:
             knoppen.append(f'<a class="knop stil" href="{inf}">Studiekaart</a>')
         if p:
             knoppen.append(f'<a class="knop stil" href="{p}" download>Pdf</a>')
-        rijen.append(f'''    <li class="afl"><img src="{a['beeld']}" alt=""><div class="ai"><div class="at"><span class="anr">{a['nr']}</span>{e(a['titel'])}</div><div class="av">{e(a.get('vraag',''))}</div><div class="am">{duur(a)} min · {len(a['hoofdstukken'])} delen</div><div class="ak">{' '.join(knoppen)}</div></div></li>''')
-    secties.append(f'''  <section class="reeks" id="{r['id']}">
-   <div class="rk"><span class="mono">Reeks {r['nr']} · {len(afl)} afleveringen · {mins} min</span><h2>{e(r['titel'])}</h2><p>{e(r['kort'])}</p><p class="ond">{e(r['onderzoekers'])}</p></div>
+        rijen.append(f'''    <li class="afl"><div class="ai"><div class="at"><span class="anr">{a['nr']}</span>{e(a['titel'])} <span class="am">{duur(a)} min</span></div><div class="av">{e(a.get('vraag',''))}</div></div><div class="ak">{' '.join(knoppen)}</div></li>''')
+    secties.append(f'''  <section class="reeks paneel" id="{r['id']}">
+   <div class="rk"><h2>{e(r['titel'])}</h2><p>{e(r['kort'])} <span class="ond">{e(r['onderzoekers'])}</span></p></div>
    <ol class="afls">
 {chr(10).join(rijen)}
    </ol>
@@ -82,28 +82,29 @@ page = f'''<!DOCTYPE html>
 h2{{font:700 26px/1.2 var(--titel);margin:4px 0 6px}}
 h3{{font:700 20px/1.2 var(--titel);margin:30px 0 10px}}
 .stats{{font:500 13px var(--meta);color:var(--text3);letter-spacing:.04em;margin-top:10px}}
-.tegels{{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:14px 0 8px}}
-.tegel{{display:flex;flex-direction:column;gap:4px;background:var(--surface);border:1px solid var(--line2);border-radius:var(--radius);padding:14px;color:inherit;text-decoration:none}}
-.tegel:hover{{border-color:var(--text3)}}
-.tegel img{{width:56px;height:56px;border-radius:50%;object-fit:cover;margin-bottom:6px}}
-.tn{{font:600 11px var(--meta);color:var(--text3);letter-spacing:.08em;text-transform:uppercase}}
-.tt{{font:700 18px/1.2 var(--titel)}}
-.tm{{font:500 12px var(--meta);color:var(--text3)}}
-.reeks{{margin:34px 0;padding-top:18px;border-top:1px solid var(--line2);scroll-margin-top:16px}}
-.rk p{{color:var(--text2);margin:4px 0}}
+.tabs{{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px 0;margin:10px 0 0;background:var(--bg,inherit);border-bottom:1px solid var(--line2)}}
+.tab{{display:flex;align-items:center;gap:8px;flex:0 0 auto;padding:6px 12px 6px 6px;border:1px solid var(--line2);border-radius:999px;color:inherit;text-decoration:none;background:var(--surface)}}
+.tab img{{width:28px;height:28px;border-radius:50%;object-fit:cover}}
+.tab .tt{{display:block;font:700 14px/1.15 var(--titel)}}
+.tab .tm{{display:block;font:500 11px var(--meta);color:var(--text3)}}
+.tab.actief{{border-color:var(--text);box-shadow:inset 0 0 0 1px var(--text)}}
+.reeks{{margin:14px 0 24px;scroll-margin-top:70px}}
+.js .reeks.paneel{{display:none}}.js .reeks.paneel.toon{{display:block}}
+.rk h2{{font-size:22px;margin:0 0 2px}}
+.rk p{{color:var(--text2);margin:0;font-size:15px}}
 .rk .ond{{font:500 12px var(--meta);color:var(--text3)}}
-.afls{{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}}
-.afl{{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:start;background:var(--surface);border:1px solid var(--line2);border-radius:var(--radius);padding:12px 14px}}
-.afl img{{width:64px;height:64px;border-radius:50%;object-fit:cover}}
-.at{{font:700 18px/1.25 var(--titel)}}
-.anr{{display:inline-block;min-width:1.6em;color:var(--text3)}}
-.av{{color:var(--text2);margin-top:2px}}
-.am{{font:500 12px var(--meta);color:var(--text3);margin-top:4px}}
-.ak{{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}}
-.ak .knop{{padding:5px 12px;font-size:14px}}
-.komt{{color:var(--text2)}}
-.bron li{{margin:6px 0;color:var(--text2)}}
-@media (max-width:560px){{.afl{{grid-template-columns:44px 1fr}}.afl img{{width:44px;height:44px}}.tegels{{grid-template-columns:1fr;gap:8px}}.tegel{{display:grid;grid-template-columns:44px 1fr;column-gap:12px;padding:10px 12px}}.tegel img{{width:44px;height:44px;margin:0;grid-row:span 3}}}}
+.afls{{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}}
+.afl{{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line2);border-radius:var(--radius);padding:8px 12px}}
+.at{{font:700 16px/1.25 var(--titel)}}
+.anr{{display:inline-block;min-width:1.4em;color:var(--text3)}}
+.av{{color:var(--text2);font-size:14px;margin-top:1px}}
+.am{{font:500 11px var(--meta);color:var(--text3);margin-left:4px}}
+.ak{{display:flex;flex-wrap:nowrap;gap:5px;flex:0 0 auto}}
+.ak .knop{{padding:4px 10px;font-size:13px}}
+details.extra{{margin:10px 0;border-top:1px solid var(--line2);padding-top:8px}}
+details.extra summary{{cursor:pointer;font:700 16px var(--titel)}}
+.komt,.bron li{{color:var(--text2)}}
+@media (max-width:640px){{.tool-kop .mono,.tool-kop p,.stats{{display:none}}.tool-kop h1{{margin:6px 0 0}}.rk p{{font-size:14px}}.afl{{flex-direction:column;align-items:stretch}}.ak{{flex-wrap:wrap}}.av{{display:none}}}}
 </style>
 </head>
 <body>
@@ -112,29 +113,41 @@ h3{{font:700 20px/1.2 var(--titel);margin:30px 0 10px}}
   <header class="tool-kop">
     <div class="mono">Persoonlijke studiesite · theoretisch kader</div>
     <h1>Learning sciences</h1>
-    <p>Een theoretisch kader op promotieniveau, om naar te luisteren. Elke reeks bestaat uit podcasts met per aflevering een studiekaart van twee A4-pagina's: het oorzaak-gevolgmechanisme, kernbegrippen, de wortels in eerdere literatuur, de sterkte van het bewijs, verbanden met de andere reeksen en toetsvragen.</p>
+    <p>Een theoretisch kader op promotieniveau: podcasts, met per aflevering een studiekaart van twee A4-pagina's (mechanisme, begrippen, wortels, bewijs, verbanden, toetsvragen).</p>
     <div class="stats">{stats}</div>
   </header>
-  <h3 id="reeksen">Reeksen</h3>
-  <div class="tegels">
+  <nav class="tabs" id="reeksen" aria-label="Reeksen">
    {chr(10).join(tegels)}
-  </div>
+  </nav>
 {chr(10).join(secties)}
-  <section class="reeks">
-   <h2>Komt nog</h2>
+  <details class="extra"><summary>Komt nog</summary>
    <ol class="komt">{komt_html}</ol>
    <p class="komt">De volledige verzamellijst met ideeën staat in <code>podcasts/onderwerpen.md</code> in de repository.</p>
-  </section>
-  <section class="reeks">
-   <h2>Werkwijze</h2>
+  </details>
+  <details class="extra"><summary>Werkwijze</summary>
    <ul class="bron">
     <li>Alleen bronnen uit OpenAlex of Europe PMC, met DOI. Per bron staat erbij of de volledige tekst, alleen de samenvatting of alleen de titel gelezen is (<a href="bronnen.html">bronnenregister</a>).</li>
     <li>Elke bewering in een aflevering is gekoppeld aan een studie (zie de kop van elk script). Eigen interpretaties worden in de aflevering hardop zo genoemd.</li>
     <li>Elk script en elke studiekaart is vóór publicatie gecontroleerd door een aparte controle-agent. Steekproeven door mij staan in het register.</li>
    </ul>
-  </section>
+  </details>
   <footer class="tool-voet">Persoonlijke studiesite van Kamiel Jacobs. Podcasts gemaakt met Claude en ElevenLabs (stem Remko). Gegevens over publicaties: OpenAlex (CC0).</footer>
 </div>
+<script>
+(function(){{
+  var d=document.documentElement; d.classList.add('js');
+  var tabs=[].slice.call(document.querySelectorAll('.tab')), pan=[].slice.call(document.querySelectorAll('.paneel'));
+  function toon(id,scroll){{
+    if(!document.getElementById(id)) id=pan[0]&&pan[0].id;
+    pan.forEach(function(p){{p.classList.toggle('toon',p.id===id)}});
+    tabs.forEach(function(t){{t.classList.toggle('actief',t.dataset.tab===id)}});
+    try{{localStorage.setItem('ls-reeks',id)}}catch(e){{}}
+  }}
+  tabs.forEach(function(t){{t.addEventListener('click',function(ev){{ev.preventDefault();toon(t.dataset.tab);history.replaceState(null,'','#'+t.dataset.tab)}})}});
+  var start=location.hash.slice(1); if(!start){{try{{start=localStorage.getItem('ls-reeks')}}catch(e){{}}}}
+  toon(start||'');
+}})();
+</script>
 </body>
 </html>
 '''
