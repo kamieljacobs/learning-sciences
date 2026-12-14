@@ -4,122 +4,180 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Infographic 2 · Leren over je eigen leren</title>
+<title>Studiekaart · Leren over je eigen leren</title>
 <link rel="stylesheet" href="stijl.css">
-<style>:root{--accent:#1f8a80;--accent-zacht:#e2f3f1}</style>
+<link rel="stylesheet" href="studiekaart.css">
+<style>:root{--accent:#5b5bd6;--accent-zacht:#ecebfb}.kaart > svg{max-height:74mm}</style>
 </head>
 <body>
-<nav class="scherm"><a href="../index.html">← Learning sciences</a><a href="../podcasts/index.html#leren-over-je-eigen-leren">Luister de aflevering</a><a href="pdf/afl2-leren-over-je-eigen-leren.pdf" download>Download pdf</a></nav>
+<nav class="scherm"><a href="../index.html">← Learning sciences</a><a href="../podcasts/index.html#leren-over-je-eigen-leren">Luister de aflevering</a><a href="pdf/afl2-leren-over-je-eigen-leren.pdf" download>Download pdf (2 pagina's)</a></nav>
+
 <main class="pagina">
   <header class="kop">
     <div>
-      <div class="reeks">Learning sciences · Hybride AI en zelfregulatie · aflevering 2</div>
+      <div class="reeks">Studiekaart · Hybride AI · aflevering 2 · pagina 1: het mechanisme</div>
       <h1>Leren over je eigen leren</h1>
-      <div class="vraag">Waarom voelt de beste manier van leren vaak als de slechtste?</div>
+      <div class="vraag">Hoe weet een leerling of hij iets geleerd heeft, en waarom is moeite een verraderlijke graadmeter?</div>
     </div>
     <div class="nr">2</div>
   </header>
 
-  <div class="rij r12">
+  <div class="kernzin">In één zin: het <b>metaniveau</b> monitort en stuurt het <b>objectniveau</b>, en beide delen het werkgeheugen; leerlingen baseren hun oordeel op <b>cues</b> die niet even betrouwbaar zijn, en <b>meer moeite</b> gaat samen met een lager oordeel; niet meer significant als <b>doel-gestuurd</b> werken werd uitgelokt.</div>
+
+  <section class="kaart">
+    <h2><span class="num">①</span>De oorzaak-gevolgketen</h2>
+    <svg viewBox="0 0 740 320" role="img" aria-label="Twee verdiepingen van leren, cues en interventies met genummerde pijlen">
+      <defs>
+        <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1c2333"/></marker>
+        <marker id="mo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b0661a"/></marker>
+        <marker id="stop" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5,0V10" stroke="#a32d2d" stroke-width="3"/></marker>
+      </defs>
+      <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+        <text x="6" y="8" text-anchor="start" font-size="8.4" font-weight="700" fill="#5b5bd6">CUES</text>
+        <rect x="6" y="14" width="186" height="40" rx="8" fill="#e3efe6"/><text x="99" y="31" font-size="10" font-weight="700" fill="#245a33">Kun je het uitleggen?</text><text x="99" y="45" font-size="8.8" fill="#245a33">voorspelt begrip beter</text>
+        <rect x="6" y="62" width="186" height="40" rx="8" fill="#fbecec"/><text x="99" y="79" font-size="10" font-weight="700" fill="#a32d2d">Ging het lezen vloeiend?</text><text x="99" y="93" font-size="8.8" fill="#a32d2d">vaak gebruikt (fluency bias)</text>
+        <rect x="6" y="110" width="186" height="48" rx="8" fill="#ecebfb"/><text x="99" y="129" font-size="10" font-weight="700" fill="#3f3fa8">Hoeveel moeite kostte het?</text><text x="99" y="144" font-size="8.8" fill="#3f3fa8">meer moeite ↔ lager oordeel</text>
+        <rect x="6" y="186" width="186" height="42" rx="8" fill="#fff" stroke="#5b5bd6" stroke-dasharray="4 3"/><text x="99" y="204" font-size="10" font-weight="700" fill="#3f3fa8">Doel-gestuurd reguleren</text><text x="99" y="218" font-size="8.8" fill="#5b6475">moeite bewust inzetten</text>
+
+        <rect x="236" y="10" width="232" height="70" rx="8" fill="#5b5bd6"/><text x="352" y="31" font-size="11" font-weight="700" fill="#fff">Metaniveau</text><text x="352" y="47" font-size="9" fill="#ecebfb">monitoren (thermometer): "heb ik het geleerd?"</text><text x="352" y="61" font-size="9" fill="#ecebfb">sturen (thermostaat): herlezen, stoppen,</text><text x="352" y="73" font-size="9" fill="#ecebfb">volgende taak kiezen</text>
+        <rect x="236" y="92" width="232" height="34" rx="6" fill="#fff" stroke="#9aa3b2" stroke-dasharray="4 3"/><text x="352" y="107" font-size="9.2" font-weight="700">Cognitieve belasting in het midden</text><text x="352" y="119" font-size="8.4" fill="#5b6475">belasting verdeeld over taak en meekijken</text>
+        <rect x="236" y="138" width="232" height="52" rx="8" fill="#dcdcf8"/><text x="352" y="160" font-size="11" font-weight="700" fill="#3f3fa8">Objectniveau</text><text x="352" y="176" font-size="9" fill="#3f3fa8">de taak: lezen, rekenen, oefenen</text>
+
+        <rect x="500" y="10" width="234" height="50" rx="8" fill="#fff" stroke="#b0661a" stroke-dasharray="3 3"/><text x="617" y="29" font-size="9.6" font-weight="700" fill="#b0661a">Moeite gelezen als weinig leren</text><text x="617" y="44" font-size="8.8" fill="#b0661a">→ makkelijke weg kiezen?</text><text x="617" y="55" font-size="8.2" fill="#b0661a">(Carpenter e.a.; 2e regel: interpretatie)</text>
+        <rect x="500" y="72" width="234" height="50" rx="8" fill="#e3efe6"/><text x="617" y="91" font-size="9.8" font-weight="700" fill="#245a33">Zelftoetsen vs herlezen</text><text x="617" y="106" font-size="8.8" fill="#245a33">direct minder, na twee dagen meer onthouden</text><text x="617" y="117" font-size="8.2" fill="#245a33">(gewenste moeilijkheid)</text>
+        <rect x="500" y="134" width="234" height="44" rx="8" fill="#ecebfb"/><text x="617" y="152" font-size="9.8" font-weight="700" fill="#3f3fa8">Leerprocessen → moeite</text><text x="617" y="167" font-size="8.8" fill="#3f3fa8">moeite op zich veroorzaakt geen leren (Dunlosky e.a.)</text>
+
+        <text x="6" y="248" text-anchor="start" font-size="8.4" font-weight="700" fill="#5b5bd6">ZELFSTURING AANLEREN</text>
+        <rect x="6" y="254" width="160" height="58" rx="8" fill="#fff" stroke="#5b5bd6"/><text x="86" y="273" font-size="9.8" font-weight="700" fill="#3f3fa8">Videovoorbeeld</text><text x="86" y="287" font-size="8.6" fill="#5b6475">model lost hardop op,</text><text x="86" y="298" font-size="8.6" fill="#5b6475">beoordeelt, kiest taak</text>
+        <rect x="190" y="254" width="180" height="58" rx="8" fill="#e3efe6"/><text x="280" y="272" font-size="9.2" font-weight="700" fill="#245a33">Betere toetsprestatie</text><text x="280" y="285" font-size="9.2" font-weight="700" fill="#245a33">en transfer van taakkeuze</text><text x="280" y="299" font-size="8.4" fill="#245a33">(keuze voor fictieve klasgenoot)</text>
+        <rect x="396" y="254" width="150" height="58" rx="8" fill="#fff" stroke="#5b5bd6"/><text x="471" y="273" font-size="9.8" font-weight="700" fill="#3f3fa8">Gepersonaliseerde</text><text x="471" y="286" font-size="9.8" font-weight="700" fill="#3f3fa8">scaffolds</text><text x="471" y="300" font-size="8.4" fill="#5b6475">op basis van live data</text>
+        <rect x="572" y="254" width="162" height="58" rx="8" fill="#f1efe9"/><text x="653" y="273" font-size="9.4" font-weight="700">Meer zelfregulerende</text><text x="653" y="286" font-size="9.4" font-weight="700">activiteiten,</text><text x="653" y="300" font-size="9.4" font-weight="700" fill="#a32d2d">niet meer leren</text>
+      </g>
+      <path d="M192 34L232 40" stroke="#1c2333" stroke-width="1.8" marker-end="url(#m)"/>
+      <path d="M192 82L232 60" stroke="#1c2333" stroke-width="1.8" marker-end="url(#m)"/>
+      <path d="M192 128L232 70" stroke="#1c2333" stroke-width="1.8" marker-end="url(#m)"/>
+      <path d="M99 186V162" stroke="#a32d2d" stroke-width="2" marker-end="url(#stop)"/>
+      <path d="M252 138V84" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M452 84V134" stroke="#1c2333" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+      <path d="M468 34H496" stroke="#b0661a" stroke-width="1.4" stroke-dasharray="3 3" marker-end="url(#mo)"/>
+      <path d="M166 283H186" stroke="#1c2333" stroke-width="1.8" marker-end="url(#m)"/>
+      <path d="M546 283H568" stroke="#1c2333" stroke-width="1.8" marker-end="url(#m)"/>
+      <g font-family="Fraunces, serif" font-size="11" font-weight="700" fill="#5b5bd6" text-anchor="middle">
+        <circle cx="212" cy="26" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="212" y="30">1</text>
+        <circle cx="206" cy="86" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="206" y="90">2</text>
+        <circle cx="216" cy="114" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="216" y="118">3</text>
+        <circle cx="116" cy="174" r="8.5" fill="#fff" stroke="#a32d2d"/><text x="116" y="178" fill="#a32d2d">4</text>
+        <circle cx="252" cy="112" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="252" y="116">5</text>
+        <circle cx="352" cy="88" r="7.5" fill="#fff" stroke="#5b5bd6"/><text x="352" y="92">6</text>
+        <circle cx="488" cy="97" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="488" y="101">7</text>
+        <circle cx="488" cy="156" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="488" y="160">8</text>
+        <circle cx="176" cy="268" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="176" y="272">9</text>
+        <circle cx="557" cy="268" r="8.5" fill="#fff" stroke="#5b5bd6"/><text x="557" y="272">10</text>
+      </g>
+      
+      
+    </svg>
+    <div class="legenda">
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#1c2333" stroke-width="2"/></svg>gevonden (samenhang of experiment)</span>
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#1c2333" stroke-width="2" stroke-dasharray="6 4"/></svg>model / theorie</span>
+      <span><svg width="14" height="10"><path d="M7 0V10" stroke="#a32d2d" stroke-width="3"/></svg>verzwakt</span>
+      <span><svg width="34" height="8"><path d="M0 4H34" stroke="#b0661a" stroke-width="2" stroke-dasharray="3 3"/></svg>interpretatie</span>
+      <span>schematisch</span>
+    </div>
+  </section>
+
+  <section class="kaart">
+    <h2><span class="num">②</span>De pijlen uitgelegd: oorzaak → gevolg, en hoe zeker</h2>
+    <div class="pijlen">
+      <div class="pijl"><span class="n">1-2</span><div><b>Cues → oordeel</b>Uitleggen voorspelt begrip beter dan leesvloeiendheid, toch vertrouwen leerlingen vaak op vloeiendheid. <span class="tag t-emp">aangehaald</span><span class="bw">Thiede e.a. 2010, via de Bruin e.a. p. 904-906</span></div></div>
+      <div class="pijl"><span class="n">3</span><div><b>Moeite ↔ lager oordeel</b>Meta-analyse: r = −.355 tussen inspanning en monitoringsoordelen; sterker bij probleemoplossen dan bij woordparen. Samenhang. <span class="tag t-emp">gevonden</span><span class="bw">Baars e.a. 2020 (abstract)</span></div></div>
+      <div class="pijl"><span class="n">4</span><div><b>Doel-gestuurd ⊣ verband</b>Als doel-gestuurd reguleren werd uitgelokt, was het negatieve verband niet meer significant. Volgens het kader wordt dezelfde moeite dan anders gelezen. <span class="tag t-emp">gevonden</span><span class="bw">Baars e.a. 2020 (abstract); de Bruin e.a. p. 905-907</span></div></div>
+      <div class="pijl"><span class="n">5</span><div><b>Monitoren ↑, sturen ↓</b>Object- en metaniveau naar Nelson &amp; Narens (1990). Eigen beeld: meet de thermometer verkeerd, dan stuurt de thermostaat verkeerd. <span class="tag t-mech">model</span><span class="bw">de Bruin e.a. 2020, p. 904</span></div></div>
+      <div class="pijl"><span class="n">6</span><div><b>Belasting in het midden</b>Cognitieve belasting heeft directe banden met beide niveaus; volgens de auteurs nog weinig empirie. <span class="tag t-mech">theorie</span><span class="bw">de Bruin e.a. 2020, p. 903-904</span></div></div>
+      <div class="pijl"><span class="n">7</span><div><b>Zelftoetsen: gewenste moeilijkheid</b>Direct minder dan herlezen, na twee dagen meer onthouden. <span class="tag t-emp">aangehaald</span><span class="bw">Roediger &amp; Karpicke 2006, via de Bruin e.a. p. 906</span></div></div>
+      <div class="pijl"><span class="n">8</span><div><b>Leerprocessen → moeite</b>Moeite op zich veroorzaakt geen leren; leerprocessen veroorzaken moeite. Leerlingen lezen hoge inspanning vaak als weinig leren (Carpenter e.a.). <span class="tag t-mech">stelling</span><span class="bw">Dunlosky e.a., via de Bruin e.a. p. 907-911</span></div></div>
+      <div class="pijl"><span class="n">9</span><div><b>Videovoorbeeld → taakkeuze</b>Precieze regel en algemene vuistregel verbeterden allebei toetsprestatie en transfer van taakkeuze; vuistregel niet beter voor transfer. Eigen transfer nog onbekend. <span class="tag t-emp">experiment</span><span class="bw">Raaijmakers, Baars e.a. 2017 (abstract)</span></div></div>
+      <div class="pijl"><span class="n">10</span><div><b>Scaffolds → meer zelfregulatie, niet meer leren</b>Gepersonaliseerd (n = 36), algemeen (n = 32), geen (n = 30); volgorde van activiteiten leek in alle groepen op elkaar. <span class="tag t-emp">experiment</span><span class="bw">Lim, …, Molenaar, …, Gašević 2022 (abstract)</span></div></div>
+    </div>
+  </section>
+
+  <footer class="voet"><b>Kernbronnen</b> · de Bruin, Roelle, Carpenter, Baars e.a. (2020) Educational Psychology Review, volledige tekst · Baars, Wijnia, de Bruin &amp; Paas (2020) meta-analyse, abstract · Raaijmakers e.a. (2017), abstract · Lim e.a. (2022), abstract. DOI's: pagina 2.</footer>
+</main>
+
+<main class="pagina">
+  <header class="kop">
+    <div>
+      <div class="reeks">Studiekaart · Hybride AI · aflevering 2 · pagina 2: begrippen, wortels en verbanden</div>
+      <h1>Waar past dit in het kader?</h1>
+    </div>
+    <div class="nr">2</div>
+  </header>
+
+  <div class="rij r2">
     <section class="kaart">
-      <h2><span class="num">①</span>Twee verdiepingen</h2>
-      <svg viewBox="0 0 260 196" role="img" aria-label="Metaniveau boven objectniveau, verbonden door monitoren en sturen">
-        <defs><marker id="p2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1f8a80"/></marker></defs>
-        <rect x="20" y="8" width="220" height="54" rx="8" fill="#1f8a80"/>
-        <text x="130" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">METANIVEAU</text>
-        <text x="130" y="49" text-anchor="middle" font-size="11" fill="#e2f3f1">meekijken en bijsturen</text>
-        <rect x="20" y="130" width="220" height="54" rx="8" fill="#e2f3f1"/>
-        <text x="130" y="153" text-anchor="middle" font-size="13" font-weight="700" fill="#145e57">OBJECTNIVEAU</text>
-        <text x="130" y="171" text-anchor="middle" font-size="11" fill="#145e57">de taak: lezen, rekenen, oefenen</text>
-        <path d="M70 128V66" stroke="#1f8a80" stroke-width="2.2" marker-end="url(#p2)"/>
-        <path d="M190 66V128" stroke="#1f8a80" stroke-width="2.2" marker-end="url(#p2)"/>
-        <text x="64" y="94" text-anchor="end" font-size="11" font-weight="700" fill="#1c2333">monitoren</text>
-        <text x="64" y="108" text-anchor="end" font-size="10" fill="#5b6475">thermometer</text>
-        <text x="196" y="94" font-size="11" font-weight="700" fill="#1c2333">sturen</text>
-        <text x="196" y="108" font-size="10" fill="#5b6475">thermostaat</text>
-        <rect x="96" y="86" width="68" height="26" rx="13" fill="#fff" stroke="#b0661a" stroke-dasharray="3 2"/>
-        <text x="130" y="103" text-anchor="middle" font-size="9.5" fill="#b0661a" font-weight="700">werkgeheugen</text>
-      </svg>
-      <p>Model van Nelson &amp; Narens (1990). De Bruin, Baars e.a. brengen zelfregulatietheorie en cognitieve-belastingstheorie samen: het beperkte werkgeheugen moet <b>beide verdiepingen</b> bedienen. Onderzoek nog in de kinderschoenen.</p>
-      <div class="bron">de Bruin, Roelle, Carpenter, Baars e.a. 2020, Educ. Psychol. Review, p. 903-904 <span class="lees vol">volledige tekst</span></div>
+      <h2><span class="num">③</span>Kernbegrippen</h2>
+      <dl class="begr">
+        <dt>Object- en metaniveau</dt><dd>De taak zelf, en het meekijken en bijsturen.</dd>
+        <dt>Monitoren / sturen</dt><dd>Bijhouden hoe het gaat (thermometer) en ingrijpen (thermostaat).</dd>
+        <dt>Cue</dt><dd>Signaal waaruit je afleidt hoe goed je iets beheerst.</dd>
+        <dt>Fluency bias</dt><dd>Vertrouwen op hoe vloeiend iets ging, terwijl dat begrip slechter voorspelt.</dd>
+        <dt>Data- / doel-gestuurd</dt><dd>Moeite volgt de taak (wat makkelijk gaat, vink je af) of je zet moeite bewust in omdat iets belangrijk is.</dd>
+        <dt>Gewenste moeilijkheid</dt><dd>Kost moeite zonder dat je de winst meteen voelt, zoals zelftoetsen.</dd>
+        <dt>Video modeling example</dt><dd>Je ziet iemand hardop oplossen, zichzelf beoordelen en een taak kiezen.</dd>
+      </dl>
+      <div class="bron">de Bruin e.a. 2020 <span class="lees vol">volledige tekst</span> · Baars e.a. 2020 · Raaijmakers e.a. 2017 <span class="lees abs">abstract</span></div>
     </section>
 
     <section class="kaart">
-      <h2><span class="num">②</span>Moeite is een verraderlijke cue</h2>
-      <div style="display:grid;grid-template-columns:auto 1fr;gap:3mm;align-items:center">
-        <div class="getal">r = −,355</div>
-        <p>Meta-analyse: hoe meer <b>inspanning</b> iets kost, hoe lager leerlingen hun eigen leren beoordelen.</p>
+      <h2><span class="num">④</span>Wortels: waarop dit kader voortbouwt</h2>
+      <div class="tijdlijn">
+        <div><span class="j">1990</span><span><b>Nelson &amp; Narens</b>: monitoren en sturen tussen object- en metaniveau.</span></div>
+        <div><span class="j">2006</span><span><b>Roediger &amp; Karpicke</b>: zelftoetsen en onthouden na twee dagen.</span></div>
+        <div><span class="j">2010</span><span><b>Thiede e.a.</b>: cues verschillen in voorspellende waarde.</span></div>
+        <div><span class="j">2013</span><span><b>Baars e.a.</b>: mentale inspanning negatief samen met oordelen over leren.</span></div>
+        <div><span class="j">2018</span><span><b>Oyserman e.a.</b>: opvattingen over inspanning (belangrijk of onmogelijk).</span></div>
+        <div><span class="j">2020</span><span><b>Themanummer</b>: de Bruin e.a. (kader), Baars e.a. (meta-analyse), Carpenter e.a., Dunlosky e.a.</span></div>
       </div>
-      <svg viewBox="0 0 340 104" role="img" aria-label="Data-gestuurd versus doel-gestuurd reguleren" style="margin-top:2mm">
-        <rect x="0" y="0" width="166" height="104" rx="8" fill="#eef0f4"/>
-        <text x="12" y="20" font-size="12" font-weight="700">Data-gestuurd</text>
-        <text x="12" y="36" font-size="10.5" fill="#5b6475">je volgt je gevoel:</text>
-        <text x="12" y="50" font-size="10.5" fill="#5b6475">wat makkelijk gaat, vink je af</text>
-        <text x="12" y="78" font-size="11" font-weight="700" fill="#1c2333">negatief verband</text>
-        <text x="12" y="93" font-size="10" fill="#5b6475">veel moeite → lager oordeel</text>
-        <rect x="174" y="0" width="166" height="104" rx="8" fill="#e2f3f1"/>
-        <text x="186" y="20" font-size="12" font-weight="700" fill="#145e57">Doel-gestuurd</text>
-        <text x="186" y="36" font-size="10.5" fill="#145e57">je volgt je plan: moeite</text>
-        <text x="186" y="50" font-size="10.5" fill="#145e57">bewust inzetten</text>
-        <text x="186" y="78" font-size="11" font-weight="700" fill="#145e57">verband niet meer</text>
-        <text x="186" y="93" font-size="11" font-weight="700" fill="#145e57">significant</text>
-      </svg>
-      <ul class="punt" style="margin-top:1.6mm">
-        <li>Uitleggen voorspelt begrip beter dan vloeiend lezen; toch vertrouwen leerlingen op vloeiendheid.</li>
-        <li><b>Gewenste moeilijkheden:</b> zelf overhoren levert direct minder op dan herlezen, maar na twee dagen onthoud je meer.</li>
-        <li>Moeite veroorzaakt geen leren; leerprocessen veroorzaken moeite (Dunlosky e.a.).</li>
-      </ul>
-      <div class="bron">Baars, Wijnia, de Bruin &amp; Paas 2020 <span class="lees abs">abstract</span> · de Bruin e.a. 2020, p. 904-911 <span class="lees vol">volledige tekst</span></div>
+      <div class="bron">Rol zoals de Bruin e.a. 2020 ze beschrijven · Nelson &amp; Narens, Roediger &amp; Karpicke, Thiede, Oyserman <span class="lees">niet zelf gelezen</span></div>
     </section>
   </div>
 
   <section class="kaart">
-    <h2><span class="num">③</span>Zelfsturing aanleren</h2>
-    <div class="rij r2" style="gap:5mm">
-      <div>
-        <svg viewBox="0 0 300 70" role="img" aria-label="Cyclus van het model: oplossen, beoordelen, kiezen">
-          <defs><marker id="p3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1f8a80"/></marker></defs>
-          <g font-size="11.5" text-anchor="middle" font-weight="700">
-            <rect x="0" y="12" width="86" height="40" rx="20" fill="#e2f3f1"/><text x="43" y="36" fill="#145e57">oplossen</text>
-            <rect x="107" y="12" width="86" height="40" rx="20" fill="#9fd3cd"/><text x="150" y="36" fill="#145e57">beoordelen</text>
-            <rect x="214" y="12" width="86" height="40" rx="20" fill="#1f8a80"/><text x="257" y="36" fill="#fff">kiezen</text>
-          </g>
-          <path d="M88 32H104" stroke="#1f8a80" stroke-width="2" marker-end="url(#p3)"/><path d="M195 32H211" stroke="#1f8a80" stroke-width="2" marker-end="url(#p3)"/>
-        </svg>
-        <p>Leerlingen zien een <b>video met een model</b> dat hardop een probleem oplost, de eigen prestatie beoordeelt en de volgende taak kiest. Een vaste regel en een algemene vuistregel verbeterden <b>allebei</b> de toetsprestatie en de transfer van taakkeuze; de vuistregel was niet beter. Of leerlingen dit ook doen bij eigen nieuwe taken: nog onbekend.</p>
-        <div class="bron">Raaijmakers, Baars, Schaap, Paas, van Merriënboer &amp; van Gog 2017 <span class="lees abs">abstract</span></div>
-      </div>
-      <div>
-        <svg viewBox="0 0 300 70" role="img" aria-label="Drie groepen in de scaffold-studie">
-          <g font-size="11" text-anchor="middle">
-            <rect x="0" y="4" width="94" height="44" rx="6" fill="#1f8a80"/><text x="47" y="22" fill="#fff" font-weight="700">gepersonaliseerd</text><text x="47" y="38" fill="#fff">n = 36</text>
-            <rect x="103" y="4" width="94" height="44" rx="6" fill="#9fd3cd"/><text x="150" y="22" fill="#145e57" font-weight="700">algemeen</text><text x="150" y="38" fill="#145e57">n = 32</text>
-            <rect x="206" y="4" width="94" height="44" rx="6" fill="#eef0f4"/><text x="253" y="22" font-weight="700">geen hulp</text><text x="253" y="38" fill="#5b6475">n = 30</text>
-          </g>
-          <text x="0" y="66" font-size="10.5" fill="#1c2333">gepersonaliseerd: <tspan font-weight="700">meer zelfsturingsactiviteiten</tspan>, <tspan font-weight="700">niet meer leren</tspan></text>
-        </svg>
-        <p>Hulp op basis van live gedragsdata (regelgebaseerde AI). De volgorde van leeractiviteiten leek in alle groepen erg op elkaar; dat kan verklaren waarom het leren niet verschilde. De auteurs noemen het een eerste stap.</p>
-        <div class="bron">Lim, …, Molenaar, …, Gašević 2022, Computers in Human Behavior <span class="lees abs">abstract</span></div>
-      </div>
-    </div>
+    <h2><span class="num">⑤</span>Hoe sterk is het bewijs per schakel?</h2>
+    <table class="bewijs">
+      <tr><th>Schakel</th><th>Soort bewijs</th><th>Bij wie</th><th>Let op</th></tr>
+      <tr><td>Moeite ↔ lager oordeel</td><td>meta-analyse, samenhang (r = −.355)</td><td>ontbreekt (abstract)</td><td>verzwakt bij doel-gestuurd reguleren</td></tr>
+      <tr><td>Gedeeld werkgeheugen</td><td>theoretisch kader</td><td>n.v.t.</td><td>volgens de auteurs nog embryonaal: weinig empirie</td></tr>
+      <tr><td>Zelftoetsen &gt; herlezen na twee dagen</td><td>aangehaald experiment</td><td>ontbreekt</td><td>niet zelf gelezen</td></tr>
+      <tr><td>Videovoorbeelden</td><td>experiment</td><td>leerlingen; leeftijd ontbreekt (abstract)</td><td>transfer naar eigen nieuwe taken onbekend</td></tr>
+      <tr><td>Gepersonaliseerde scaffolds</td><td>experiment, drie groepen</td><td>n = 36 + 32 + 30 (= 98, opgeteld)</td><td>wel meer zelfregulatie, geen effect op leeruitkomst</td></tr>
+    </table>
   </section>
 
   <div class="rij r2">
     <section class="kaart int">
-      <span class="label">Interpretatie · geen bevinding uit de bronnen</span>
-      <p>De video's met een model lijken op mijn idee: een leraar die hardop laat zien hoe hij nadenkt over zijn AI-gebruik (vgl. Bandura, leren door observatie). Of modelleren ook werkt voor de keuze <b>hoe je AI inzet</b>, is nog niet onderzocht.</p>
+      <span class="label">Verbanden met de rest van het kader · interpretatie</span>
+      <ul class="punt">
+        <li><b>Videovoorbeelden ↔ onderzoeksidee</b>: een leraar die hardop laat zien hoe hij over zijn AI-gebruik nadenkt; ↔ Bandura, leren door observatie.</li>
+        <li><b>Vloeiendheid ↔ SYNC</b> (reeks 2): AI maakt bijna alles vloeiend, dus het gevoel van weten wordt nog minder betrouwbaar.</li>
+        <li><b>Gevoel van weten ↔ nieuwsgierigheid</b> (reeks 3): wat je denkt te weten bepaalt of je een gat ziet.</li>
+        <li><b>Meer zelfregulatie, niet meer leren</b> ↔ presteren vs leren.</li>
+      </ul>
     </section>
-    <section class="kaart int">
-      <span class="label">Gespreksvragen · eigen suggesties</span>
-      <ol class="vragen">
-        <li>Hoe interpreteren leerlingen de moeite die AI hun bespaart: als winst, of als minder leren?</li>
-        <li>Kun je doel-gestuurd AI-gebruik uitlokken, zoals doel-gestuurd reguleren?</li>
-        <li>Welke uitkomstmaat naast toetsprestatie past bij modelleren?</li>
+    <section class="kaart toets">
+      <h2><span class="num">⑥</span>Toets jezelf</h2>
+      <ol>
+        <li>Waarom komt monitoren vóór sturen?</li>
+        <li>Welke cue voorspelt begrip beter: uitleggen of vloeiend lezen?</li>
+        <li>Wat gebeurt er met het verband moeite-oordeel bij doel-gestuurd reguleren?</li>
+        <li>Wat bedoelen Dunlosky e.a. met "leerprocessen veroorzaken moeite"?</li>
+        <li>Wat vond de studie met gepersonaliseerde scaffolds?</li>
       </ol>
+      <div class="antw"><b>Antwoorden in het kort.</b> 1 een verkeerde meting stuurt de verkeerde kant op. 2 uitleggen. 3 het negatieve verband is niet meer significant. 4 moeite komt voort uit leerprocessen; moeite op zich veroorzaakt geen leren. 5 meer zelfregulerende activiteiten, maar geen beter leerresultaat.</div>
     </section>
   </div>
 
-  <footer class="voet"><b>Bronnen</b> · de Bruin, A.B.H., Roelle, J., Carpenter, S.K., Baars, M., &amp; EFG-MRE (2020). Synthesizing cognitive load and self-regulation theory. Educational Psychology Review, 32, 903-915. doi:10.1007/s10648-020-09576-4 · Baars, M., Wijnia, L., de Bruin, A.B.H., &amp; Paas, F. (2020). The relation between students' effort and monitoring judgments during learning: A meta-analysis. Educational Psychology Review. doi:10.1007/s10648-020-09569-3 · Raaijmakers, S.F., et al. (2017). Training self-regulated learning skills with video modeling examples. Instructional Science. doi:10.1007/s11251-017-9434-0 · Lim, L., et al. (2022). Effects of real-time analytics-based personalized scaffolds on students' self-regulated learning. Computers in Human Behavior. doi:10.1016/j.chb.2022.107547</footer>
+  <footer class="voet"><b>Bronnen</b> · de Bruin, Roelle, Carpenter, Baars &amp; EFG-MRE (2020) Educational Psychology Review 32, 903-915, doi:10.1007/s10648-020-09576-4 <i>volledige tekst</i> · Baars, Wijnia, de Bruin &amp; Paas (2020) doi:10.1007/s10648-020-09569-3 <i>abstract</i> · Raaijmakers, Baars, Schaap, Paas, van Merriënboer &amp; van Gog (2017) Instructional Science 46, 273-290, doi:10.1007/s11251-017-9434-0 <i>abstract</i> · Lim, …, Molenaar, …, Gašević (2022) Computers in Human Behavior, doi:10.1016/j.chb.2022.107547 <i>abstract</i> · Werken in de tijdlijn alleen zoals de Bruin e.a. ze aanhalen; niet zelf gelezen.</footer>
 </main>
 </body>
 </html>
