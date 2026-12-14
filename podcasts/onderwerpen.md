@@ -9,7 +9,7 @@ Prioriteit kiest Kamiel. Elke aflevering krijgt een A4-infographic (Kamiel, 14 d
 ## Klaar
 - Hybride AI en zelfregulatie (reeks 1, 4 afl.) · `klaar`
 - Generatieve AI en metacognitie (reeks 2, 3 afl.) · `klaar`
-- Nieuwsgierigheid (reeks 3, 3 afl.) · `klaar` (infographics in controle)
+- Nieuwsgierigheid (reeks 3, 3 afl.) · `klaar`
 
 ## Al gepland
 - Zelfregulatie meten (logdata, hardop denken, eyetracking, huidgeleiding; validiteit) · `gekozen`
