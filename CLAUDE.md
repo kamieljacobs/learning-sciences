@@ -24,7 +24,7 @@ Persoonlijke studiesite van Kamiel Jacobs: een theoretisch kader op promotienive
 Zelfde aanpak als de biologiesite en studie-kamiel: stem Remko (`vjeU1L5RIGPyrwuboFwz`), eleven_v4, één take per segment, **geen intro- of overgangsmuziek** (Kamiel, 9 dec 2026). Huberman-achtig niveau voor een volwassen, academische luisteraar; elk nieuw begrip direct anders herhaald, dan een denkvraag met `[STILTE 3]`/`[STILTE 4]`.
 1. `podcasts/<reeks>/<aflevering>/script.md` → `python3 scripts/maak_segmenten.py <map>`
 2. Inspreken (ruwe takes buiten de repo als `<segment-id>.mp3`) → `python3 scripts/bouw.py <map> <takes>`
-3. Aflevering in `podcasts/afleveringen.json` en een kaart op `index.html`.
+3. Aflevering in `podcasts/afleveringen.json` via `python3 scripts/voeg_toe.py …`; nieuwe reeks ook in `podcasts/reeksen.json`. Daarna `python3 scripts/maak_index.py` (bouwt de startpagina per reeks; nooit `index.html` met de hand bewerken). Onderwerpen en volgorde: `podcasts/onderwerpen.md`.
 Uitspraak: nieuwe risicowoorden op `podcasts/<reeks>/uitspraak.md` (batch-test later); vaste regels in `scripts/uitspraak.json` + EXTRA in `maak_segmenten.py`. Zoek IPA op voordat je stem-invoer schrijft.
 
 ## Infographics

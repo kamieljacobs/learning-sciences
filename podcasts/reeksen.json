@@ -1,0 +1,7 @@
+{
+ "reeksen": [
+  {"id": "hybride-ai", "nr": 1, "titel": "Hybride AI en zelfregulatie", "kort": "Hoe mens en AI samen het leren sturen: van vervangen naar versterken, metacognitie, de leraar met een dashboard, en motivatie.", "onderzoekers": "Molenaar, Baars, Knoop-van Campen, Van Woezik", "cover": "img/afl1.webp"},
+  {"id": "genai-metacognitie", "nr": 2, "titel": "Generatieve AI en metacognitie", "kort": "Wat gebeurt er als leerlingen niet alleen hun denken, maar ook hun denken over denken uitbesteden aan AI? Het SYNC-model, valkuilen en tegenstrategieën.", "onderzoekers": "Fan, Molenaar e.a.; Baars; Van der Graaf", "cover": "img/genai1.webp"},
+  {"id": "nieuwsgierigheid", "nr": 3, "titel": "Nieuwsgierigheid", "kort": "Wat nieuwsgierigheid is, wat er in het brein gebeurt (PACE-kader), en wat dat wel en niet betekent voor de klas en voor coachen.", "onderzoekers": "Loewenstein, Gruber & Ranganath, Fandakova, Keller e.a.", "cover": "img/nieuws1.webp"}
+ ]
+}
